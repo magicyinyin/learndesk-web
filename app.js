@@ -116,7 +116,6 @@ function today() {
   const focus = diagnosed ? (l?.title || '查看学习成果') : '开始能力诊断';
   return `${heading('学习工作台','今天','每天前进一步，完成一个真实的工作目标。')}
   ${careerEntry()}
-  ${href('ten-days',`<span class="icon-tile">${icon('note')}</span><span><strong>10 天任务包</strong><small>12 月 1–10 日 · 每天完成一小项工作</small></span>${icon('arrow')}`,'card intel-entry daily-entry')}
   <section class="hero">
     <div class="hero-art" aria-hidden="true"><span></span><span></span><span></span><b>↗</b></div>
     <div class="hero-content"><div class="hero-label"><i></i> 当前能力目标</div><h2>${p.goal}</h2><p>${p.description}</p>
@@ -221,6 +220,9 @@ function lessonPage(p,l) {
   <div class="stack">
     <article class="card panel prose"><h2>${l.project?'实战任务':'核心讲解'}</h2>${l.text.map(t=>`<p>${t}</p>`).join('')}</article>
     ${l.lab ? lab(l.lab) : ''}
+    ${l.work ? `<article class="card panel prose"><h2>先动手做一遍</h2><p>${l.work[0]}</p>
+      <p>把你的答案写在本页的课程笔记里，再打开参考答案核对。</p>
+      <details><summary>查看参考答案</summary><p>${l.work[1]}</p></details></article>` : ''}
     ${l.project ? `<form id="report" class="card panel"><h2>提交月报</h2><div class="fields"><label>应评行数<input name="eligible" type="number" min="1" required value="${report?.eligible??''}"></label><label>达标行数<input name="passed" type="number" min="0" required value="${report?.passed??''}"></label></div><label>异常总结<textarea name="summary" required placeholder="写下异常订单、缺口、负责人和期限…">${esc(report?.summary)}</textarea></label><button class="button">核对并保存</button><div id="report-result" aria-live="polite">${report ? '<p class="positive">已保存 · OTIF 66.7%</p>' : ''}</div></form>` : ''}
     ${!l.project || report ? question(pickQuestion(p,l,'lesson'),'lesson',p,l) : '<p class="hint">提交月报后解锁最后一道验证题。</p>'}
     <form id="note" class="card panel"><h2>课程笔记</h2><label for="note-text">记录这个节点的要点</label><textarea id="note-text" name="note" placeholder="比如：承诺当天的收货要计入。">${esc(data.notes[keyOf(p,l)])}</textarea><button class="button secondary">保存笔记</button><span id="note-result" role="status"></span></form>
