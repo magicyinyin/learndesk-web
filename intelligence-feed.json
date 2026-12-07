@@ -1,20 +1,174 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-07T14:11:23+08:00",
-    "operations": "2026-12-07T14:11:23+08:00",
-    "news": "2026-12-07T14:11:23+08:00",
-    "futures": "2026-12-07T14:11:23+08:00"
+    "materials": "2026-12-08T07:50:00+08:00",
+    "operations": "2026-12-08T07:50:00+08:00",
+    "news": "2026-12-08T07:50:00+08:00",
+    "futures": "2026-12-08T07:50:00+08:00"
   },
   "newsChecks": {
-    "cflp": "2026-12-07T14:11:23+08:00",
-    "cnss": "2026-12-07T14:11:23+08:00",
-    "cns": "2026-12-07T14:11:23+08:00",
-    "dive": "2026-12-07T14:11:23+08:00",
-    "loadstar": "2026-12-07T14:11:23+08:00",
-    "unctad": "2026-12-07T14:11:23+08:00"
+    "cflp": "2026-12-08T07:50:00+08:00",
+    "cnss": "2026-12-08T07:50:00+08:00",
+    "cns": "2026-12-08T07:50:00+08:00",
+    "dive": "2026-12-08T07:50:00+08:00",
+    "loadstar": "2026-12-08T07:50:00+08:00",
+    "unctad": "2026-12-08T07:50:00+08:00"
   },
   "items": [
+    {
+      "id": "dive-7e911d61a4cd6029",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "Mars inks California solar deal to cut supply chain emissions",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876482/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-07T22:57:00+08:00"
+    },
+    {
+      "id": "dive-e9ba5e69cfa8f16f",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "Earlier Lunar New Year could squeeze supply chains in Q1",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-07T22:29:00+08:00"
+    },
+    {
+      "id": "dive-f2abfc4aa113b1d8",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "USPS projects more package shipping revenue in FY27, but a bigger net loss",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/usps-projects-more-package-shipping-revenue-in-fy27-but-a-bigger-net-loss/876276/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-07T22:23:01+08:00"
+    },
+    {
+      "id": "loadstar-5b1ee240d6d2f322",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "Global container volumes hit another new high in October",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/global-container-volumes-hit-another-new-high-in-october/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-07T21:26:02+08:00"
+    },
+    {
+      "id": "cns-9349791c445b4c9d",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "珠海高新区展团亮相中国航展 集中展示低空经济全产业链",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-07/10744524.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-07T21:24:30+08:00"
+    },
+    {
+      "id": "cns-e4525a0d97040361",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "预测年报：未来20年中国航空运输市场将接收9891架客货机",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-07/10744490.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-07T21:03:32+08:00"
+    },
+    {
+      "id": "loadstar-d2b2e5b921febe69",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "Hi-tech still soaking up airfreight capacity ahead of supply-demand imbalance",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/hi-tech-still-soaking-up-airfreight-capacity-ahead-of-supply-demand-imbalance/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-07T20:52:46+08:00"
+    },
+    {
+      "id": "dive-b15eb7b58d139916",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "The Children’s Place closing Alabama distribution center amid bankruptcy",
+      "topic": "仓储与库存",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/the-childrens-place-closing-alabama-distribution-center-amid-bankruptcy/876447/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-07T19:57:00+08:00"
+    },
+    {
+      "id": "loadstar-a1559a770fa4a37a",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "Hydrogen pipeline fire shuts down port activity at Maasvlakte",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/hydrogen-pipeline-fire-shuts-down-port-activity-at-maasvlakte/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-07T19:11:50+08:00"
+    },
+    {
+      "id": "loadstar-f9db5f8795938565",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "Five legal earthquakes that reshaped logistics in 2026",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/five-legal-earthquakes-that-reshaped-logistics-in-2026/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-07T19:03:21+08:00"
+    },
+    {
+      "id": "cns-963de4fc6233d1a4",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "“小产品”对接大市场 湖南县域特色产业融入全球供应链",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-07/10744387.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-07T17:59:25+08:00"
+    },
     {
       "id": "cns-1c838adfa73b1b4d",
       "category": "news",
@@ -163,6 +317,47 @@
       "publisher": "cnss"
     },
     {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-07",
+      "title": "沪铜 CU2701",
+      "metric": "93,390 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 +0.30%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261207&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
+    {
+      "id": "cflp-42c2b766e2a40bce",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "平陆运河经济带建设“十五五”实施方案出炉",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/zixun/202612/07/670166.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cflp-c45fedbdb7c17372",
+      "category": "news",
+      "date": "2026-12-05",
+      "title": "图解2026年11月中国仓储指数——指数重回扩张区间 需求回升行业向好",
+      "topic": "仓储与库存",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/lhhzq/202612/05/670133.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
       "id": "dive-c746216f78e2791a",
       "category": "news",
       "date": "2026-12-04",
@@ -259,21 +454,6 @@
       ],
       "publisher": "dive",
       "publishedAt": "2026-12-04T05:02:00+08:00"
-    },
-    {
-      "id": "copper-futures",
-      "category": "materials",
-      "date": "2026-12-04",
-      "title": "沪铜 CU2701",
-      "metric": "93,110 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 -1.06%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
-      "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261204&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
     },
     {
       "id": "cnss-3345c4a9d5561d74",
