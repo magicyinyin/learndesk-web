@@ -104,9 +104,13 @@ let selected = null;
 const dailyGoal = 3;
 const dayKey = () => new Date().toLocaleDateString('sv-SE');
 const todayCount = () => (data.activity[dayKey()] || []).length;
-function credit(unit) {
+function credit(unit, announce=true) {
   const daily = data.activity[dayKey()] ??= [];
-  if (!daily.includes(unit)) daily.push(unit);
+  if (daily.includes(unit)) return;
+  daily.push(unit);
+  const title=unit.startsWith('checkpoint/')?'小测通关':unit.includes('/review/')?'复习完成':
+    unit.endsWith('/2')?'新技能已点亮':'单元完成';
+  if (announce) celebrate(unit,title);
 }
 const milestoneEnds = p => [3,6,9].filter(end=>end<p.lessons.length).concat(p.lessons.length);
 const cleared = (p,end) => Boolean(data.checkpoints[p.id+'/'+end]);
@@ -131,7 +135,8 @@ function celebrations() {
     [quizzes>0,'阶段通关'],
     [packs.some(p=>cleared(p,p.lessons.length)),'整条路径点亮']
   ];
-  return `<section class="card panel"><h2>学习成就</h2><p>已点亮 ${total} 项技能 · 已通过 ${quizzes} 次阶段小测</p>
+  return `<section class="card panel"><div class="section-title"><h2>学习成就</h2><strong class="points-link">${icon('spark')} ${totalPoints()} 星光</strong></div>
+  <p>完成学习单元或到期复习 +5，点亮技能 +10，小测通关 +20。</p><p>已点亮 ${total} 项技能 · 已通过 ${quizzes} 次阶段小测</p>
   <ul class="awards">${awards.map(([earned,name])=>`<li class="${earned?'earned':''}">${icon(earned?'spark':'lock')} ${name}<small>${earned?'已达成':'待解锁'}</small></li>`).join('')}</ul></section>`;
 }
 
@@ -147,7 +152,8 @@ function checkpointPage(p,end) {
   if (!pass && !milestoneReady(p,end)) return empty('小测尚未开启','点亮这一段的技能后再来小测。',`pack/${p.id}`,'查看技能树');
   return `${back(`pack/${p.id}`,'技能树')}${heading(p.title,index===ends.length-1?'综合小测':`第 ${index+1} 阶段小测`,`${questions.length} 题 · 全部答对后解锁进度`)}
   ${pass ? `<section class="card panel"><h2>${icon('spark')} ${index===ends.length-1?'恭喜，整条技能路径已点亮':'阶段已通关'}</h2>
-    ${href(nextRoute(p),next(p)?'继续下一单元':'查看学习成就','button')}</section>` : `<form id="checkpoint" class="stack" data-end="${end}">
+    ${href(nextRoute(p),next(p)?'继续下一单元':'查看学习成就','button')}
+    ${href('tree/'+p.id,'查看技能树','button secondary')}</section>` : `<form id="checkpoint" class="stack" data-end="${end}">
     ${questions.map((l,i)=>`<fieldset class="card panel"><legend>${i+1}. ${l.review[0]}</legend>
       ${l.review[1].map((option,j)=>`<label class="radio"><input required type="radio" name="${l.id}" value="${j}" ${result?.[l.id]?.choice===j?'checked':''}>${option}</label>`).join('')}
       ${result?.[l.id] ? `<div class="feedback ${result[l.id].correct?'ok':'miss'}"><strong>${result[l.id].correct?'正确':'已记入错题'}</strong><p>${l.review[3]}</p></div>` : ''}</fieldset>`).join('')}
@@ -177,31 +183,131 @@ function today() {
     <div class="hero-progress"><span>路径进度</span><strong>${known(p)} / ${p.lessons.length} 项技能</strong>${progress(p)}</div>
     ${href(target,`${focus} ${icon('arrow')}`,'button hero-button')}</div>
   </section>
-  ${careerEntry()}
-  ${href('mission', `<span class="icon-tile">${icon('target')}</span><span><strong>采购决策室</strong><small>供应商要求锁量，库存只够六天，你会怎么下单？</small></span>${icon('arrow')}`, 'card intel-entry mission-entry')}
-  ${intel ? href('intel', `<span class="icon-tile">${icon('chart')}</span><span><strong>供应链情报</strong><small>海运热点 · 经营指标 · 铜价与材料</small></span>${icon('arrow')}`, 'card intel-entry') : ''}
   <div class="overview">
-    <section><div class="section-title"><h2>技能树</h2>${href(`pack/${p.id}`,`路径详情 ${icon('arrow')}`,'text-link')}</div>${pathList(p)}</section>
+    <section><div class="section-title"><h2>技能树</h2>${href(`tree/${p.id}`,`查看全树 ${icon('arrow')}`,'text-link')}</div>${skillTree(p)}</section>
     <section><div class="section-title"><h2>复习计划</h2>${href('practice',`查看全部 ${icon('arrow')}`,'text-link')}</div>
     <div class="card review-card"><div class="icon-tile warm">${icon('repeat')}</div><h3>${due.length ? `${due.length} 项待复习` : queue.length ? '已安排下次复习' : '今天暂无待复习'}</h3>
     <p>${queue.length ? '从薄弱知识出发，用新案例验证掌握情况。' : '答错的题会自动记录，并在这里安排复习。'}</p>
-    ${queue.slice(0,3).map(e=>href(reviewRoute(e.p,e.l),`<span><strong>${e.l.skill}</strong><small>${dueLabel(e)}</small></span>${icon('arrow')}`,'review-row')).join('')}</div></section>
+    ${queue.slice(0,3).map(e=>href(reviewRoute(e.p,e.l),`<span><strong>${e.l.skill}</strong><small>${dueLabel(e)}</small></span>${icon('arrow')}`,'review-row')).join('')}</div>
+  ${careerEntry()}
+  ${href('mission', `<span class="icon-tile">${icon('target')}</span><span><strong>采购决策室</strong><small>供应商要求锁量，库存只够六天，你会怎么下单？</small></span>${icon('arrow')}`, 'card intel-entry mission-entry')}
+  ${intel ? href('intel', `<span class="icon-tile">${icon('chart')}</span><span><strong>供应链情报</strong><small>海运热点 · 经营指标 · 铜价与材料</small></span>${icon('arrow')}`, 'card intel-entry') : ''}
+    </section>
   </div>`;
 }
 
-function pathList(p) {
-  return `<ol class="path skill-tree">${p.lessons.map((l,i)=>{
-    const state = status(p,l);
-    const unlocked = allowed(p,l);
-    const cls = state || (unlocked ? 'current' : 'locked');
-    const label = `<span class="node ${cls}">${state==='done' ? icon('check') : unlocked ? String(i+1).padStart(2,'0') : icon('lock')}</span><span class="path-copy"><strong>${l.title}</strong><small>${l.skill} · ${state==='done'?'3':unitStep(p,l)}/3 单元</small></span><span class="node-status">${state==='done' ? '已点亮' : state==='deferred' ? '待补学' : unlocked ? icon('arrow') : '待解锁'}</span>`;
-    const end=i+1;
-    const checkpoint = milestoneEnds(p).includes(end);
+const skillNames = {
+  po:'读懂订单', receipts:'分批收货', otif:'准时足量', scope:'统计范围', group:'绩效汇总',
+  cause:'异常归因', coverage:'库存保供', price:'材料成本', verify:'综合验证', project:'月报实战',
+  confirm:'确认交期', delay:'沟通补货', dispatch:'发货与到货', deadline:'回复期限', impact:'拆单请求',
+  clarify:'追问承诺', recap:'书面确认', alternative:'备选方案', concise:'精简邮件', 'email-project':'邮件实战',
+  sumifs:'条件求和', pivot:'透视汇总'
+};
+
+function pointsFor(token) {
+  if (token.startsWith('checkpoint/')) return 20;
+  return token.endsWith('/2') && !token.includes('/review/') ? 10 : 5;
+}
+
+function totalPoints() {
+  return Object.values(data.activity).flat().reduce((sum,token)=>sum+pointsFor(token),0);
+}
+
+// Draw each stage from its junction on the trunk, with a separate twig for each skill.
+// The paths and the HTML buttons use the same positions at every screen width.
+function skillTree(p) {
+  const ends=milestoneEnds(p);
+  const height=210+(ends.length-1)*146;
+  const branches=[], buds=[], foliage=[];
+  const position=(x,y)=>`left:${x/360*100}%;top:${y}px`;
+  function limb(path,lit,width) {
+    return `<path d="${path}" pathLength="1" stroke-width="${width}" class="twig${lit?' grown':''}"/>`;
+  }
+  function leaf(x,y,angle,size,lit) {
+    return `<g transform="translate(${x} ${y}) rotate(${angle}) scale(${size})">
+      <path d="M0 0 Q-4 -20 20 -24 Q24 -4 0 0" fill="${lit?'#78b879':'#c6d9c5'}"/>
+      <path d="M0 0L14 -17" fill="none" stroke="#fff" stroke-width="1.4" opacity=".65"/></g>`;
+  }
+  ends.forEach((end,stage)=>{
+    const start=ends[stage-1] || 0;
+    const group=p.lessons.slice(start,end);
+    const base=height-31-stage*146;
+    const joint=base-146;
     const passed=cleared(p,end);
-    const mini = `<span class="node ${passed?'done':'checkpoint-icon'}">${icon(passed?'check':'target')}</span><span class="path-copy"><strong>${end===p.lessons.length?'综合小测':'阶段小测'}</strong><small>${passed?'已通关':milestoneReady(p,end)?'可以开始':'点亮前面的技能后解锁'}</small></span>`;
-    return `<li>${unlocked ? href(courseRoute(p,l),label,`path-row ${cls}`) : `<div class="path-row ${cls}">${label}</div>`}</li>${checkpoint ? `<li class="milestone">${passed || milestoneReady(p,end) ?
-      href(checkpointRoute(p,end),mini,'path-row current') : `<div class="path-row">${mini}</div>`}</li>` : ''}`;
-  }).join('')}</ol>`;
+    const ready=milestoneReady(p,end);
+    const alive=group.some(l=>status(p,l)==='done');
+    const width=12-stage*2;
+    const split=base-21;
+    const bend=stage%2?12:-12;
+    branches.push(limb(`M180 ${base} C${180+bend} ${base-45} ${180-bend} ${joint+43} 180 ${joint}`,false,width));
+    if (alive) branches.push(limb(`M180 ${base} Q${180+bend} ${base-36} 180 ${ready?joint:base-80}`,true,width));
+    const columns=group.length===1 ? [180] : group.length===2 ? [83,277] : [61,180,299];
+    group.forEach((l,i)=>{
+      const x=columns[i], side=Math.sign(x-180);
+      const y=base-(side===0?83:56+side*(stage%2?-9:9));
+      const state=status(p,l);
+      const lit=state==='done';
+      const unlocked=allowed(p,l);
+      const n=start+i+1;
+      const cls=state || (unlocked?'current':'locked');
+      const units=lit?3:unitStep(p,l);
+      if (side) {
+        const curve=`M180 ${split} C${180+side*40} ${split-37} ${x-side*18} ${y+38} ${x} ${y}`;
+        branches.push(limb(curve,lit,6));
+        branches.push(leaf(x-side*45,y+15,side*42-40,.81,lit),leaf(x-side*32,y+17,side*-64+130,.6,lit));
+      }
+      const r=side?47:41;
+      foliage.push(`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="40" fill="${lit?'#cbeac2':'#e2edde'}" opacity=".82"/>`);
+      branches.push(leaf(x-12,y-14,-80,.75,lit),leaf(x+9,y-19,10,.72,lit));
+      const label=skillNames[l.id] || l.title;
+      const description=lit?'已点亮':state==='deferred'?'待补学':unlocked?`已完成 ${units}/3 单元`:'待解锁';
+      const attrs=`style="${position(x,y)}" aria-label="${n}. ${l.title}，${description}" class="tree-bud ${cls}"`;
+      const content=`<span class="bud-disc" style="--fill:${units*120}deg">${lit?icon('check'):unlocked?n:icon('lock')}</span><span class="bud-label">${label}</span>`;
+      buds.push(unlocked ? `<a ${attrs} href="#${courseRoute(p,l)}">${content}</a>` :
+        `<button ${attrs} data-action="tree-info" data-pack="${p.id}" data-skill="${l.id}">${content}</button>`);
+    });
+    const final=end===p.lessons.length;
+    const name=final?'综合小测':`小测 ${stage+1}`;
+    const attrs=`style="${position(180,joint)}" class="tree-gate ${passed?'passed':ready?'ready':''}" aria-label="${name}，${passed?'已通关':ready?'可以开始':'待解锁'}"`;
+    const content=`${icon(passed?'check':final?'spark':'target')}${name}`;
+    buds.push(passed || ready ? `<a ${attrs} href="#${checkpointRoute(p,end)}">${content}</a>` :
+      `<button ${attrs} data-action="tree-info" data-pack="${p.id}" data-end="${end}">${content}</button>`);
+  });
+  const complete=cleared(p,p.lessons.length);
+  const hint=complete?'整棵技能树已点亮':!plan(p).diagnosed?'先完成能力诊断，确定你的起点':pendingMilestone(p)?'已解锁小测，点击金色关卡开始':`下一项 · ${next(p)?.title || '综合小测'}`;
+  return `<div class="tree-board card">
+    <div class="tree-summary"><strong>已点亮 ${known(p)} / ${p.lessons.length}</strong>${href('me',icon('spark')+' '+totalPoints()+' 星光','points-link')}</div>
+    <div class="tree-canvas" style="height:${height}px" role="group" aria-label="${p.title}技能树，从树根向上学习">
+      <svg class="tree-art" viewBox="0 0 360 ${height}" preserveAspectRatio="none" aria-hidden="true">
+        ${foliage.join('')}
+        <g transform="translate(180 ${height-31})">
+         <ellipse cy="9" rx="69" ry="9" fill="#c8deba"/>
+         <path d="M-50 9 Q-5 3 -6 -19 H6 Q6 3 50 9Z" fill="${known(p)?'#367454':'#99b7a1'}"/>
+         ${leaf(-40,8,-70,.65,true)}${leaf(44,8,25,.6,true)}
+        </g>
+        ${branches.join('')}
+      </svg>${buds.join('')}
+    </div>
+    <div class="tree-hint" role="status">${hint}</div>
+    ${!plan(p).diagnosed?href('diagnosis/'+p.id,'开始能力诊断','button'):''}
+  </div>`;
+}
+
+function celebrate(token,title,points=pointsFor(token)) {
+  const large=points>=10;
+  document.querySelector('.reward-toast')?.remove();
+  const toast=document.createElement('div');
+  toast.className='reward-toast'+(large?' big-win':'');
+  toast.setAttribute('role','status');
+  const sparks=Array.from({length:large?14:6},(_,i)=>{
+    const angle=i*2.4, radius=large?62+i%3*16:45;
+    return `<i style="--x:${Math.cos(angle)*radius}px;--y:${Math.sin(angle)*radius}px"></i>`;
+  }).join('');
+  toast.innerHTML=`<div class="reward-star">${icon('spark')}${sparks}</div>
+    <div><strong>${esc(title)}</strong><small>${todayCount()===dailyGoal?'今日目标达成 · ':''}累计 ${totalPoints()} 星光</small></div>
+    <b>+${points} 星光</b>`;
+  document.body.append(toast);
+  setTimeout(()=>toast.remove(),large?3000:2100);
 }
 
 function library() {
@@ -215,7 +321,7 @@ function packPage(p) {
   return `${back('library','知识库')}${heading(p.category,p.title,p.description)}
   <div class="card panel"><div class="section-title"><h2>${p.goal}</h2>${pill(`知识包 v${p.version}`)}</div><p>${p.module} · 已点亮 ${known(p)}/${p.lessons.length} 项技能</p>${progress(p)}
   ${p===active() ? href(route,'进入学习','button') : `<button class="button" data-action="activate" data-pack="${p.id}">设为当前目标</button>`}</div>
-  <div class="section-title"><h2>技能树</h2></div>${pathList(p)}`;
+  <div class="section-title"><h2>技能树</h2></div>${skillTree(p)}`;
 }
 
 function diagnosis(p) {
@@ -269,7 +375,7 @@ function question(nextQuestion,mode,p,l) {
   const q = answered ? feedback.question : nextQuestion;
   return `<section id="question" class="card panel"><p class="eyebrow">${mode==='review'?'换个案例':'随堂验证'}</p><h2>${q[0]}</h2>
   <div class="options">${q[1].map((o,i)=>`<button class="option ${answered && i===q[2] ? 'correct' : answered && selected===i ? 'incorrect' : ''}" data-action="answer" data-choice="${i}" ${answered?'disabled':''}><span>${String.fromCharCode(65+i)}</span>${o}</button>`).join('')}</div>
-  ${answered ? `<div class="feedback ${feedback.correct?'ok':'miss'}" role="status"><strong>${feedback.correct?'回答正确':'这题答错了'}</strong>${q[4]?.[selected] ? `<p><strong>易错点</strong> ${q[4][selected]}</p>` : ''}<p>${q[3]}</p><p>${feedback.message}</p></div>${feedback.correct ? href(mode==='review'?'practice':nextRoute(p),mode==='review'?'返回复习计划':pendingMilestone(p)?'挑战阶段小测':next(p)?'继续下一单元':'查看学习成就','button') : `<div class="actions"><button class="button" data-action="retry">${p.practice?.[l.id] ? '换题再试' : '再试一次'}</button>${mode==='lesson' && !l.project && !status(p,l) ? '<button class="button secondary" data-action="defer">先学下一节</button>' : ''}${href('today','查看首页','button secondary')}</div>`}` : ''}</section>`;
+  ${answered ? `<div class="feedback ${feedback.correct?'ok':'miss'}" role="status"><strong>${feedback.correct?'回答正确':'这题答错了'}</strong>${q[4]?.[selected] ? `<p><strong>易错点</strong> ${q[4][selected]}</p>` : ''}<p>${q[3]}</p><p>${feedback.message}</p></div>${feedback.correct ? href(mode==='review'?'practice':nextRoute(p),mode==='review'?'返回复习计划':pendingMilestone(p)?'挑战阶段小测':next(p)?'继续下一单元':'查看学习成就','button') + (mode==='lesson'?href('tree/'+p.id,'查看技能树','button secondary'):'') : `<div class="actions"><button class="button" data-action="retry">${p.practice?.[l.id] ? '换题再试' : '再试一次'}</button>${mode==='lesson' && !l.project && !status(p,l) ? '<button class="button secondary" data-action="defer">先学下一节</button>' : ''}${href('today','查看首页','button secondary')}</div>`}` : ''}</section>`;
 }
 
 function lessonPage(p,l) {
@@ -500,7 +606,7 @@ function context() {
 
 function render(resetScroll=false) {
   const {page,p,l} = context();
-  const currentTab = ({checkpoint:'today','ten-days':'today',career:'today',mission:'today',intel:'today',signal:'today',pack:'library',ai:'library',review:'practice',lesson:'today',diagnosis:'today'})[page] || page;
+  const currentTab = ({tree:'today',checkpoint:'today','ten-days':'today',career:'today',mission:'today',intel:'today',signal:'today',pack:'library',ai:'library',review:'practice',lesson:'today',diagnosis:'today'})[page] || page;
   document.querySelector('#nav').innerHTML = tabs.map(([id,symbol,label])=>`<a href="#${id}" ${currentTab===id?'aria-current="page"':''}>${icon(symbol)}<span>${label}</span></a>`).join('');
   const [,slug] = location.hash.slice(1).split('/');
   const career = page==='career' ? data.careers.find(item=>item.id===slug) : undefined;
@@ -514,6 +620,7 @@ function render(resetScroll=false) {
   else if (page==='library') content=library();
   else if (page==='practice') content=practice();
   else if (page==='me') content=me();
+  else if (page==='tree' && p) content=`<div class="tree-title">${back('today','今天')}<h1>${p.title} · 技能树</h1></div>${skillTree(p)}`;
   else if (page==='pack' && p) content=packPage(p);
   else if (page==='diagnosis' && p) content=diagnosis(p);
   else if (page==='checkpoint' && p && milestoneEnds(p).includes(Number(location.hash.split('/')[2]))) content=checkpointPage(p,Number(location.hash.split('/')[2]));
@@ -550,7 +657,7 @@ function recordAnswer(p,l,mode,choice) {
       credit(key+'/2');
     }
     progress.deferred=progress.deferred.filter(id=>id!==l.id);
-    message=`技能已点亮。今天已完成 ${todayCount()} 个单元。`;
+    message=`「${l.title}」已点亮。今天已完成 ${todayCount()} 个单元。`;
   } else if(previous.due>Date.now()) {
     message=`本次为提前练习，下次复习仍安排在 ${date(previous.due)}。`;
   } else {
@@ -575,6 +682,24 @@ main.addEventListener('click',async event=>{
   if(!button) return;
   const {page,p,l}=context();
   switch(button.dataset.action) {
+    case 'tree-info': {
+      const pack=packs.find(item=>item.id===button.dataset.pack);
+      const lesson=pack.lessons.find(item=>item.id===button.dataset.skill);
+      const label=lesson?.title || (Number(button.dataset.end)===pack.lessons.length?'综合小测':'阶段小测');
+      const requirement=!plan(pack).diagnosed?'请先完成能力诊断':pendingMilestone(pack)?'请先通过已解锁的小测':
+        '请先完成「'+next(pack).title+'」';
+      const board=button.closest('.tree-board');
+      board.querySelector('.tree-tip')?.remove();
+      const tip=document.createElement('div');
+      tip.className='tree-tip';
+      tip.setAttribute('role','status');
+      tip.textContent=label+' · '+requirement;
+      const canvas=board.querySelector('.tree-canvas');
+      tip.style.top=(button.offsetTop>90 ? button.offsetTop-76 : button.offsetTop+25)+'px';
+      canvas.append(tip);
+      setTimeout(()=>tip.remove(),3000);
+      break;
+    }
     case 'unit-next':
     case 'unit-back': {
       const key=keyOf(p,l);
@@ -723,13 +848,19 @@ main.addEventListener('submit',event=>{
     document.querySelector('#career-review')?.focus();
   } else if(form.id==='diagnosis') {
     const progress=mutatePlan(p);
+    const priorCount=progress.done.length;
     // Validate a consecutive foundation. Existing progress survives a retake.
     for (const [index,[,,answer,lessonIndex]] of p.diagnosis.entries()) {
       if(Number(values.get(`d${index}`))!==answer) break;
       const id=p.lessons[lessonIndex].id;
-      if(!progress.done.includes(id)) progress.done.push(id);
+      if(!progress.done.includes(id)) {
+        progress.done.push(id);
+        credit(p.id+'/'+id+'/2',false);
+      }
       progress.deferred=progress.deferred.filter(item=>item!==id);
     }
+    const verified=progress.done.length-priorCount;
+    if (verified) celebrate('diagnosis',`点亮 ${verified} 项基础技能`,verified*10);
     progress.diagnosed=true;
     data.active=p.id;
     save();
