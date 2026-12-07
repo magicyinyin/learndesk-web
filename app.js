@@ -10,7 +10,7 @@ async function refreshIntel() {
   if (!['http:', 'https:'].includes(location.protocol) || Date.now()-intelRequestedAt<60000) return;
   intelRequestedAt = Date.now();
   try {
-    const response = await fetch('./intelligence-feed.json', {cache:'no-cache',signal:AbortSignal.timeout(8000)});
+    const response = await fetch('./intelligence-feed.json?day='+dayKey(), {cache:'no-cache',signal:AbortSignal.timeout(8000)});
     if (!response.ok) throw Error('Briefing unavailable');
     const feed = await response.json();
     if (feed.schema!==1 || !Array.isArray(feed.items)) throw Error('Invalid briefing');
@@ -104,6 +104,74 @@ let selected = null;
 const dailyGoal = 3;
 const dayKey = () => new Date().toLocaleDateString('sv-SE');
 const todayCount = () => (data.activity[dayKey()] || []).length;
+const streakAwards=[
+  {days:7, points:30, name:'七日晨星', symbol:'spark'},
+  {days:30, points:100, name:'月度领航', symbol:'target'}
+];
+
+// Calendar days use the same local date keys as daily credit. UTC serial numbers
+// keep adjacent dates one day apart even across a daylight-saving change.
+function learningStreak(today=dayKey()) {
+  const dates=Object.keys(data.activity).filter(key=>key<=today && data.activity[key].length).sort();
+  const earned={};
+  let previous, consecutive=0, longest=0;
+  for (const key of dates) {
+    const serial=Date.parse(key+'T00:00:00Z')/day;
+    if (!Number.isInteger(serial)) continue;
+    consecutive=serial===previous+1 ? consecutive+1 : 1;
+    previous=serial;
+    longest=Math.max(longest,consecutive);
+    if (streakAwards.some(award=>award.days===consecutive)) earned[consecutive] ??= key;
+  }
+  const todaySerial=Date.parse(today+'T00:00:00Z')/day;
+  const current=previous>=todaySerial-1 ? consecutive : 0;
+  const points=streakAwards.reduce((sum,award)=>sum+(earned[award.days]?award.points:0),0);
+  return {current,longest,earned,points,todaySerial};
+}
+
+function dailyRecap() {
+  const pool=packs.flatMap(pack=>pack.lessons.filter(lesson=>status(pack,lesson)==='done')
+    .map(lesson=>({pack,lesson})));
+  return pool.length ? pool[Math.floor(Date.parse(dayKey())/day)%pool.length] : null;
+}
+
+const reviewedToday=()=>data.activity[dayKey()]?.includes('recap');
+function recapPage(p,l) {
+  if (reviewedToday()) return empty('今天已完成回顾','明天再来复习一个知识点。','today','回到今天');
+  return `${back('today','今天')}${heading('每日回顾',l.title,'答对即可计入今天的学习。每天可获得一次回顾奖励。')}
+    ${question(l.review,'recap',p,l)}`;
+}
+
+function streakPanel(compact=false) {
+  const {current,longest,earned,todaySerial}=learningStreak();
+  const nextAward=streakAwards.find(award=>!earned[award.days]);
+  const activeToday=todayCount()>0;
+  const calendar=Array.from({length:7},(_,i)=>{
+    const date=new Date((todaySerial-6+i)*day);
+    const key=date.toISOString().slice(0,10);
+    const learned=Boolean(data.activity[key]?.length);
+    return `<span aria-label="${key} ${learned?'已学习':'未学习'}" class="${learned?'studied':''} ${i===6?'is-today':''}">
+      <small>${i===6?'今天':date.getUTCDate()+'日'}</small><i>${learned?icon('check'):''}</i></span>`;
+  }).join('');
+  const recap=dailyRecap();
+  const headline=current?`连续学习 ${current} 天`:'开启连续学习';
+  const tip=activeToday?'今天已完成学习。':current?'今天再完成 1 个单元就能续上。':'每天完成 1 个单元，记录一天。';
+  const target=nextAward?`再坚持 ${nextAward.days-current} 天，获得「${nextAward.name}」和 ${nextAward.points} 星光。`:'两枚连续学习徽章已集齐。';
+  const badges=streakAwards.map(award=>{
+    const stamp=earned[award.days];
+    return `<div class="streak-award ${stamp?'earned':''}"><div class="streak-seal">${icon(stamp?award.symbol:'lock')}<b>${award.days}</b></div>
+      <strong>${award.name}</strong><span>连续 ${award.days} 天 · +${award.points} 星光</span>
+      <small>${stamp?`${stamp} 获得`:`还差 ${award.days-current} 天`}</small></div>`;
+  }).join('');
+  return `<section class="${compact?'streak-mini':'card panel streak-panel'}">
+    <div class="streak-top"><strong>${headline}</strong>${compact?href('streak','查看徽章 '+icon('arrow'),'text-link'):`<small>最长 ${longest} 天</small>`}</div>
+    <div class="study-week">${calendar}</div><p>${tip}${target}</p>
+    ${recap && !reviewedToday()?href('recap/'+keyOf(recap.pack,recap.lesson),'每日回顾 · 答一题 '+icon('arrow'),'text-link'):''}
+    ${compact?'':`<div class="streak-badges">${badges}</div>
+    <p>按设备当地日期计算。首次达到每个里程碑时自动发放奖励，断签后保留星光和徽章。</p>`}
+  </section>`;
+}
+
 function credit(unit, announce=true) {
   const daily = data.activity[dayKey()] ??= [];
   if (daily.includes(unit)) return;
@@ -178,6 +246,7 @@ function today() {
   <section class="card panel daily-progress"><div><h2>今天完成 ${count} 个单元</h2>
   <p>${count>=dailyGoal?`今日达标奖励 +${dailyBonus} 星光`:`再完成 ${dailyGoal-count} 个，额外得 ${dailyBonus} 星光。`}</p></div>
   <div class="daily-dots" aria-hidden="true">${Array.from({length:dailyGoal},(_,i)=>`<span class="${i<count?'lit':''}">${icon(i<count?'check':'spark')}</span>`).join('')}</div>
+  ${streakPanel(true)}
   ${levelSummary()}</section>
   <section class="hero">
     <div class="hero-art" aria-hidden="true"><span></span><span></span><span></span><b>↗</b></div>
@@ -222,7 +291,7 @@ function totalPoints() {
   return Object.values(data.activity).reduce((total,units)=>{
     const earned=units.reduce((sum,token)=>sum+pointsFor(token),0);
     return total+earned+(units.length>=dailyGoal?dailyBonus:0);
-  },0);
+  },learningStreak().points);
 }
 
 function levelSummary() {
@@ -363,10 +432,12 @@ function skillTree(p) {
 function celebrate(title,prior) {
   const total=totalPoints(), points=total-prior;
   const rank=levelIndex(total), promoted=rank>levelIndex(prior);
+  const streak=learningStreak();
+  const badge=streakAwards.find(award=>streak.earned[award.days]===dayKey() && points>=award.points);
   const large=points>=10 || promoted;
   document.querySelector('.reward-toast')?.remove();
   const toast=document.createElement('div');
-  toast.className='reward-toast'+(large?' big-win':'')+(promoted?' level-up':'');
+  toast.className='reward-toast'+(large?' big-win':'')+(promoted || badge?' level-up':'');
   toast.setAttribute('role','status');
   const sparks=Array.from({length:large?14:6},(_,i)=>{
     const angle=i*2.4, radius=large?62+i%3*16:45;
@@ -374,11 +445,12 @@ function celebrate(title,prior) {
   }).join('');
   toast.innerHTML=`<div class="reward-star">${icon('spark')}${sparks}</div>
     <div><strong>${promoted?`升级到 Lv.${rank+1} · ${levels[rank].name}`:esc(title)}</strong>
+    ${badge?`<small>连续 ${badge.days} 天 · 获得「${badge.name}」</small>`:''}
     <small>${todayCount()===dailyGoal?'含每日奖励 +5 · ':''}${promoted?'已解锁「'+levels[rank].challenge.title+'」':'累计 '+total+' 星光'}</small>
-    ${promoted?href('levels','查看新奖励 →','reward-link'):''}</div>
+    ${badge?href('streak','查看徽章 →','reward-link'):promoted?href('levels','查看新奖励 →','reward-link'):''}</div>
     <b>+${points} 星光</b>`;
   document.body.append(toast);
-  setTimeout(()=>toast.remove(),promoted?4700:large?3000:2100);
+  setTimeout(()=>toast.remove(),promoted || badge?4700:large?3000:2100);
 }
 
 function library() {
@@ -431,6 +503,7 @@ function updateLab() {
 }
 
 function pickQuestion(p,l,mode) {
+  if (mode==='recap') return l.review;
   const error = data.errors[keyOf(p,l)];
   const variants = p.practice?.[l.id] || [];
   if (mode === 'review') {
@@ -444,9 +517,9 @@ function pickQuestion(p,l,mode) {
 function question(nextQuestion,mode,p,l) {
   const answered = feedback && feedback.key===keyOf(p,l) && feedback.mode===mode;
   const q = answered ? feedback.question : nextQuestion;
-  return `<section id="question" class="card panel"><p class="eyebrow">${mode==='review'?'换个案例':'随堂验证'}</p><h2>${q[0]}</h2>
+  return `<section id="question" class="card panel"><p class="eyebrow">${mode==='recap'?'每日回顾':mode==='review'?'换个案例':'随堂验证'}</p><h2>${q[0]}</h2>
   <div class="options">${q[1].map((o,i)=>`<button class="option ${answered && i===q[2] ? 'correct' : answered && selected===i ? 'incorrect' : ''}" data-action="answer" data-choice="${i}" ${answered?'disabled':''}><span>${String.fromCharCode(65+i)}</span>${o}</button>`).join('')}</div>
-  ${answered ? `<div class="feedback ${feedback.correct?'ok':'miss'}" role="status"><strong>${feedback.correct?'回答正确':'这题答错了'}</strong>${q[4]?.[selected] ? `<p><strong>易错点</strong> ${q[4][selected]}</p>` : ''}<p>${q[3]}</p><p>${feedback.message}</p></div>${feedback.correct ? href(mode==='review'?'practice':nextRoute(p),mode==='review'?'返回复习计划':pendingMilestone(p)?'挑战阶段小测':next(p)?'继续下一单元':'查看学习成就','button') + (mode==='lesson'?href('tree/'+p.id,'查看技能树','button secondary'):'') : `<div class="actions"><button class="button" data-action="retry">${p.practice?.[l.id] ? '换题再试' : '再试一次'}</button>${mode==='lesson' && !l.project && !status(p,l) ? '<button class="button secondary" data-action="defer">先学下一节</button>' : ''}${href('today','查看首页','button secondary')}</div>`}` : ''}</section>`;
+  ${answered ? `<div class="feedback ${feedback.correct?'ok':'miss'}" role="status"><strong>${feedback.correct?'回答正确':'这题答错了'}</strong>${q[4]?.[selected] ? `<p><strong>易错点</strong> ${q[4][selected]}</p>` : ''}<p>${q[3]}</p><p>${feedback.message}</p></div>${feedback.correct ? href(mode==='recap'?'today':mode==='review'?'practice':nextRoute(p),mode==='recap'?'回到今天':mode==='review'?'返回复习计划':pendingMilestone(p)?'挑战阶段小测':next(p)?'继续下一单元':'查看学习成就','button') + (mode==='lesson'?href('tree/'+p.id,'查看技能树','button secondary'):'') : `<div class="actions"><button class="button" data-action="retry">${mode!=='recap' && p.practice?.[l.id] ? '换题再试' : '再试一次'}</button>${mode==='lesson' && !l.project && !status(p,l) ? '<button class="button secondary" data-action="defer">先学下一节</button>' : ''}${href('today','查看首页','button secondary')}</div>`}` : ''}</section>`;
 }
 
 function lessonPage(p,l) {
@@ -490,13 +563,15 @@ const sourceLink = ([label,url]) => `<a class="text-link" href="${esc(url)}" tar
 
 function intelligence(filter='all') {
   const filters = {all:'全部',...intel.categories,saved:'已关注'};
+  const checked=Object.values(intelChecked).filter(stamp=>typeof stamp==='string').sort().at(-1);
+  const latestCheck=checked ? '最近检查 '+esc(checked.slice(0,16).replace('T',' '))+'（北京时间）。' : '';
   const articles = intel.items.filter(item=>filter==='all' || item.category===filter ||
     (filter==='saved' && data.watch.includes(item.id)));
   if (filter==='all' || filter==='materials') {
     articles.sort((a,b)=>Number(b.id==='copper-futures')-Number(a.id==='copper-futures'));
   }
   return `${back('today','今天')}${heading('采购与供应链','供应链情报','关注新闻、经营指标与材料价格，并练习把信息用到采购决策中。')}
-  <p class="hint">${intelStatus==='online' ? '已读取线上简报。各类来源的检查时间见下方，条目日期为来源发布日期。' : intelStatus==='unavailable' ? '暂时无法读取更新，显示已载入的简报。' : `本地随附简报整理于 ${intel.updated}。上线后由服务器提供更新。`}</p>
+  <p class="hint">${intelStatus==='online' ? latestCheck+'每天 18:15 定时检查，数据按来源发布节奏更新。' : intelStatus==='unavailable' ? '暂时无法读取更新，显示已载入的简报。' : `本地随附简报整理于 ${intel.updated}。上线后由服务器提供更新。`}</p>
   <nav class="intel-filters" aria-label="资讯筛选">${Object.entries(filters).map(([key,label])=>
     `<a href="#intel/${key}" ${key===filter?'aria-current="page"':''}>${label}</a>`).join('')}</nav>
   <div class="intel-grid">${articles.map(item=>href(`signal/${item.id}`,`<div class="section-title">${pill(intel.categories[item.category])}<small>${item.date}</small></div>
@@ -659,7 +734,7 @@ function me() {
   const notes = packs.flatMap(p=>p.lessons.filter(l=>data.notes[keyOf(p,l)]).map(l=>({p,l})));
   const reports = packs.flatMap(p=>p.lessons.filter(l=>data.reports[keyOf(p,l)]).map(l=>({p,l,r:data.reports[keyOf(p,l)]})));
   return `${heading('学习记录','我的','查看已通过的节点、课程笔记和实战成果。')}
-  <div class="stack">${levelSummary()}${celebrations()}<section class="card panel"><h2>课程进度</h2>${packs.map(p=>href(`pack/${p.id}`,`<span><strong>${p.title}</strong><small>${p.goal}</small></span>${pill(`${known(p)} / ${p.lessons.length}`)}`,'review-row')).join('')}</section>
+  <div class="stack">${levelSummary()}${streakPanel()}${celebrations()}<section class="card panel"><h2>课程进度</h2>${packs.map(p=>href(`pack/${p.id}`,`<span><strong>${p.title}</strong><small>${p.goal}</small></span>${pill(`${known(p)} / ${p.lessons.length}`)}`,'review-row')).join('')}</section>
   <section class="card panel"><h2>课程笔记</h2>${notes.length ? notes.map(({p,l})=>href(courseRoute(p,l),`<span><strong>${l.title}</strong><small class="note-preview">${esc(data.notes[keyOf(p,l)])}</small></span>${icon('arrow')}`,'review-row')).join('') : '<p>在任意学习节点保存笔记，随后可在这里查看。</p>'}</section>
   <section class="card panel"><h2>实战成果</h2>${reports.length ? reports.map(({p,l,r})=>href(courseRoute(p,l),`<span><strong>${p.title}</strong><small>OTIF ${(r.passed/r.eligible*100).toFixed(1)}% · ${status(p,l)==='done'?'已通过验证':'待完成验证'}</small><small class="note-preview">${esc(r.summary)}</small></span>${icon('arrow')}`,'review-row')).join('') : '<p>完成月报实战后，可在这里查阅已保存的成果。</p>'}</section></div>`;
 }
@@ -677,7 +752,7 @@ function context() {
 
 function render(resetScroll=false) {
   const {page,p,l} = context();
-  const currentTab = ({levels:'me',bonus:'me',tree:'today',checkpoint:'today','ten-days':'today',career:'today',mission:'today',intel:'today',signal:'today',pack:'library',ai:'library',review:'practice',lesson:'today',diagnosis:'today'})[page] || page;
+  const currentTab = ({recap:'today',streak:'me',levels:'me',bonus:'me',tree:'today',checkpoint:'today','ten-days':'today',career:'today',mission:'today',intel:'today',signal:'today',pack:'library',ai:'library',review:'practice',lesson:'today',diagnosis:'today'})[page] || page;
   document.querySelector('#nav').innerHTML = tabs.map(([id,symbol,label])=>`<a href="#${id}" ${currentTab===id?'aria-current="page"':''}>${icon(symbol)}<span>${label}</span></a>`).join('');
   const [,slug] = location.hash.slice(1).split('/');
   const career = page==='career' ? data.careers.find(item=>item.id===slug) : undefined;
@@ -691,6 +766,7 @@ function render(resetScroll=false) {
   else if (page==='library') content=library();
   else if (page==='practice') content=practice();
   else if (page==='me') content=me();
+  else if (page==='streak') content=back('today','今天')+heading('学习成就','连续学习')+streakPanel()+levelSummary();
   else if (page==='levels') content=growthPage();
   else if (page==='bonus') content=bonusPage(slug);
   else if (page==='tree' && p) content=`<div class="tree-title">${back('today','今天')}<h1>${p.title} · 技能树</h1></div>${skillTree(p)}`;
@@ -698,6 +774,7 @@ function render(resetScroll=false) {
   else if (page==='diagnosis' && p) content=diagnosis(p);
   else if (page==='checkpoint' && p && milestoneEnds(p).includes(Number(location.hash.split('/')[2]))) content=checkpointPage(p,Number(location.hash.split('/')[2]));
   else if (page==='lesson' && l && allowed(p,l)) content=lessonPage(p,l);
+  else if (page==='recap' && l && dailyRecap()?.lesson===l) content=recapPage(p,l);
   else if (page==='review' && l && data.errors[keyOf(p,l)]) content=reviewPage(p,l,data.errors[keyOf(p,l)]);
   else if (page==='ai') content=`${back('library','知识库')}${heading('离线预览','AI 学习助手','未来可通过接口获取个人课程草稿。')}<div class="card panel"><button class="button secondary" data-action="ai">检查连接状态</button><p id="ai-status" role="status"></p></div>`;
   else if (page==='today') content=today();
@@ -731,6 +808,9 @@ function recordAnswer(p,l,mode,choice) {
     }
     progress.deferred=progress.deferred.filter(id=>id!==l.id);
     message=`「${l.title}」已点亮。今天已完成 ${todayCount()} 个单元。`;
+  } else if (mode==='recap') {
+    credit('recap');
+    message='每日回顾已完成，今天的学习已记下。';
   } else if(previous.due>Date.now()) {
     message=`本次为提前练习，下次复习仍安排在 ${date(previous.due)}。`;
   } else {
@@ -984,6 +1064,20 @@ main.addEventListener('submit',event=>{
 function refreshIntelOnEntry() {
   if (['intel','signal','mission'].includes(context().page)) void refreshIntel();
 }
+let displayedDay=dayKey();
+function refreshVisiblePage() {
+  if (document.hidden) return;
+  const currentDay=dayKey();
+  if (currentDay!==displayedDay) {
+    displayedDay=currentDay;
+    if (context().page==='recap') location.hash='today';
+    if (['today','me','levels','streak'].includes(context().page)) render();
+  }
+  refreshIntelOnEntry();
+}
+document.addEventListener('visibilitychange',refreshVisiblePage);
+window.addEventListener('pageshow',refreshVisiblePage);
+setInterval(refreshVisiblePage,15*60*1000);
 window.addEventListener('hashchange',()=>{feedback=null; selected=null; render(true); refreshIntelOnEntry();});
 render();
 refreshIntelOnEntry();

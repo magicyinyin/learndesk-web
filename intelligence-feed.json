@@ -1,25 +1,70 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-11-26T22:36:41+08:00",
-    "operations": "2026-11-26T22:36:41+08:00",
-    "news": "2026-11-26T22:36:41+08:00",
-    "futures": "2026-11-26T22:43:29+08:00"
+    "materials": "2026-12-07T13:30:12+08:00",
+    "operations": "2026-12-07T13:30:12+08:00",
+    "news": "2026-12-07T13:30:12+08:00",
+    "futures": "2026-12-07T13:30:12+08:00"
   },
   "items": [
     {
       "id": "copper-futures",
       "category": "materials",
-      "date": "2026-11-26",
+      "date": "2026-12-04",
       "title": "沪铜 CU2701",
-      "metric": "88,770 元/吨",
+      "metric": "93,110 元/吨",
       "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 -1.10%",
+      "change": "较同合约前结算 -1.06%",
       "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
       "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
       "source": [
         "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261126&query_options=1&query_params=kx&query_product_code=cu_f"
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261204&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
+    {
+      "id": "copper",
+      "category": "materials",
+      "date": "2026-12-03",
+      "title": "国内 1# 电解铜",
+      "metric": "96,643.3 元/吨",
+      "period": "2026年11月下旬 · 流通市场监测价",
+      "change": "较上期 -10.3%",
+      "summary": "监测规格为电解铜（1#）。采购比价时可核对规格、计价周期、加工费和运费。",
+      "source": [
+        "国家统计局 · 流通领域市场价格",
+        "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html"
+      ],
+      "price": 96643.3,
+      "priorPrice": 107780.7
+    },
+    {
+      "id": "steel",
+      "category": "materials",
+      "date": "2026-12-03",
+      "title": "热轧普通板卷",
+      "metric": "3,173.1 元/吨",
+      "period": "2026年11月下旬 · 流通市场监测价",
+      "change": "较上期 -0.3%",
+      "summary": "监测规格为热轧普通板卷（4.75—11.5mm，Q235）。采购比价时可核对规格、计价周期、加工费和运费。",
+      "source": [
+        "国家统计局 · 流通领域市场价格",
+        "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html"
+      ],
+      "price": 3173.1,
+      "priorPrice": 3182.9
+    },
+    {
+      "id": "pmi",
+      "category": "operations",
+      "date": "2026-11-30",
+      "title": "中国制造业 PMI",
+      "metric": "49.4%",
+      "period": "2026年11月 · 制造业 PMI",
+      "summary": "可结合新订单、购进价格及自家库存数据观察需求和成本变化。",
+      "source": [
+        "国家统计局 · 中国采购经理指数",
+        "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
       ]
     },
     {
@@ -31,51 +76,6 @@
       "source": [
         "联合国贸发会议 TrainForTrade · 原文",
         "https://tft.unctad.org/en/2026/11/26/review-of-maritime-transport-2026/"
-      ]
-    },
-    {
-      "id": "copper",
-      "category": "materials",
-      "date": "2026-11-23",
-      "title": "国内 1# 电解铜",
-      "metric": "107,780.7 元/吨",
-      "period": "2026年11月中旬 · 流通市场监测价",
-      "change": "较上期 -1.8%",
-      "summary": "监测规格为电解铜（1#）。采购比价时可核对规格、计价周期、加工费和运费。",
-      "source": [
-        "国家统计局 · 流通领域市场价格",
-        "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html"
-      ],
-      "price": 107780.7,
-      "priorPrice": 109779.3
-    },
-    {
-      "id": "steel",
-      "category": "materials",
-      "date": "2026-11-23",
-      "title": "热轧普通板卷",
-      "metric": "3,182.9 元/吨",
-      "period": "2026年11月中旬 · 流通市场监测价",
-      "change": "较上期 -0.8%",
-      "summary": "监测规格为热轧普通板卷（4.75—11.5mm，Q235）。采购比价时可核对规格、计价周期、加工费和运费。",
-      "source": [
-        "国家统计局 · 流通领域市场价格",
-        "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html"
-      ],
-      "price": 3182.9,
-      "priorPrice": 3207.3
-    },
-    {
-      "id": "pmi",
-      "category": "operations",
-      "date": "2026-10-31",
-      "title": "中国制造业 PMI",
-      "metric": "49.3%",
-      "period": "2026年10月 · 制造业 PMI",
-      "summary": "可结合新订单、购进价格及自家库存数据观察需求和成本变化。",
-      "source": [
-        "国家统计局 · 中国采购经理指数",
-        "https://www.stats.gov.cn/sj/zxfb/202610/t20261031_1965718.html"
       ]
     }
   ]

@@ -251,3 +251,32 @@ details summary{cursor:pointer;color:var(--green);font-weight:700;font-size:14px
 .reward-link{pointer-events:auto;display:inline-flex;color:#ffebae;font-size:13px;font-weight:700;padding:8px 0 0}
 .reward-toast.level-up b{font-size:14px}
 @media(max-width:380px){.level-top{gap:5px}.daily-progress .level-summary{padding:10px}.level-top strong{font-size:14px}.level-medal{gap:4px}.daily-progress h2{font-size:18px}}
+.streak-mini{grid-column:1/-1;border-top:1px solid #dce6d0}
+.streak-top,.study-week,.study-week i,.streak-seal{display:flex;align-items:center;justify-content:space-between}
+.streak-top{gap:8px;min-height:38px}
+.streak-top>strong{font-size:16px}
+.study-week{gap:4px;margin-bottom:8px}
+.study-week>span{display:grid;justify-items:center;gap:6px;flex:1}
+.study-week i{width:25px;height:25px;background:#fff;border:1px solid #d7e1d1;border-radius:50%;justify-content:center}
+.study-week .is-today i{outline:2px solid #91b769;outline-offset:2px}
+.study-week .studied i{background:#277150;color:#fff;border-color:#277150}
+.study-week svg{width:16px;height:16px;stroke-width:2.6}
+.streak-mini p,.streak-panel p{font-size:13px;line-height:1.6}
+.streak-badges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.streak-award{display:grid;justify-items:center;text-align:center;gap:6px;background:#f2f5ef;color:#52695c;border-radius:16px;padding:16px 6px;font-size:12px}
+.streak-award strong{font-size:16px}
+.streak-seal{position:relative;justify-content:center;width:60px;height:60px;gap:2px;border-radius:50%;background:#e1e7dc;border:3px double #afc0ad}
+.streak-seal b{font-size:19px}
+.streak-seal svg{width:16px;height:16px}
+.streak-award.earned{color:#714612;background:#fff8e4}
+.earned .streak-seal{background:radial-gradient(circle at 35% 22%,#fff5b9,#f3c460);border-color:#d69a37;box-shadow:0 4px 0 #e7b654}
+.earned:last-child .streak-seal{color:#ffedac;border-color:#ffda6e;background:linear-gradient(145deg,#43826a,#163f36)}
+.streak-panel+.level-summary{margin-top:15px}
+@media(max-width:370px){
+ .daily-progress{padding:12px;column-gap:6px}
+ .daily-progress h2{font-size:16px}
+ .daily-dots{gap:3px}
+ .daily-dots span{width:24px;height:24px}
+ .daily-progress>div:first-child p{font-size:12px}
+ .streak-award span{font-size:11px}
+}
