@@ -86,6 +86,13 @@ const entries = () => Object.entries(data.errors).flatMap(([key,e])=>{
 }).sort((a,b)=>a.due-b.due);
 const date = ms => new Date(ms).toLocaleDateString('zh-CN',{month:'numeric',day:'numeric'});
 const dueLabel = e => e.due <= Date.now() ? '现在可复习' : `${date(e.due)}复习`;
+function homeDueLabel({due}) {
+  const now = new Date();
+  if (due <= now.getTime()) return '现在可复习';
+  const localDay = d => Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+  const days = (localDay(new Date(due)) - localDay(now)) / day;
+  return ['今天稍后复习', '明天复习', '后天复习'][days] || `${days} 天后复习`;
+}
 const heading = (eyebrow,title,subtitle='') => `<header class="heading"><p class="eyebrow">${eyebrow}</p><h1>${title}</h1>${subtitle ? `<p>${subtitle}</p>` : ''}</header>`;
 const back = (route,label) => href(route,`${icon('back')}${label}`,'back');
 const pill = text => `<span class="pill">${text}</span>`;
@@ -150,8 +157,9 @@ function streakPanel(compact=false) {
     const date=new Date((todaySerial-6+i)*day);
     const key=date.toISOString().slice(0,10);
     const learned=Boolean(data.activity[key]?.length);
-    return `<span aria-label="${key} ${learned?'已学习':'未学习'}" class="${learned?'studied':''} ${i===6?'is-today':''}">
-      <small>${i===6?'今天':date.getUTCDate()+'日'}</small><i>${learned?icon('check'):''}</i></span>`;
+    const relative=i===6?'今天':i===5?'昨天':`${6-i} 天前`;
+    return `<span role="img" aria-label="${compact?relative:key} ${learned?'已学习':'未学习'}" class="${learned?'studied':''} ${i===6?'is-today':''}">
+      ${compact?'':`<small>${i===6?'今天':date.getUTCDate()+'日'}</small>`}<i>${learned?icon('check'):''}</i></span>`;
   }).join('');
   const recap=dailyRecap();
   const headline=current?`连续学习 ${current} 天`:'开启连续学习';
@@ -259,7 +267,7 @@ function today() {
     <section><div class="section-title"><h2>复习计划</h2>${href('practice',`查看全部 ${icon('arrow')}`,'text-link')}</div>
     <div class="card review-card"><div class="icon-tile warm">${icon('repeat')}</div><h3>${due.length ? `${due.length} 项待复习` : queue.length ? '已安排下次复习' : '今天暂无待复习'}</h3>
     <p>${queue.length ? '从薄弱知识出发，用新案例验证掌握情况。' : '答错的题会自动记录，并在这里安排复习。'}</p>
-    ${queue.slice(0,3).map(e=>href(reviewRoute(e.p,e.l),`<span><strong>${e.l.skill}</strong><small>${dueLabel(e)}</small></span>${icon('arrow')}`,'review-row')).join('')}</div>
+    ${queue.slice(0,3).map(e=>href(reviewRoute(e.p,e.l),`<span><strong>${e.l.skill}</strong><small>${homeDueLabel(e)}</small></span>${icon('arrow')}`,'review-row')).join('')}</div>
   ${careerEntry()}
   ${href('mission', `<span class="icon-tile">${icon('target')}</span><span><strong>采购决策室</strong><small>供应商要求锁量，库存只够六天，你会怎么下单？</small></span>${icon('arrow')}`, 'card intel-entry mission-entry')}
   ${intel ? href('intel', `<span class="icon-tile">${icon('chart')}</span><span><strong>供应链情报</strong><small>海运热点 · 经营指标 · 铜价与材料</small></span>${icon('arrow')}`, 'card intel-entry') : ''}
