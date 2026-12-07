@@ -107,10 +107,11 @@ const todayCount = () => (data.activity[dayKey()] || []).length;
 function credit(unit, announce=true) {
   const daily = data.activity[dayKey()] ??= [];
   if (daily.includes(unit)) return;
+  const prior=totalPoints();
   daily.push(unit);
-  const title=unit.startsWith('checkpoint/')?'小测通关':unit.includes('/review/')?'复习完成':
+  const title=unit.startsWith('challenge/')?'挑战完成':unit.startsWith('checkpoint/')?'小测通关':unit.includes('/review/')?'复习完成':
     unit.endsWith('/2')?'新技能已点亮':'单元完成';
-  if (announce) celebrate(unit,title);
+  if (announce) celebrate(title,prior);
 }
 const milestoneEnds = p => [3,6,9].filter(end=>end<p.lessons.length).concat(p.lessons.length);
 const cleared = (p,end) => Boolean(data.checkpoints[p.id+'/'+end]);
@@ -175,8 +176,9 @@ function today() {
   const focus = diagnosed ? (pendingMilestone(p)?'开始阶段小测':next(p)?'继续下一单元':'查看学习成果') : '开始能力诊断';
   return `${heading('学习工作台','今天','每天前进一步，完成一个真实的工作目标。')}
   <section class="card panel daily-progress"><div><h2>今天完成 ${count} 个单元</h2>
-  <p>${count>=dailyGoal?`今日目标已达成${count>dailyGoal?`，多完成了 ${count-dailyGoal} 个`:''}！`:`再完成 ${dailyGoal-count} 个就达成今日目标。`}</p></div>
-  <div class="daily-dots" aria-hidden="true">${Array.from({length:dailyGoal},(_,i)=>`<span class="${i<count?'lit':''}">${icon(i<count?'check':'spark')}</span>`).join('')}</div></section>
+  <p>${count>=dailyGoal?`今日达标奖励 +${dailyBonus} 星光`:`再完成 ${dailyGoal-count} 个，额外得 ${dailyBonus} 星光。`}</p></div>
+  <div class="daily-dots" aria-hidden="true">${Array.from({length:dailyGoal},(_,i)=>`<span class="${i<count?'lit':''}">${icon(i<count?'check':'spark')}</span>`).join('')}</div>
+  ${levelSummary()}</section>
   <section class="hero">
     <div class="hero-art" aria-hidden="true"><span></span><span></span><span></span><b>↗</b></div>
     <div class="hero-content"><div class="hero-label"><i></i> 当前能力目标</div><h2>${p.goal}</h2><p>${p.description}</p>
@@ -206,11 +208,76 @@ const skillNames = {
 
 function pointsFor(token) {
   if (token.startsWith('checkpoint/')) return 20;
+  if (token.startsWith('challenge/')) return 10;
   return token.endsWith('/2') && !token.includes('/review/') ? 10 : 5;
 }
 
+const levels=window.learnDeskLevels;
+const dailyBonus=5;
+function levelIndex(points) {
+  return levels.filter(level=>level.points<=points).length-1;
+}
+
 function totalPoints() {
-  return Object.values(data.activity).flat().reduce((sum,token)=>sum+pointsFor(token),0);
+  return Object.values(data.activity).reduce((total,units)=>{
+    const earned=units.reduce((sum,token)=>sum+pointsFor(token),0);
+    return total+earned+(units.length>=dailyGoal?dailyBonus:0);
+  },0);
+}
+
+function levelSummary() {
+  const points=totalPoints();
+  const rank=levelIndex(points);
+  const current=levels[rank], upcoming=levels[rank+1];
+  const percent=upcoming ? (points-current.points)/(upcoming.points-current.points)*100 : 100;
+  const hint=upcoming ? `再得 ${upcoming.points-points} 星光，解锁「${upcoming.challenge.title}」` : '已达到最高等级，查看全部挑战和主题';
+  return href('levels',`<div class="level-top"><span class="level-medal">${icon('spark')} Lv.${rank+1}</span>
+    <strong>${current.name}</strong><span>${points} 星光 ${icon('arrow')}</span></div>
+    <div class="meter"><span style="width:${percent}%"></span></div><small>${hint}</small>`,'level-summary');
+}
+
+const hasWon = id => Object.values(data.activity).some(units=>units.includes('challenge/'+id));
+const challengeLevel = id => levels.find(level=>level.challenge?.id===id && level.challenge);
+const themeName = () => levels.find(level=>level.theme===data.treeTheme && level.points<=totalPoints())?.theme || 'grove';
+
+function growthPage() {
+  const points=totalPoints();
+  const current=levelIndex(points);
+  const completed=levels.filter(level=>level.challenge && hasWon(level.challenge.id)).length;
+  return `${back('today','今天')}${heading('我的成长','星光等级','各条学习路径共用星光。达到门槛自动解锁，使用奖励不会扣除星光。')}
+  <div class="stack">
+    <section class="card panel"><div class="section-title"><h2>Lv.${current+1} · ${levels[current].name}</h2>${pill(points+' 星光')}</div>
+    <p>每天完成 3 个单元，额外获得 ${dailyBonus} 星光。首次通过每个奖励挑战可得 10 星光。</p>
+    <p>已通过 ${completed} / ${levels.length-1} 个奖励挑战</p></section>
+    ${levels.map(({points:threshold,name,theme,themeName:label,challenge},i)=>{
+      const unlocked=points>=threshold;
+      const selected=theme && themeName()===theme;
+      return `<section class="card panel level-reward ${i===current?'at-level':''}">
+      <div class="section-title"><h2>Lv.${i+1} · ${name}</h2>${pill(unlocked?'已解锁':threshold+' 星光解锁')}</div>
+      ${challenge?`<p>实战 · ${challenge.title}</p>`:''}
+      ${theme?`<p class="theme-option"><i class="swatch ${theme}"></i>技能树主题 · ${label}</p>`:''}
+      ${unlocked?`<div class="actions">
+        ${challenge?href('bonus/'+challenge.id,hasWon(challenge.id)?'已通过 · 再练一次':'开始挑战','button'):''}
+        ${theme?`<button class="button secondary" data-action="theme" data-theme="${theme}" aria-pressed="${selected}">${selected?'正在使用':'换上主题'}</button>`:''}
+        ${selected?href('tree/'+active().id,'看技能树','text-link'):''}</div>`:`<p>${icon('lock')} 还差 ${threshold-points} 星光</p>`}</section>`;
+    }).join('')}
+  </div>`;
+}
+
+function bonusPage(id) {
+  const level=challengeLevel(id);
+  if (!level || totalPoints()<level.points) return empty('挑战尚未解锁','继续完成学习单元，积累星光后再来。','levels','查看等级');
+  const {challenge}=level;
+  const answers=feedback?.challenge===id ? feedback.answers : null;
+  const passed=answers && challenge.questions.every((q,i)=>answers[i]===q[2]);
+  return `${back('levels','星光等级')}${heading('奖励挑战 · 虚构情境',challenge.title,challenge.brief)}
+  <form id="bonus" class="stack" data-challenge="${id}">
+  ${challenge.questions.map(([prompt,options,correct,explanation],i)=>`<fieldset class="card panel"><legend>${prompt}</legend>
+    ${options.map((option,j)=>`<label class="radio"><input required type="radio" name="bonus${i}" value="${j}" ${answers?.[i]===j?'checked':''} ${passed?'disabled':''}>${option}</label>`).join('')}
+    ${answers?`<div class="feedback ${answers[i]===correct?'ok':'miss'}"><strong>${answers[i]===correct?'正确':'再想一想'}</strong><p>${explanation}</p></div>`:''}</fieldset>`).join('')}
+  ${passed?`<div class="card panel"><h2>挑战已通过</h2><p>${feedback.first?'已获得 10 星光，计入今日单元。':'本次为复练，首次通关星光已领取。'}</p>${href('levels','查看解锁奖励','button')}</div>`:
+    `<button class="button">${answers?'重新提交':'提交挑战'}</button>`}
+  </form>`;
 }
 
 // Draw each stage from its junction on the trunk, with a separate twig for each skill.
@@ -275,8 +342,8 @@ function skillTree(p) {
   });
   const complete=cleared(p,p.lessons.length);
   const hint=complete?'整棵技能树已点亮':!plan(p).diagnosed?'先完成能力诊断，确定你的起点':pendingMilestone(p)?'已解锁小测，点击金色关卡开始':`下一项 · ${next(p)?.title || '综合小测'}`;
-  return `<div class="tree-board card">
-    <div class="tree-summary"><strong>已点亮 ${known(p)} / ${p.lessons.length}</strong>${href('me',icon('spark')+' '+totalPoints()+' 星光','points-link')}</div>
+  return `<div class="tree-board card ${themeName()}">
+    <div class="tree-summary"><strong>已点亮 ${known(p)} / ${p.lessons.length}</strong>${href('levels',icon('spark')+' Lv.'+(levelIndex(totalPoints())+1)+' · '+totalPoints()+' 星光','points-link')}</div>
     <div class="tree-canvas" style="height:${height}px" role="group" aria-label="${p.title}技能树，从树根向上学习">
       <svg class="tree-art" viewBox="0 0 360 ${height}" preserveAspectRatio="none" aria-hidden="true">
         ${foliage.join('')}
@@ -293,21 +360,25 @@ function skillTree(p) {
   </div>`;
 }
 
-function celebrate(token,title,points=pointsFor(token)) {
-  const large=points>=10;
+function celebrate(title,prior) {
+  const total=totalPoints(), points=total-prior;
+  const rank=levelIndex(total), promoted=rank>levelIndex(prior);
+  const large=points>=10 || promoted;
   document.querySelector('.reward-toast')?.remove();
   const toast=document.createElement('div');
-  toast.className='reward-toast'+(large?' big-win':'');
+  toast.className='reward-toast'+(large?' big-win':'')+(promoted?' level-up':'');
   toast.setAttribute('role','status');
   const sparks=Array.from({length:large?14:6},(_,i)=>{
     const angle=i*2.4, radius=large?62+i%3*16:45;
     return `<i style="--x:${Math.cos(angle)*radius}px;--y:${Math.sin(angle)*radius}px"></i>`;
   }).join('');
   toast.innerHTML=`<div class="reward-star">${icon('spark')}${sparks}</div>
-    <div><strong>${esc(title)}</strong><small>${todayCount()===dailyGoal?'今日目标达成 · ':''}累计 ${totalPoints()} 星光</small></div>
+    <div><strong>${promoted?`升级到 Lv.${rank+1} · ${levels[rank].name}`:esc(title)}</strong>
+    <small>${todayCount()===dailyGoal?'含每日奖励 +5 · ':''}${promoted?'已解锁「'+levels[rank].challenge.title+'」':'累计 '+total+' 星光'}</small>
+    ${promoted?href('levels','查看新奖励 →','reward-link'):''}</div>
     <b>+${points} 星光</b>`;
   document.body.append(toast);
-  setTimeout(()=>toast.remove(),large?3000:2100);
+  setTimeout(()=>toast.remove(),promoted?4700:large?3000:2100);
 }
 
 function library() {
@@ -588,7 +659,7 @@ function me() {
   const notes = packs.flatMap(p=>p.lessons.filter(l=>data.notes[keyOf(p,l)]).map(l=>({p,l})));
   const reports = packs.flatMap(p=>p.lessons.filter(l=>data.reports[keyOf(p,l)]).map(l=>({p,l,r:data.reports[keyOf(p,l)]})));
   return `${heading('学习记录','我的','查看已通过的节点、课程笔记和实战成果。')}
-  <div class="stack">${celebrations()}<section class="card panel"><h2>课程进度</h2>${packs.map(p=>href(`pack/${p.id}`,`<span><strong>${p.title}</strong><small>${p.goal}</small></span>${pill(`${known(p)} / ${p.lessons.length}`)}`,'review-row')).join('')}</section>
+  <div class="stack">${levelSummary()}${celebrations()}<section class="card panel"><h2>课程进度</h2>${packs.map(p=>href(`pack/${p.id}`,`<span><strong>${p.title}</strong><small>${p.goal}</small></span>${pill(`${known(p)} / ${p.lessons.length}`)}`,'review-row')).join('')}</section>
   <section class="card panel"><h2>课程笔记</h2>${notes.length ? notes.map(({p,l})=>href(courseRoute(p,l),`<span><strong>${l.title}</strong><small class="note-preview">${esc(data.notes[keyOf(p,l)])}</small></span>${icon('arrow')}`,'review-row')).join('') : '<p>在任意学习节点保存笔记，随后可在这里查看。</p>'}</section>
   <section class="card panel"><h2>实战成果</h2>${reports.length ? reports.map(({p,l,r})=>href(courseRoute(p,l),`<span><strong>${p.title}</strong><small>OTIF ${(r.passed/r.eligible*100).toFixed(1)}% · ${status(p,l)==='done'?'已通过验证':'待完成验证'}</small><small class="note-preview">${esc(r.summary)}</small></span>${icon('arrow')}`,'review-row')).join('') : '<p>完成月报实战后，可在这里查阅已保存的成果。</p>'}</section></div>`;
 }
@@ -606,7 +677,7 @@ function context() {
 
 function render(resetScroll=false) {
   const {page,p,l} = context();
-  const currentTab = ({tree:'today',checkpoint:'today','ten-days':'today',career:'today',mission:'today',intel:'today',signal:'today',pack:'library',ai:'library',review:'practice',lesson:'today',diagnosis:'today'})[page] || page;
+  const currentTab = ({levels:'me',bonus:'me',tree:'today',checkpoint:'today','ten-days':'today',career:'today',mission:'today',intel:'today',signal:'today',pack:'library',ai:'library',review:'practice',lesson:'today',diagnosis:'today'})[page] || page;
   document.querySelector('#nav').innerHTML = tabs.map(([id,symbol,label])=>`<a href="#${id}" ${currentTab===id?'aria-current="page"':''}>${icon(symbol)}<span>${label}</span></a>`).join('');
   const [,slug] = location.hash.slice(1).split('/');
   const career = page==='career' ? data.careers.find(item=>item.id===slug) : undefined;
@@ -620,6 +691,8 @@ function render(resetScroll=false) {
   else if (page==='library') content=library();
   else if (page==='practice') content=practice();
   else if (page==='me') content=me();
+  else if (page==='levels') content=growthPage();
+  else if (page==='bonus') content=bonusPage(slug);
   else if (page==='tree' && p) content=`<div class="tree-title">${back('today','今天')}<h1>${p.title} · 技能树</h1></div>${skillTree(p)}`;
   else if (page==='pack' && p) content=packPage(p);
   else if (page==='diagnosis' && p) content=diagnosis(p);
@@ -682,6 +755,14 @@ main.addEventListener('click',async event=>{
   if(!button) return;
   const {page,p,l}=context();
   switch(button.dataset.action) {
+    case 'theme': {
+      const theme=levels.find(level=>level.theme===button.dataset.theme);
+      if (!theme || totalPoints()<theme.points) return;
+      data.treeTheme=theme.theme;
+      save();
+      render();
+      break;
+    }
     case 'tree-info': {
       const pack=packs.find(item=>item.id===button.dataset.pack);
       const lesson=pack.lessons.find(item=>item.id===button.dataset.skill);
@@ -786,7 +867,22 @@ main.addEventListener('submit',event=>{
   event.preventDefault();
   const form=event.target, values=new FormData(form);
   const {p,l}=context();
-  if (form.id==='checkpoint') {
+  if (form.id==='bonus') {
+    const id=form.dataset.challenge;
+    const level=challengeLevel(id);
+    if (!level || totalPoints()<level.points) return;
+    const questions=level.challenge.questions;
+    const answers=questions.map((_,i)=>Number(values.get('bonus'+i)??-1));
+    const passed=questions.every((question,i)=>answers[i]===question[2]);
+    const first=passed && !hasWon(id);
+    if (first) {
+      credit('challenge/'+id);
+      save();
+    }
+    feedback={challenge:id,answers,first};
+    render();
+    document.querySelector('#bonus .feedback')?.scrollIntoView({block:'nearest'});
+  } else if (form.id==='checkpoint') {
     const end=Number(form.dataset.end);
     const results={};
     for (const [id,answer] of values) {
@@ -849,6 +945,7 @@ main.addEventListener('submit',event=>{
   } else if(form.id==='diagnosis') {
     const progress=mutatePlan(p);
     const priorCount=progress.done.length;
+    const priorPoints=totalPoints();
     // Validate a consecutive foundation. Existing progress survives a retake.
     for (const [index,[,,answer,lessonIndex]] of p.diagnosis.entries()) {
       if(Number(values.get(`d${index}`))!==answer) break;
@@ -860,7 +957,7 @@ main.addEventListener('submit',event=>{
       progress.deferred=progress.deferred.filter(item=>item!==id);
     }
     const verified=progress.done.length-priorCount;
-    if (verified) celebrate('diagnosis',`点亮 ${verified} 项基础技能`,verified*10);
+    if (verified) celebrate(`点亮 ${verified} 项基础技能`,priorPoints);
     progress.diagnosed=true;
     data.active=p.id;
     save();
