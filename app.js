@@ -43,7 +43,7 @@ async function refreshIntel() {
   }
 }
 const storageKey = 'learndesk.preview.v1';
-const fresh = {active:'buyer', plans:{}, notes:{}, errors:{}, reports:{}, watch:[], mission:{}, careers:[], activeCareer:null, dailyWork:{}};
+const fresh = {active:'buyer', plans:{}, notes:{}, errors:{}, reports:{}, watch:[], mission:{}, careers:[], activeCareer:null, dailyWork:{}, micro:{}, activity:{}, checkpoints:{}};
 let data = structuredClone(fresh);
 let storageFailed = false;
 try {
@@ -101,6 +101,59 @@ const tabs = [['today','home','今天'],['library','book','知识库'],['practic
 let feedback = null;
 let selected = null;
 
+const dailyGoal = 3;
+const dayKey = () => new Date().toLocaleDateString('sv-SE');
+const todayCount = () => (data.activity[dayKey()] || []).length;
+function credit(unit) {
+  const daily = data.activity[dayKey()] ??= [];
+  if (!daily.includes(unit)) daily.push(unit);
+}
+const milestoneEnds = p => [3,6,9].filter(end=>end<p.lessons.length).concat(p.lessons.length);
+const cleared = (p,end) => Boolean(data.checkpoints[p.id+'/'+end]);
+const milestoneReady = (p,end) => p.lessons.slice(0,end).every(l=>status(p,l)==='done') &&
+  milestoneEnds(p).filter(prior=>prior<end).every(prior=>cleared(p,prior));
+const pendingMilestone = p => milestoneEnds(p).find(end=>!cleared(p,end) && milestoneReady(p,end));
+const checkpointRoute = (p,end) => `checkpoint/${p.id}/${end}`;
+const nextRoute = p => {
+  const end=pendingMilestone(p);
+  const lesson=next(p);
+  return end ? checkpointRoute(p,end) : lesson ? courseRoute(p,lesson) : 'me';
+};
+const unitStep = (p,l) => data.micro[keyOf(p,l)] || 0;
+const allowed = (p,l) => Boolean(status(p,l)) || (plan(p).diagnosed && next(p)===l && !pendingMilestone(p));
+
+function celebrations() {
+  const total=packs.reduce((sum,p)=>sum+known(p),0);
+  const quizzes=Object.keys(data.checkpoints).length;
+  const awards=[
+    [Object.keys(data.activity).length>0,'迈出第一步'],
+    [Object.values(data.activity).some(d=>d.length>=dailyGoal),'三单元达标'],
+    [quizzes>0,'阶段通关'],
+    [packs.some(p=>cleared(p,p.lessons.length)),'整条路径点亮']
+  ];
+  return `<section class="card panel"><h2>学习成就</h2><p>已点亮 ${total} 项技能 · 已通过 ${quizzes} 次阶段小测</p>
+  <ul class="awards">${awards.map(([earned,name])=>`<li class="${earned?'earned':''}">${icon(earned?'spark':'lock')} ${name}<small>${earned?'已达成':'待解锁'}</small></li>`).join('')}</ul></section>`;
+}
+
+function checkpointPage(p,end) {
+  const ends=milestoneEnds(p), index=ends.indexOf(end);
+  const start=index===ends.length-1 ? 0 : (ends[index-1] || 0);
+  const lessons=p.lessons.slice(start,end);
+  // Sample across the course in the final checkpoint rather than repeating the last lesson.
+  const questions=index===ends.length-1 && lessons.length>3
+    ? [lessons[0],lessons[Math.floor(lessons.length/2)],lessons.at(-1)] : lessons;
+  const result=feedback?.checkpoint===end && feedback?.pack===p.id ? feedback.results : null;
+  const pass=cleared(p,end);
+  if (!pass && !milestoneReady(p,end)) return empty('小测尚未开启','点亮这一段的技能后再来小测。',`pack/${p.id}`,'查看技能树');
+  return `${back(`pack/${p.id}`,'技能树')}${heading(p.title,index===ends.length-1?'综合小测':`第 ${index+1} 阶段小测`,`${questions.length} 题 · 全部答对后解锁进度`)}
+  ${pass ? `<section class="card panel"><h2>${icon('spark')} ${index===ends.length-1?'恭喜，整条技能路径已点亮':'阶段已通关'}</h2>
+    ${href(nextRoute(p),next(p)?'继续下一单元':'查看学习成就','button')}</section>` : `<form id="checkpoint" class="stack" data-end="${end}">
+    ${questions.map((l,i)=>`<fieldset class="card panel"><legend>${i+1}. ${l.review[0]}</legend>
+      ${l.review[1].map((option,j)=>`<label class="radio"><input required type="radio" name="${l.id}" value="${j}" ${result?.[l.id]?.choice===j?'checked':''}>${option}</label>`).join('')}
+      ${result?.[l.id] ? `<div class="feedback ${result[l.id].correct?'ok':'miss'}"><strong>${result[l.id].correct?'正确':'已记入错题'}</strong><p>${l.review[3]}</p></div>` : ''}</fieldset>`).join('')}
+    <button class="button">${result?'再提交一次':'提交阶段小测'}</button></form>`}`;
+}
+
 function progress(p) {
   const count = known(p);
   return `<div class="meter" role="progressbar" aria-label="已验证节点" aria-valuemin="0" aria-valuemax="${p.lessons.length}" aria-valuenow="${count}"><span style="width:${count / p.lessons.length * 100}%"></span></div>`;
@@ -108,24 +161,27 @@ function progress(p) {
 
 function today() {
   const p = active();
-  const l = next(p);
   const diagnosed = plan(p).diagnosed;
   const queue = entries().filter(e=>!e.mastered);
   const due = queue.filter(e=>e.due<=Date.now());
-  const target = diagnosed ? (l ? courseRoute(p,l) : 'me') : `diagnosis/${p.id}`;
-  const focus = diagnosed ? (l?.title || '查看学习成果') : '开始能力诊断';
+  const target = diagnosed ? nextRoute(p) : `diagnosis/${p.id}`;
+  const count=todayCount();
+  const focus = diagnosed ? (pendingMilestone(p)?'开始阶段小测':next(p)?'继续下一单元':'查看学习成果') : '开始能力诊断';
   return `${heading('学习工作台','今天','每天前进一步，完成一个真实的工作目标。')}
-  ${careerEntry()}
+  <section class="card panel daily-progress"><div><h2>今天完成 ${count} 个单元</h2>
+  <p>${count>=dailyGoal?`今日目标已达成${count>dailyGoal?`，多完成了 ${count-dailyGoal} 个`:''}！`:`再完成 ${dailyGoal-count} 个就达成今日目标。`}</p></div>
+  <div class="daily-dots" aria-hidden="true">${Array.from({length:dailyGoal},(_,i)=>`<span class="${i<count?'lit':''}">${icon(i<count?'check':'spark')}</span>`).join('')}</div></section>
   <section class="hero">
     <div class="hero-art" aria-hidden="true"><span></span><span></span><span></span><b>↗</b></div>
     <div class="hero-content"><div class="hero-label"><i></i> 当前能力目标</div><h2>${p.goal}</h2><p>${p.description}</p>
-    <div class="hero-progress"><span>路径进度</span><strong>${known(p)} / ${p.lessons.length} 节点</strong>${progress(p)}</div>
+    <div class="hero-progress"><span>路径进度</span><strong>${known(p)} / ${p.lessons.length} 项技能</strong>${progress(p)}</div>
     ${href(target,`${focus} ${icon('arrow')}`,'button hero-button')}</div>
   </section>
+  ${careerEntry()}
   ${href('mission', `<span class="icon-tile">${icon('target')}</span><span><strong>采购决策室</strong><small>供应商要求锁量，库存只够六天，你会怎么下单？</small></span>${icon('arrow')}`, 'card intel-entry mission-entry')}
   ${intel ? href('intel', `<span class="icon-tile">${icon('chart')}</span><span><strong>供应链情报</strong><small>海运热点 · 经营指标 · 铜价与材料</small></span>${icon('arrow')}`, 'card intel-entry') : ''}
   <div class="overview">
-    <section><div class="section-title"><h2>学习路径</h2>${href(`pack/${p.id}`,`路径详情 ${icon('arrow')}`,'text-link')}</div>${pathList(p)}</section>
+    <section><div class="section-title"><h2>技能树</h2>${href(`pack/${p.id}`,`路径详情 ${icon('arrow')}`,'text-link')}</div>${pathList(p)}</section>
     <section><div class="section-title"><h2>复习计划</h2>${href('practice',`查看全部 ${icon('arrow')}`,'text-link')}</div>
     <div class="card review-card"><div class="icon-tile warm">${icon('repeat')}</div><h3>${due.length ? `${due.length} 项待复习` : queue.length ? '已安排下次复习' : '今天暂无待复习'}</h3>
     <p>${queue.length ? '从薄弱知识出发，用新案例验证掌握情况。' : '答错的题会自动记录，并在这里安排复习。'}</p>
@@ -134,29 +190,32 @@ function today() {
 }
 
 function pathList(p) {
-  const current = next(p);
-  return `<ol class="path">${p.lessons.map((l,i)=>{
+  return `<ol class="path skill-tree">${p.lessons.map((l,i)=>{
     const state = status(p,l);
-    const unlocked = Boolean(state) || (plan(p).diagnosed && current===l);
+    const unlocked = allowed(p,l);
     const cls = state || (unlocked ? 'current' : 'locked');
-    const label = `<span class="node ${cls}">${state==='done' ? icon('check') : unlocked ? String(i+1).padStart(2,'0') : icon('lock')}</span><span class="path-copy"><strong>${l.title}</strong><small>${l.skill} · ${l.time} 分钟</small></span><span class="node-status">${state==='done' ? '已通过' : state==='deferred' ? '待补学' : unlocked ? icon('arrow') : '待解锁'}</span>`;
-    return `<li>${unlocked ? href(courseRoute(p,l),label,`path-row ${cls}`) : `<div class="path-row ${cls}">${label}</div>`}</li>`;
+    const label = `<span class="node ${cls}">${state==='done' ? icon('check') : unlocked ? String(i+1).padStart(2,'0') : icon('lock')}</span><span class="path-copy"><strong>${l.title}</strong><small>${l.skill} · ${state==='done'?'3':unitStep(p,l)}/3 单元</small></span><span class="node-status">${state==='done' ? '已点亮' : state==='deferred' ? '待补学' : unlocked ? icon('arrow') : '待解锁'}</span>`;
+    const end=i+1;
+    const checkpoint = milestoneEnds(p).includes(end);
+    const passed=cleared(p,end);
+    const mini = `<span class="node ${passed?'done':'checkpoint-icon'}">${icon(passed?'check':'target')}</span><span class="path-copy"><strong>${end===p.lessons.length?'综合小测':'阶段小测'}</strong><small>${passed?'已通关':milestoneReady(p,end)?'可以开始':'点亮前面的技能后解锁'}</small></span>`;
+    return `<li>${unlocked ? href(courseRoute(p,l),label,`path-row ${cls}`) : `<div class="path-row ${cls}">${label}</div>`}</li>${checkpoint ? `<li class="milestone">${passed || milestoneReady(p,end) ?
+      href(checkpointRoute(p,end),mini,'path-row current') : `<div class="path-row">${mini}</div>`}</li>` : ''}`;
   }).join('')}</ol>`;
 }
 
 function library() {
   return `${heading('课程与知识包','知识库','请选择一个能力目标，查看课程的学习顺序。')}
-  <div class="pack-grid">${packs.map(p=>href(`pack/${p.id}`,`<div class="icon-tile">${icon(p.icon)}</div><p class="eyebrow">${p.category}</p><h2>${p.title}</h2><p>${p.description}</p><div class="pack-footer">${pill(`${p.lessons.length} 个节点`)}${p===active() ? pill('当前目标') : ''}${icon('arrow')}</div>`,'card pack-card')).join('')}</div>
+  <div class="pack-grid">${packs.map(p=>href(`pack/${p.id}`,`<div class="icon-tile">${icon(p.icon)}</div><p class="eyebrow">${p.category}</p><h2>${p.title}</h2><p>${p.description}</p><div class="pack-footer">${pill(`${p.lessons.length} 项技能`)}${p===active() ? pill('当前目标') : ''}${icon('arrow')}</div>`,'card pack-card')).join('')}</div>
   <section class="card ai"><div class="icon-tile">${icon('spark')}</div><div><h2>AI 学习助手</h2><p>接口已预留，当前为离线预览。</p></div>${href('ai','查看接口','button secondary')}</section>`;
 }
 
 function packPage(p) {
-  const l = next(p);
-  const route = !plan(p).diagnosed ? `diagnosis/${p.id}` : l ? courseRoute(p,l) : 'me';
+  const route = !plan(p).diagnosed ? `diagnosis/${p.id}` : nextRoute(p);
   return `${back('library','知识库')}${heading(p.category,p.title,p.description)}
-  <div class="card panel"><div class="section-title"><h2>${p.goal}</h2>${pill(`知识包 v${p.version}`)}</div><p>${p.module} · 已通过 ${known(p)}/${p.lessons.length} 节点</p>${progress(p)}
+  <div class="card panel"><div class="section-title"><h2>${p.goal}</h2>${pill(`知识包 v${p.version}`)}</div><p>${p.module} · 已点亮 ${known(p)}/${p.lessons.length} 项技能</p>${progress(p)}
   ${p===active() ? href(route,'进入学习','button') : `<button class="button" data-action="activate" data-pack="${p.id}">设为当前目标</button>`}</div>
-  <div class="section-title"><h2>学习路径</h2></div>${pathList(p)}`;
+  <div class="section-title"><h2>技能树</h2></div>${pathList(p)}`;
 }
 
 function diagnosis(p) {
@@ -210,21 +269,27 @@ function question(nextQuestion,mode,p,l) {
   const q = answered ? feedback.question : nextQuestion;
   return `<section id="question" class="card panel"><p class="eyebrow">${mode==='review'?'换个案例':'随堂验证'}</p><h2>${q[0]}</h2>
   <div class="options">${q[1].map((o,i)=>`<button class="option ${answered && i===q[2] ? 'correct' : answered && selected===i ? 'incorrect' : ''}" data-action="answer" data-choice="${i}" ${answered?'disabled':''}><span>${String.fromCharCode(65+i)}</span>${o}</button>`).join('')}</div>
-  ${answered ? `<div class="feedback ${feedback.correct?'ok':'miss'}" role="status"><strong>${feedback.correct?'回答正确':'这题答错了'}</strong>${q[4]?.[selected] ? `<p><strong>易错点</strong> ${q[4][selected]}</p>` : ''}<p>${q[3]}</p><p>${feedback.message}</p></div>${feedback.correct ? href(mode==='review'?'practice':'today',mode==='review'?'返回复习计划':'返回学习路径','button') : `<div class="actions"><button class="button" data-action="retry">${p.practice?.[l.id] ? '换题再试' : '再试一次'}</button>${mode==='lesson' && !l.project && !status(p,l) ? '<button class="button secondary" data-action="defer">先学下一节</button>' : ''}${href('today','查看首页','button secondary')}</div>`}` : ''}</section>`;
+  ${answered ? `<div class="feedback ${feedback.correct?'ok':'miss'}" role="status"><strong>${feedback.correct?'回答正确':'这题答错了'}</strong>${q[4]?.[selected] ? `<p><strong>易错点</strong> ${q[4][selected]}</p>` : ''}<p>${q[3]}</p><p>${feedback.message}</p></div>${feedback.correct ? href(mode==='review'?'practice':nextRoute(p),mode==='review'?'返回复习计划':pendingMilestone(p)?'挑战阶段小测':next(p)?'继续下一单元':'查看学习成就','button') : `<div class="actions"><button class="button" data-action="retry">${p.practice?.[l.id] ? '换题再试' : '再试一次'}</button>${mode==='lesson' && !l.project && !status(p,l) ? '<button class="button secondary" data-action="defer">先学下一节</button>' : ''}${href('today','查看首页','button secondary')}</div>`}` : ''}</section>`;
 }
 
 function lessonPage(p,l) {
   const index = p.lessons.indexOf(l);
   const report = data.reports[keyOf(p,l)];
-  return `${back(`pack/${p.id}`,'学习路径')}${heading(`节点 ${String(index+1).padStart(2,'0')} / ${p.lessons.length} · ${l.time} 分钟`,l.title,l.skill)}
+  const step=unitStep(p,l);
+  const sections=['学一个要点','看例子或做实验','答一题点亮技能'];
+  const completed=status(p,l)==='done';
+  return `${back(`pack/${p.id}`,'技能树')}${heading(`技能 ${index+1}/${p.lessons.length} · 单元 ${step+1}/3`,l.title,l.skill)}
+  <ol class="unit-nav">${sections.map((title,i)=>`<li class="${i===step?'active':i<step?'done':''}">${i<step?icon('check'):i+1} <span>${title}</span></li>`).join('')}</ol>
   <div class="stack">
-    <article class="card panel prose"><h2>${l.project?'实战任务':'核心讲解'}</h2>${l.text.map(t=>`<p>${t}</p>`).join('')}</article>
-    ${l.lab ? lab(l.lab) : ''}
-    ${l.work ? `<article class="card panel prose"><h2>先动手做一遍</h2><p>${l.work[0]}</p>
-      <p>把你的答案写在本页的课程笔记里，再打开参考答案核对。</p>
-      <details><summary>查看参考答案</summary><p>${l.work[1]}</p></details></article>` : ''}
-    ${l.project ? `<form id="report" class="card panel"><h2>提交月报</h2><div class="fields"><label>应评行数<input name="eligible" type="number" min="1" required value="${report?.eligible??''}"></label><label>达标行数<input name="passed" type="number" min="0" required value="${report?.passed??''}"></label></div><label>异常总结<textarea name="summary" required placeholder="写下异常订单、缺口、负责人和期限…">${esc(report?.summary)}</textarea></label><button class="button">核对并保存</button><div id="report-result" aria-live="polite">${report ? '<p class="positive">已保存 · OTIF 66.7%</p>' : ''}</div></form>` : ''}
-    ${!l.project || report ? question(pickQuestion(p,l,'lesson'),'lesson',p,l) : '<p class="hint">提交月报后解锁最后一道验证题。</p>'}
+    ${step===0 ? `<article class="card panel prose"><h2>${sections[0]}</h2><p>${l.text[0]}</p></article>` : ''}
+    ${step===1 ? `<article class="card panel prose"><h2>${sections[1]}</h2>${l.text.slice(1).map(t=>`<p>${t}</p>`).join('')}</article>
+      ${l.lab ? lab(l.lab) : ''}
+      ${l.work ? `<article class="card panel prose"><h2>先动手做一遍</h2><p>${l.work[0]}</p>
+      <details><summary>查看参考答案</summary><p>${l.work[1]}</p></details></article>` : ''}` : ''}
+    ${step<2 ? `<button class="button" data-action="unit-next">${completed?'继续复看':'完成单元，继续'} ${icon('arrow')}</button>` : ''}
+    ${step>0 ? '<button class="button secondary" data-action="unit-back">回看上一单元</button>' : ''}
+    ${step===2 ? `${l.project ? `<form id="report" class="card panel"><h2>提交月报</h2><div class="fields"><label>应评行数<input name="eligible" type="number" min="1" required value="${report?.eligible??''}"></label><label>达标行数<input name="passed" type="number" min="0" required value="${report?.passed??''}"></label></div><label>异常总结<textarea name="summary" required placeholder="写下异常订单、缺口、负责人和期限…">${esc(report?.summary)}</textarea></label><button class="button">核对并保存</button><div id="report-result" aria-live="polite">${report ? '<p class="positive">已保存 · OTIF 66.7%</p>' : ''}</div></form>` : ''}
+    ${!l.project || report ? question(pickQuestion(p,l,'lesson'),'lesson',p,l) : '<p class="hint">提交月报后解锁最后一道验证题。</p>'}` : ''}
     <form id="note" class="card panel"><h2>课程笔记</h2><label for="note-text">记录这个节点的要点</label><textarea id="note-text" name="note" placeholder="比如：承诺当天的收货要计入。">${esc(data.notes[keyOf(p,l)])}</textarea><button class="button secondary">保存笔记</button><span id="note-result" role="status"></span></form>
   </div>`;
 }
@@ -417,7 +482,7 @@ function me() {
   const notes = packs.flatMap(p=>p.lessons.filter(l=>data.notes[keyOf(p,l)]).map(l=>({p,l})));
   const reports = packs.flatMap(p=>p.lessons.filter(l=>data.reports[keyOf(p,l)]).map(l=>({p,l,r:data.reports[keyOf(p,l)]})));
   return `${heading('学习记录','我的','查看已通过的节点、课程笔记和实战成果。')}
-  <div class="stack"><section class="card panel"><h2>课程进度</h2>${packs.map(p=>href(`pack/${p.id}`,`<span><strong>${p.title}</strong><small>${p.goal}</small></span>${pill(`${known(p)} / ${p.lessons.length}`)}`,'review-row')).join('')}</section>
+  <div class="stack">${celebrations()}<section class="card panel"><h2>课程进度</h2>${packs.map(p=>href(`pack/${p.id}`,`<span><strong>${p.title}</strong><small>${p.goal}</small></span>${pill(`${known(p)} / ${p.lessons.length}`)}`,'review-row')).join('')}</section>
   <section class="card panel"><h2>课程笔记</h2>${notes.length ? notes.map(({p,l})=>href(courseRoute(p,l),`<span><strong>${l.title}</strong><small class="note-preview">${esc(data.notes[keyOf(p,l)])}</small></span>${icon('arrow')}`,'review-row')).join('') : '<p>在任意学习节点保存笔记，随后可在这里查看。</p>'}</section>
   <section class="card panel"><h2>实战成果</h2>${reports.length ? reports.map(({p,l,r})=>href(courseRoute(p,l),`<span><strong>${p.title}</strong><small>OTIF ${(r.passed/r.eligible*100).toFixed(1)}% · ${status(p,l)==='done'?'已通过验证':'待完成验证'}</small><small class="note-preview">${esc(r.summary)}</small></span>${icon('arrow')}`,'review-row')).join('') : '<p>完成月报实战后，可在这里查阅已保存的成果。</p>'}</section></div>`;
 }
@@ -435,7 +500,7 @@ function context() {
 
 function render(resetScroll=false) {
   const {page,p,l} = context();
-  const currentTab = ({'ten-days':'today',career:'today',mission:'today',intel:'today',signal:'today',pack:'library',ai:'library',review:'practice',lesson:'today',diagnosis:'today'})[page] || page;
+  const currentTab = ({checkpoint:'today','ten-days':'today',career:'today',mission:'today',intel:'today',signal:'today',pack:'library',ai:'library',review:'practice',lesson:'today',diagnosis:'today'})[page] || page;
   document.querySelector('#nav').innerHTML = tabs.map(([id,symbol,label])=>`<a href="#${id}" ${currentTab===id?'aria-current="page"':''}>${icon(symbol)}<span>${label}</span></a>`).join('');
   const [,slug] = location.hash.slice(1).split('/');
   const career = page==='career' ? data.careers.find(item=>item.id===slug) : undefined;
@@ -451,7 +516,8 @@ function render(resetScroll=false) {
   else if (page==='me') content=me();
   else if (page==='pack' && p) content=packPage(p);
   else if (page==='diagnosis' && p) content=diagnosis(p);
-  else if (page==='lesson' && l && (status(p,l) || (plan(p).diagnosed && next(p)===l))) content=lessonPage(p,l);
+  else if (page==='checkpoint' && p && milestoneEnds(p).includes(Number(location.hash.split('/')[2]))) content=checkpointPage(p,Number(location.hash.split('/')[2]));
+  else if (page==='lesson' && l && allowed(p,l)) content=lessonPage(p,l);
   else if (page==='review' && l && data.errors[keyOf(p,l)]) content=reviewPage(p,l,data.errors[keyOf(p,l)]);
   else if (page==='ai') content=`${back('library','知识库')}${heading('离线预览','AI 学习助手','未来可通过接口获取个人课程草稿。')}<div class="card panel"><button class="button secondary" data-action="ai">检查连接状态</button><p id="ai-status" role="status"></p></div>`;
   else if (page==='today') content=today();
@@ -479,13 +545,17 @@ function recordAnswer(p,l,mode,choice) {
     message='已加入错题库，并同步到今天的复习计划。';
   } else if (mode==='lesson') {
     const progress=mutatePlan(p);
-    if (!progress.done.includes(l.id)) progress.done.push(l.id);
+    if (!progress.done.includes(l.id)) {
+      progress.done.push(l.id);
+      credit(key+'/2');
+    }
     progress.deferred=progress.deferred.filter(id=>id!==l.id);
-    message='已记录节点进度。';
+    message=`技能已点亮。今天已完成 ${todayCount()} 个单元。`;
   } else if(previous.due>Date.now()) {
     message=`本次为提前练习，下次复习仍安排在 ${date(previous.due)}。`;
   } else {
     const stage=previous.stage||0;
+    credit(key+'/review/'+stage);
     previous.reviewCursor=(previous.reviewCursor ?? stage)+1;
     previous.stage=stage+1;
     previous.mastered=stage>=intervals.length;
@@ -505,6 +575,27 @@ main.addEventListener('click',async event=>{
   if(!button) return;
   const {page,p,l}=context();
   switch(button.dataset.action) {
+    case 'unit-next':
+    case 'unit-back': {
+      const key=keyOf(p,l);
+      const step=unitStep(p,l);
+      if (button.dataset.action==='unit-next' && step<2) {
+        // A reread may move through the lesson, but never earns the unit again.
+        data.microEarned ??= {};
+        if (!status(p,l) || status(p,l)==='deferred') {
+          const token=key+'/'+step;
+          if (!data.microEarned[token]) {
+            credit(token);
+            data.microEarned[token]=true;
+          }
+        }
+        data.micro[key]=step+1;
+      } else if (button.dataset.action==='unit-back' && step>0) data.micro[key]=step-1;
+      feedback=null;
+      save();
+      render(true);
+      break;
+    }
     case 'career-example': {
       const form=document.querySelector('#career-form');
       const track=button.dataset.track;
@@ -570,7 +661,31 @@ main.addEventListener('submit',event=>{
   event.preventDefault();
   const form=event.target, values=new FormData(form);
   const {p,l}=context();
-  if (form.id==='daily-task') {
+  if (form.id==='checkpoint') {
+    const end=Number(form.dataset.end);
+    const results={};
+    for (const [id,answer] of values) {
+      const lesson=p.lessons.find(item=>item.id===id);
+      const q=lesson.review;
+      const choice=Number(answer);
+      const correct=choice===q[2];
+      results[id]={choice,correct};
+      if (!correct) {
+        const key=keyOf(p,lesson);
+        const previous=data.errors[key];
+        data.errors[key]={...previous,misses:(previous?.misses||0)+1,stage:0,due:Date.now(),mastered:false,
+          prompt:q[0],choice:q[1][choice],explanation:q[3],reviewCursor:1};
+      }
+    }
+    if (Object.values(results).every(item=>item.correct)) {
+      const id=p.id+'/'+end;
+      data.checkpoints[id]=true;
+      credit('checkpoint/'+id);
+    }
+    feedback={checkpoint:end,pack:p.id,results};
+    save();
+    render(true);
+  } else if (form.id==='daily-task') {
     const deliverable=String(values.get('deliverable')).trim();
     if (!deliverable) {
       form.elements.deliverable.focus();

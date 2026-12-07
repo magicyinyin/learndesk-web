@@ -167,3 +167,21 @@ details summary{cursor:pointer;color:var(--green);font-weight:700;font-size:14px
  input:not([type=radio]),textarea,.fields select{font-size:16px}
  .brand{padding-top:max(15px,env(safe-area-inset-top))}
 }
+.daily-progress{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;background:#f0f6e8}
+.daily-dots{display:flex;gap:5px}
+.daily-dots span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#e1e9db;color:#526455}
+.daily-dots .lit{background:#226449;color:white}
+.daily-dots svg,.unit-nav svg,.awards svg{width:16px;height:16px}
+.hero+.career-hero{margin-top:14px}
+.unit-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;gap:6px;padding:0;margin:0 0 12px}
+.unit-nav li{display:flex;align-items:center;gap:5px;min-height:40px;padding:5px 7px;border-radius:10px;background:#eaece6;color:var(--muted);font-size:12px}
+.unit-nav li.active{background:var(--green);color:white;font-weight:720}
+.unit-nav li.done{background:#dcebd4;color:var(--green)}
+.skill-tree .node{border-radius:50%;border:2px solid transparent}
+.skill-tree .node.done{box-shadow:0 0 0 3px #e0edce}
+.skill-tree .node.current,.skill-tree .checkpoint-icon{border-color:#8aa875}
+.skill-tree .milestone{border-block:1px dashed var(--line)}
+.awards{padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;list-style:none}
+.awards li{display:flex;gap:6px;align-items:center;background:#eef0eb;border-radius:10px;padding:8px;color:var(--muted);font-size:13px}
+.awards .earned{background:#e1f0ce;color:var(--green);font-weight:750}
+.awards small{margin-left:auto}
