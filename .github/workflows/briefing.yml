@@ -1,0 +1,66 @@
+name: LearnDesk daily briefing
+on:
+  schedule:
+    - cron: '15 10 * * *' # 18:15 Asia/Shanghai
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions: {}
+concurrency:
+  group: learndesk-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    outputs:
+      refresh: ${{ steps.refresh.outcome }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Check public sources and retain the last good values
+        id: refresh
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python3 scripts/update_intelligence.py
+      - name: Save only the validated briefing
+        run: |
+          python3 -c 'import json; f=json.load(open("intelligence-feed.json")); assert f["schema"] == 1 and f["items"] and f["checked"]'
+          if ! git diff --quiet -- intelligence-feed.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- intelligence-feed.json
+            git commit -m 'Refresh LearnDesk supply chain briefing'
+            git push origin HEAD:main
+          fi
+      - name: Stage public web files
+        run: |
+          mkdir site
+          cp -R index.html *.js *.css icon.png packs intelligence-feed.json site/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
+      - name: Report unavailable sources after publishing available data
+        if: needs.build.outputs.refresh == 'failure'
+        run: |
+          echo "::error::Some sources could not be refreshed. Check the build log for details."
+          exit 1
