@@ -156,11 +156,12 @@ details summary{cursor:pointer;color:var(--green);font-weight:700;font-size:14px
  input:not([type=radio]),textarea,.fields select{font-size:16px}
  .brand{padding-top:max(15px,env(safe-area-inset-top))}
 }
-.daily-progress{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;background:#f0f6e8}
-.daily-dots{display:flex;gap:5px}
-.daily-dots span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#e1e9db;color:#526455}
-.daily-dots .lit{background:#226449;color:white}
-.daily-dots svg,.unit-nav svg,.awards svg{width:16px;height:16px}
+.daily-progress{display:grid;grid-template-columns:minmax(0,1fr);margin-bottom:14px;background:#f0f6e8}
+.daily-heading{display:flex;align-items:center;justify-content:space-between;gap:4px 10px;flex-wrap:wrap}
+.daily-heading .text-link{margin-block:-6px}
+.panel.daily-progress>p{margin-top:4px}
+.daily-progress>.text-link{justify-self:start;margin-top:4px}
+.unit-nav svg,.awards svg{width:16px;height:16px}
 .overview .career-hero{margin-top:14px}
 .unit-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;gap:6px;padding:0;margin:0 0 12px}
 .unit-nav li{display:flex;align-items:center;gap:5px;min-height:40px;padding:5px 7px;border-radius:10px;background:#eaece6;color:var(--muted);font-size:12px}
@@ -226,8 +227,7 @@ details summary{cursor:pointer;color:var(--green);font-weight:700;font-size:14px
  main:has(.tree-title){padding-top:max(6px,env(safe-area-inset-top))}
  .tree-title{margin-bottom:3px}
 }
-.daily-progress{display:grid;grid-template-columns:1fr auto;gap:12px}
-.daily-progress .level-summary{grid-column:1/-1;border-radius:14px;padding:12px 14px}
+.daily-progress .level-summary{margin-top:12px;border-radius:14px;padding:12px 14px}
 .level-summary{display:grid;gap:9px;padding:17px 20px;border-radius:var(--radius);background:#fffdf6;border:1px solid #e7dfc5}
 .level-top,.level-medal,.theme-option{display:flex;align-items:center;gap:7px}
 .level-top>span:last-child{margin-left:auto;color:#735221;font-weight:650;font-size:13px}
@@ -251,7 +251,6 @@ details summary{cursor:pointer;color:var(--green);font-weight:700;font-size:14px
 .reward-link{pointer-events:auto;display:inline-flex;color:#ffebae;font-size:13px;font-weight:700;padding:8px 0 0}
 .reward-toast.level-up b{font-size:14px}
 @media(max-width:380px){.level-top{gap:5px}.daily-progress .level-summary{padding:10px}.level-top strong{font-size:14px}.level-medal{gap:4px}.daily-progress h2{font-size:18px}}
-.streak-mini{grid-column:1/-1;border-top:1px solid #dce6d0}
 .streak-top,.study-week,.study-week i,.streak-seal{display:flex;align-items:center;justify-content:space-between}
 .streak-top{gap:8px;min-height:38px}
 .streak-top>strong{font-size:16px}
@@ -261,7 +260,7 @@ details summary{cursor:pointer;color:var(--green);font-weight:700;font-size:14px
 .study-week .is-today i{outline:2px solid #91b769;outline-offset:2px}
 .study-week .studied i{background:#277150;color:#fff;border-color:#277150}
 .study-week svg{width:16px;height:16px;stroke-width:2.6}
-.streak-mini p,.streak-panel p{font-size:13px;line-height:1.6}
+.streak-panel p{font-size:13px;line-height:1.6}
 .streak-badges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
 .streak-award{display:grid;justify-items:center;text-align:center;gap:6px;background:#f2f5ef;color:#52695c;border-radius:16px;padding:16px 6px;font-size:12px}
 .streak-award strong{font-size:16px}
@@ -273,10 +272,8 @@ details summary{cursor:pointer;color:var(--green);font-weight:700;font-size:14px
 .earned:last-child .streak-seal{color:#ffedac;border-color:#ffda6e;background:linear-gradient(145deg,#43826a,#163f36)}
 .streak-panel+.level-summary{margin-top:15px}
 @media(max-width:370px){
- .daily-progress{padding:12px;column-gap:6px}
+ .daily-progress{padding:12px}
  .daily-progress h2{font-size:16px}
- .daily-dots{gap:3px}
- .daily-dots span{width:24px;height:24px}
- .daily-progress>div:first-child p{font-size:12px}
+ .daily-progress>p{font-size:12px}
  .streak-award span{font-size:11px}
 }

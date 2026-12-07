@@ -149,7 +149,12 @@ function recapPage(p,l) {
     ${question(l.review,'recap',p,l)}`;
 }
 
-function streakPanel(compact=false) {
+function recapLink() {
+  const recap=dailyRecap();
+  return recap && !reviewedToday()?href('recap/'+keyOf(recap.pack,recap.lesson),'每日回顾 · 答一题 '+icon('arrow'),'text-link'):'';
+}
+
+function streakPanel() {
   const {current,longest,earned,todaySerial}=learningStreak();
   const nextAward=streakAwards.find(award=>!earned[award.days]);
   const activeToday=todayCount()>0;
@@ -157,11 +162,9 @@ function streakPanel(compact=false) {
     const date=new Date((todaySerial-6+i)*day);
     const key=date.toISOString().slice(0,10);
     const learned=Boolean(data.activity[key]?.length);
-    const relative=i===6?'今天':i===5?'昨天':`${6-i} 天前`;
-    return `<span role="img" aria-label="${compact?relative:key} ${learned?'已学习':'未学习'}" class="${learned?'studied':''} ${i===6?'is-today':''}">
-      ${compact?'':`<small>${i===6?'今天':date.getUTCDate()+'日'}</small>`}<i>${learned?icon('check'):''}</i></span>`;
+    return `<span role="img" aria-label="${key} ${learned?'已学习':'未学习'}" class="${learned?'studied':''} ${i===6?'is-today':''}">
+      <small>${i===6?'今天':date.getUTCDate()+'日'}</small><i>${learned?icon('check'):''}</i></span>`;
   }).join('');
-  const recap=dailyRecap();
   const headline=current?`连续学习 ${current} 天`:'开启连续学习';
   const tip=activeToday?'今天已完成学习。':current?'今天再完成 1 个单元就能续上。':'每天完成 1 个单元，记录一天。';
   const target=nextAward?`再坚持 ${nextAward.days-current} 天，获得「${nextAward.name}」和 ${nextAward.points} 星光。`:'两枚连续学习徽章已集齐。';
@@ -171,12 +174,12 @@ function streakPanel(compact=false) {
       <strong>${award.name}</strong><span>连续 ${award.days} 天 · +${award.points} 星光</span>
       <small>${stamp?`${stamp} 获得`:`还差 ${award.days-current} 天`}</small></div>`;
   }).join('');
-  return `<section class="${compact?'streak-mini':'card panel streak-panel'}">
-    <div class="streak-top"><strong>${headline}</strong>${compact?href('streak','查看徽章 '+icon('arrow'),'text-link'):`<small>最长 ${longest} 天</small>`}</div>
+  return `<section class="card panel streak-panel">
+    <div class="streak-top"><strong>${headline}</strong><small>最长 ${longest} 天</small></div>
     <div class="study-week">${calendar}</div><p>${tip}${target}</p>
-    ${recap && !reviewedToday()?href('recap/'+keyOf(recap.pack,recap.lesson),'每日回顾 · 答一题 '+icon('arrow'),'text-link'):''}
-    ${compact?'':`<div class="streak-badges">${badges}</div>
-    <p>按设备当地日期计算。首次达到每个里程碑时自动发放奖励，断签后保留星光和徽章。</p>`}
+    ${recapLink()}
+    <div class="streak-badges">${badges}</div>
+    <p>按设备当地日期计算。首次达到每个里程碑时自动发放奖励，断签后保留星光和徽章。</p>
   </section>`;
 }
 
@@ -249,12 +252,14 @@ function today() {
   const due = queue.filter(e=>e.due<=Date.now());
   const target = diagnosed ? nextRoute(p) : `diagnosis/${p.id}`;
   const count=todayCount();
+  const {current}=learningStreak();
   const focus = diagnosed ? (pendingMilestone(p)?'开始阶段小测':next(p)?'继续下一单元':'查看学习成果') : '开始能力诊断';
   return `${heading('学习工作台','今天','每天前进一步，完成一个真实的工作目标。')}
-  <section class="card panel daily-progress"><div><h2>今天完成 ${count} 个单元</h2>
-  <p>${count>=dailyGoal?`今日达标奖励 +${dailyBonus} 星光`:`再完成 ${dailyGoal-count} 个，额外得 ${dailyBonus} 星光。`}</p></div>
-  <div class="daily-dots" aria-hidden="true">${Array.from({length:dailyGoal},(_,i)=>`<span class="${i<count?'lit':''}">${icon(i<count?'check':'spark')}</span>`).join('')}</div>
-  ${streakPanel(true)}
+  <section class="card panel daily-progress">
+  <div class="daily-heading"><h2>今天完成 ${count} 个单元</h2>
+    ${href('streak',(current?`连续学习 ${current} 天`:'查看徽章')+' '+icon('arrow'),'text-link')}</div>
+  <p>${count>=dailyGoal?`今日达标奖励 +${dailyBonus} 星光`:`再完成 ${dailyGoal-count} 个，额外得 ${dailyBonus} 星光。`}</p>
+  ${recapLink()}
   ${levelSummary()}</section>
   <section class="hero">
     <div class="hero-art" aria-hidden="true"><span></span><span></span><span></span><b>↗</b></div>
