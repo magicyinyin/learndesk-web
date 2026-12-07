@@ -2,9 +2,26 @@
 
 const packs = window.learnDeskPacks;
 const intel = window.learnDeskIntel;
-let intelStatus = 'offline';
+let intelStatus = ['http:', 'https:'].includes(location.protocol)?'loading':'offline';
 let intelChecked = {};
 let intelRequestedAt = 0;
+let newsChecks = {};
+let newsLimit = 12;
+const newsSources = {
+  cflp:'中国物流与采购联合会', cnss:'海事服务网', cns:'中国新闻网',
+  dive:'Supply Chain Dive', loadstar:'The Loadstar', unctad:'联合国贸发会议'
+};
+const newsPrompts = {
+  '仓储与库存':'把报道中的仓储变化和你所在区域的实际情况对照。下次补货前，确认可用库位、入库排队时间和库存覆盖天数。',
+  '贸易与合规':'先核对适用地区、商品编码和生效时间。再把在途订单与新订单分开，确认谁负责准备单证和承担新增费用。',
+  '运输成本':'选一条本月实际发运的线路，向两家承运商询同一时间、车型和装载量的含税价。把基础运费和附加费分开比较。',
+  '海运与港口':'核对在途订单是否经过报道涉及的港口或航线。向货代确认下一班船的截单时间、预计到港日和改港成本。',
+  '物流与交付':'挑出最接近缺料日的订单，向承运商核实提货时间、转运节点和最晚到货承诺，确认是否需要备选线路。',
+  '原材料':'找出使用该材料的物料清单，核对采购合同里的基准价、计价周期和单件用量，再估算报价变化。',
+  '供应与采购':'列出涉及的供应商和在手订单。先核对产能、交期和付款条件，再决定是否需要第二家供应商。'
+};
+const newsTime = item => String(item.publishedAt || item.date);
+const sortIntel = (a,b) => newsTime(b).localeCompare(newsTime(a));
 
 async function refreshIntel() {
   if (!['http:', 'https:'].includes(location.protocol) || Date.now()-intelRequestedAt<60000) return;
@@ -14,7 +31,8 @@ async function refreshIntel() {
     if (!response.ok) throw Error('Briefing unavailable');
     const feed = await response.json();
     if (feed.schema!==1 || !Array.isArray(feed.items)) throw Error('Invalid briefing');
-    const items = new Map(intel.items.map(item=>[item.id,item]));
+    const items = new Map(intel.items.filter(item=>item.category!=='news' || item.id==='shipping' || data.watch.includes(item.id))
+      .map(item=>[item.id,item.category==='news'?{...item,archived:true}:item]));
     for (const item of feed.items) {
       if (!item || typeof item.id!=='string' || !/^[a-z0-9-]+$/.test(item.id) ||
           !Object.hasOwn(intel.categories,item.category) ||
@@ -23,9 +41,10 @@ async function refreshIntel() {
           !Array.isArray(item.source) || typeof item.source[0]!=='string' ||
           typeof item.source[1]!=='string' || !item.source[1].startsWith('https://')) continue;
       const previous = items.get(item.id);
-      if (!previous || item.date>=previous.date) items.set(item.id,{...previous,...item,change:item.change||''});
+      if (!previous || item.date>=previous.date) items.set(item.id,{...previous,...item,archived:false,change:item.change||''});
     }
-    intel.items = [...items.values()].sort((a,b)=>b.date.localeCompare(a.date));
+    intel.items = [...items.values()].sort(sortIntel);
+    newsChecks = feed.newsChecks || {};
     intelChecked = feed.checked || {};
     intelStatus = 'online';
   } catch {
@@ -43,7 +62,7 @@ async function refreshIntel() {
   }
 }
 const storageKey = 'learndesk.preview.v1';
-const fresh = {active:'buyer', plans:{}, notes:{}, errors:{}, reports:{}, watch:[], mission:{}, careers:[], activeCareer:null, dailyWork:{}, micro:{}, activity:{}, checkpoints:{}};
+const fresh = {active:'buyer', plans:{}, notes:{}, errors:{}, reports:{}, watch:[], savedNews:{}, mission:{}, careers:[], activeCareer:null, dailyWork:{}, micro:{}, activity:{}, checkpoints:{}};
 let data = structuredClone(fresh);
 let storageFailed = false;
 try {
@@ -51,6 +70,9 @@ try {
   if (saved) data = {...fresh, ...JSON.parse(saved)};
 } catch { storageFailed = true; }
 
+for (const item of Object.values(data.savedNews||{})) {
+  if (data.watch.includes(item.id) && !intel.items.some(existing=>existing.id===item.id)) intel.items.push({...item,archived:true});
+}
 const main = document.querySelector('#main');
 const day = 86400000;
 const intervals = [1, 3, 7];
@@ -576,31 +598,47 @@ const sourceLink = ([label,url]) => `<a class="text-link" href="${esc(url)}" tar
 
 function intelligence(filter='all') {
   const filters = {all:'全部',...intel.categories,saved:'已关注'};
-  const checked=Object.values(intelChecked).filter(stamp=>typeof stamp==='string').sort().at(-1);
+  const checked=intelChecked[filter] || Object.values(intelChecked).filter(stamp=>typeof stamp==='string').sort().at(-1);
   const latestCheck=checked ? '最近检查 '+esc(checked.slice(0,16).replace('T',' '))+'（北京时间）。' : '';
-  const articles = intel.items.filter(item=>filter==='all' || item.category===filter ||
-    (filter==='saved' && data.watch.includes(item.id)));
-  if (filter==='all' || filter==='materials') {
-    articles.sort((a,b)=>Number(b.id==='copper-futures')-Number(a.id==='copper-futures'));
-  }
+  const news=intel.items.filter(item=>item.category==='news' && item.id!=='shipping' && !item.archived).sort(sortIntel);
+  if (!news.length && ['offline','unavailable'].includes(intelStatus)) news.push(...intel.items.filter(item=>item.id==='shipping'));
+  const indicators=intel.items.filter(item=>item.category!=='news');
+  const articles=filter==='news'?news.slice(0,newsLimit):
+    filter==='all'?[...news.slice(0,4),...indicators].sort(sortIntel):
+    intel.items.filter(item=>filter==='saved'?data.watch.includes(item.id):item.category===filter);
+  const shanghaiDay=new Date(Date.now()+8*3600000).toISOString().slice(0,10);
+  const todayNews=news.filter(item=>item.date===shanghaiDay).length;
+  const count=Object.keys(newsSources).filter(key=>newsChecks[key] && newsChecks[key]===intelChecked.news).length;
+  const newsInfo=filter==='news' && news.length?`<div class="news-line"><strong>${todayNews?`今天发布 ${todayNews} 条`:`最新发布于 ${news[0].date}`}</strong>
+    ${intelStatus==='online'?`<button class="text-link" data-action="news-sources">本次已查 ${count}/${Object.keys(newsSources).length} 个来源</button>`:''}</div>`:'';
   return `${back('today','今天')}${heading('采购与供应链','供应链情报','关注新闻、经营指标与材料价格，并练习把信息用到采购决策中。')}
-  <p class="hint">${intelStatus==='online' ? latestCheck+'每天 18:15 定时检查，数据按来源发布节奏更新。' : intelStatus==='unavailable' ? '暂时无法读取更新，显示已载入的简报。' : `本地随附简报整理于 ${intel.updated}。上线后由服务器提供更新。`}</p>
+  <p class="hint">${intelStatus==='online' ? latestCheck+'每天 18:15 定时检查，数据按来源发布节奏更新。' : intelStatus==='loading'?'正在读取最新简报…':intelStatus==='unavailable' ? '暂时无法读取更新，显示已载入的简报。' : `本地随附简报整理于 ${intel.updated}。上线后由服务器提供更新。`}</p>
   <nav class="intel-filters" aria-label="资讯筛选">${Object.entries(filters).map(([key,label])=>
     `<a href="#intel/${key}" ${key===filter?'aria-current="page"':''}>${label}</a>`).join('')}</nav>
-  <div class="intel-grid">${articles.map(item=>href(`signal/${item.id}`,`<div class="section-title">${pill(intel.categories[item.category])}<small>${item.date}</small></div>
+  ${newsInfo}
+  <div class="intel-grid">${articles.map(item=>item.category==='news'?href('signal/'+item.id,
+    `<div class="section-title">${pill(esc(item.topic||'行业热点'))}<small>${item.date}${item.publishedAt?' · '+esc(item.publishedAt.slice(11,16)):''}</small></div>
+    <h2>${esc(item.title)}</h2><div class="news-byline"><small>${esc(item.source[0])}</small>${icon('arrow')}</div>`,'card intel-card news-card'):href(`signal/${item.id}`,`<div class="section-title">${pill(intel.categories[item.category])}<small>${item.date}</small></div>
     <h2>${esc(item.title)}</h2>${item.metric ? `<div class="intel-metric">${esc(item.metric)}</div><small>${esc(item.period)}${item.change ? ' · '+esc(item.change) : ''}</small>` : ''}
     <p>${esc(item.summary)}</p><span class="text-link">查看采购解读 ${icon('arrow')}</span>`,'card intel-card')).join('')}</div>
-  ${!articles.length ? empty('还没有关注条目','打开一条资讯并点「关注」，就能在这里找到。','intel','浏览资讯') : ''}
-  <section class="card panel intel-sources"><h2>官方更新入口</h2><div>${intel.sources.map(sourceLink).join('')}</div>
+  ${filter==='all' && news.length>4?href('intel/news','查看全部行业热点 '+icon('arrow'),'text-link more-news'):''}
+  ${filter==='news' && news.length>newsLimit?'<button class="button secondary more-news" data-action="more-news">查看更多热点</button>':''}
+  ${!articles.length && filter==='news' ? `<p class="hint">${intelStatus==='loading'?'正在加载行业热点…':'暂无符合条件的热点。'}</p>` : !articles.length ? empty('还没有关注条目','打开一条资讯并点「关注」，就能在这里找到。','intel','浏览资讯') : ''}
+  <section class="card panel intel-sources"><h2>信息来源</h2>
+  <details class="news-sources"><summary>行业热点 · 各来源最近成功检查时间</summary>
+  ${Object.entries(newsSources).map(([key,label])=>`<div><span>${label}</span><small>${esc(newsChecks[key]?.slice(0,16).replace('T',' ') || '暂无记录')}</small></div>`).join('')}</details><div>${intel.sources.map(sourceLink).join('')}</div>
   ${intelStatus==='online' ? `<div>${Object.entries({...intel.categories,futures:'沪铜日结算'}).map(([key,label])=>`<small>${label} · 来源检查 ${esc(intelChecked[key]?.slice?.(0,16)?.replace('T',' ') || '待更新')}</small>`).join('')}</div>` : ''}</section>`;
 }
 
 function signal(item) {
   const saved=data.watch.includes(item.id);
-  return `${back('intel','供应链情报')}${heading(intel.categories[item.category],item.title,`发布于 ${item.date}`)}
+  const news=item.category==='news';
+  const prompt=news && Object.hasOwn(newsPrompts,item.topic)?newsPrompts[item.topic]:'';
+  return `${news?back('intel/news','行业热点'):back('intel','供应链情报')}${heading(esc(item.topic||intel.categories[item.category]),esc(item.title),`发布于 ${esc(item.date)}${item.publishedAt?' · '+esc(item.publishedAt.slice(11,16))+' 北京时间':''}`)}
   <div class="stack"><article class="card panel prose">${item.metric ? `<div class="intel-metric">${esc(item.metric)}</div><small>${esc(item.period)}${item.change ? ' · '+esc(item.change) : ''}</small>` : ''}
-  <p>${esc(item.summary)}</p>${sourceLink(item.source)}
+  ${item.summary?`<p>${esc(item.summary)}</p>`:''}${sourceLink(news?[item.source[0]+' · 阅读原文',item.source[1]]:item.source)}
   <div><button class="button secondary" data-action="watch" data-signal="${item.id}" aria-pressed="${saved}">${saved?'已关注':'关注这条资讯'}</button></div></article>
+  ${prompt?`<article class="card panel prose"><h2>采购跟进建议</h2><p>${esc(prompt)}</p></article>`:''}
   ${item.impact ? `<article class="card panel prose"><h2>对采购有什么影响？</h2><p>${esc(item.impact)}</p></article>` : ''}
   ${['copper','copper-futures'].includes(item.id) ? href('mission','把行情用到一次采购决策 '+icon('arrow'),'button secondary') : ''}
   ${item.id==='copper' ? copperLab() : ''}
@@ -917,9 +955,22 @@ main.addEventListener('click',async event=>{
       render();
       document.querySelector('#mission-result')?.scrollIntoView({block:'nearest'});
       break;
+    case 'news-sources': {
+      const list=main.querySelector('.news-sources');
+      list.open=true;
+      list.scrollIntoView({block:'center'});
+      break;
+    }
+    case 'more-news':
+      newsLimit+=12;
+      render();
+      break;
     case 'watch': {
       const id=button.dataset.signal;
       const saved=data.watch.includes(id);
+      const story=intel.items.find(item=>item.id===id && item.category==='news');
+      if (saved) delete data.savedNews[id];
+      else if (story) data.savedNews[id]=story;
       data.watch=saved ? data.watch.filter(item=>item!==id) : [...data.watch,id];
       save();
       button.setAttribute('aria-pressed',String(!saved));

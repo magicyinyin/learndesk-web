@@ -2,7 +2,7 @@
 """Refresh the same-origin LearnDesk briefing from public official sources."""
 import argparse
 from datetime import datetime, timedelta
-from email.utils import parsedate_to_datetime
+from industry_news import collect as collect_news, title_key
 from html import unescape
 from html.parser import HTMLParser
 import json
@@ -11,12 +11,10 @@ import re
 import sys
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
-from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 NBS = 'https://www.stats.gov.cn/sj/zxfb/'
-NEWS = 'https://tft.unctad.org/en/feed/'
 SHFE = 'https://www.shfe.com.cn/data/tradedata/future/dailydata/'
 TZ = ZoneInfo('Asia/Shanghai')
 
@@ -102,27 +100,6 @@ def pmi(index, fetch):
             'source': ['国家统计局 · 中国采购经理指数', url]}
 
 
-def news(xml):
-    keywords = re.compile(r'\b(?:maritime|shipping|freight|logistics|supply chain|port performance|trade facilitation)\b', re.I)
-    items = []
-    for node in ET.fromstring(xml).findall('./channel/item'):
-        title = plain(node.findtext('title', ''))
-        url = node.findtext('link', '').strip()
-        if ('management course' in title.lower() or not keywords.search(title)
-                or urlsplit(url).hostname != 'tft.unctad.org' or not url.startswith('https://')):
-            continue
-        date = parsedate_to_datetime(node.findtext('pubDate')).astimezone(TZ).date().isoformat()
-        slug = urlsplit(url).path.strip('/').split('/')[-1]
-        if not re.fullmatch(r'[a-z0-9-]+', slug):
-            continue
-        items.append({'id': 'unctad-' + slug, 'category': 'news', 'date': date, 'title': title,
-                      'summary': '阅读官方原文，留意事件涉及的航线、运输时间和成本。',
-                      'source': ['联合国贸发会议 TrainForTrade · 原文', url]})
-    if not items:
-        raise ValueError('No relevant articles in official feed')
-    return sorted(items, key=lambda item: item['date'], reverse=True)[:6]
-
-
 def shfe_copper(fetch, today):
     for offset in range(8):
         date = today - timedelta(days=offset)
@@ -169,10 +146,17 @@ def update(output, fetch=load):
     except Exception as error:
         print(f'National Bureau of Statistics index: {error}', file=sys.stderr)
         index = ''
+    news_checks = dict(old.get('newsChecks', {}))
+
+    def news():
+        incoming, checks = collect_news(fetch, datetime.fromisoformat(now), news_checks)
+        news_checks.update(checks)
+        return incoming
+
     updates = {
         'materials': lambda: list(materials(index, fetch)),
         'operations': lambda: [pmi(index, fetch)],
-        'news': lambda: news(fetch(NEWS)),
+        'news': news,
         'futures': lambda: [shfe_copper(fetch, datetime.now(TZ).date())],
     }
     successes = 0
@@ -190,11 +174,18 @@ def update(output, fetch=load):
         successes += 1
     if not successes:
         return False
-    ordered = sorted(by_id.values(), key=lambda item: item['date'], reverse=True)
-    # Preserve watched article links for up to a year while bounding the cache.
-    recent = [item for item in ordered if item['category'] != 'news' or
-              (datetime.now(TZ).date() - datetime.fromisoformat(item['date']).date()).days <= 365]
-    result = {'schema': 1, 'checked': checked, 'items': recent}
+    ordered = sorted(by_id.values(), key=lambda item: item.get('publishedAt', item['date']), reverse=True)
+    seen_titles, seen_urls, recent = set(), set(), []
+    for item in ordered:
+        if item['category'] == 'news':
+            key, url = title_key(item['title']), item['source'][1].split('?')[0]
+            age = (datetime.fromisoformat(now).date()-datetime.fromisoformat(item['date']).date()).days
+            if age < 0 or age > 45 or key in seen_titles or url in seen_urls or len(seen_titles) >= 180:
+                continue
+            seen_titles.add(key)
+            seen_urls.add(url)
+        recent.append(item)
+    result = {'schema': 1, 'checked': checked, 'newsChecks': news_checks, 'items': recent}
     temp = output.with_suffix('.tmp')
     temp.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     temp.replace(output)

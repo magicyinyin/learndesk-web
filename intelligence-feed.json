@@ -1,12 +1,265 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-07T13:59:33+08:00",
-    "operations": "2026-12-07T13:59:33+08:00",
-    "news": "2026-12-07T13:59:33+08:00",
-    "futures": "2026-12-07T13:59:33+08:00"
+    "materials": "2026-12-07T14:09:00+08:00",
+    "operations": "2026-12-07T14:09:00+08:00",
+    "news": "2026-12-07T14:09:00+08:00",
+    "futures": "2026-12-07T14:09:00+08:00"
+  },
+  "newsChecks": {
+    "cflp": "2026-12-07T14:09:00+08:00",
+    "cnss": "2026-12-07T14:09:00+08:00",
+    "cns": "2026-12-07T14:09:00+08:00",
+    "dive": "2026-12-07T14:09:00+08:00",
+    "loadstar": "2026-12-07T14:09:00+08:00",
+    "unctad": "2026-12-07T14:09:00+08:00"
   },
   "items": [
+    {
+      "id": "cns-1c838adfa73b1b4d",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "航运脱碳：一艘“绿”船的远航",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-07/10744013.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-07T10:37:11+08:00"
+    },
+    {
+      "id": "cns-6ce2e5222c245f28",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "可持续航空燃料，如何破局？",
+      "topic": "原材料",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-07/10744005.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-07T10:26:14+08:00"
+    },
+    {
+      "id": "loadstar-b63539f81ff7494d",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "How importers are using stablecoins to pay suppliers on time",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/how-importers-are-using-stablecoins-to-pay-suppliers-on-time/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-07T08:01:55+08:00"
+    },
+    {
+      "id": "loadstar-9c94bac716a74a6e",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "News in Brief Podcast | Week 48 | MEPC 85, rising BAFs and airfreight predictions",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/news-in-brief-podcast-week-48-mepc-85-rising-bafs-and-airfreight-predictions/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-07T01:00:51+08:00"
+    },
+    {
+      "id": "cflp-199483e1d3094e93",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "蔡进：对我国物流发展形势、发展定位与发展趋势的几点认识",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/lhhzq/202612/07/670159.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cflp-027b59711a6f00dd",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "中国公路物流运价周指数报告（2026.12.4)",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/lhhzq/202612/07/670163.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cflp-e2b813521308531d",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "2026年11月中国仓储指数显示：指数重回扩张区间 需求回升行业向好",
+      "topic": "仓储与库存",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/lhhzq/202612/07/670154.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cflp-2a43045aac6370f6",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "2026年11月中国仓储指数为51.4%",
+      "topic": "仓储与库存",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/lhhzq/202612/07/670151.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cflp-6ef7c590ac408583",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "2026年11月公路运价指数显示：供需延续偏弱平衡，指数稳中趋缓",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/lhhzq/202612/07/670148.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cnss-9480844c95ca5b52",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "太平船务首艘9000TEU LNG双燃料集装箱船正式命名",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/4b77e90625874b87999bbdfbacda30c0.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-1cfd80d57b17d88d",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "中国首部船用甲醇加注强制性国标发布，明年11月起实施",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/7199682edddc402c94cbf28bf8a0a003.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "dive-c746216f78e2791a",
+      "category": "news",
+      "date": "2026-12-04",
+      "title": "Shippers aim to scale transport provider networks in 2027",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/shippers-aim-to-scale-transport-provider-networks-in-2027/876180/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-04T23:51:00+08:00"
+    },
+    {
+      "id": "loadstar-16d7d7e6e0ad6734",
+      "category": "news",
+      "date": "2026-12-04",
+      "title": "Shippers should brace for spot rate hikes and tighter space pre-Xmas",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-04T21:26:25+08:00"
+    },
+    {
+      "id": "loadstar-316723573be01cbe",
+      "category": "news",
+      "date": "2026-12-04",
+      "title": "Congestion bites, but early lunar new year boosts intra-Asia box rates",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-04T20:50:50+08:00"
+    },
+    {
+      "id": "loadstar-a28595946efce8ac",
+      "category": "news",
+      "date": "2026-12-04",
+      "title": "Ocean freight reliability on major east-west trades worsens",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/ocean-freight-reliability-on-major-east-west-trades-worsens/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-04T20:30:31+08:00"
+    },
+    {
+      "id": "loadstar-df4d02910550f9bc",
+      "category": "news",
+      "date": "2026-12-04",
+      "title": "Scan Global Logistics: unsaleable at coveted PE return",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/scan-global-logistics-unsaleable-at-coveted-pe-return/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-04T20:19:34+08:00"
+    },
+    {
+      "id": "loadstar-8fc9a7e07171a301",
+      "category": "news",
+      "date": "2026-12-04",
+      "title": "Air freight’s new growth engine has a Washington problem",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/air-freights-new-engine-has-a-washington-problem/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-04T20:03:43+08:00"
+    },
+    {
+      "id": "dive-59ca6bb77ea07aca",
+      "category": "news",
+      "date": "2026-12-04",
+      "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-04T05:02:00+08:00"
+    },
     {
       "id": "copper-futures",
       "category": "materials",
@@ -21,6 +274,87 @@
         "上期所 · 当日铜合约行情",
         "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261204&query_options=1&query_params=kx&query_product_code=cu_f"
       ]
+    },
+    {
+      "id": "cnss-3345c4a9d5561d74",
+      "category": "news",
+      "date": "2026-12-04",
+      "title": "启东中远海运海工承建FPSO命名",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/af5aaf6825eb4089a895bdf5c7f7ad27.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-11193cc28732d96a",
+      "category": "news",
+      "date": "2026-12-04",
+      "title": "投资30亿元，高雄港又一自动化码头启用",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/188e583af2744097974df213d05945e6.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-62e2375c5edf65cd",
+      "category": "news",
+      "date": "2026-12-04",
+      "title": "马士基预警2027年五大航运风险",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/003aa28831aa4060900ed3f5041dfd32.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "dive-dbc61752e63d7eae",
+      "category": "news",
+      "date": "2026-12-03",
+      "title": "Paper, plastic groups respond to new tariff proposal",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-03T22:53:38+08:00"
+    },
+    {
+      "id": "dive-229479994320cccd",
+      "category": "news",
+      "date": "2026-12-03",
+      "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-03T20:34:00+08:00"
+    },
+    {
+      "id": "dive-e2e44315ea443100",
+      "category": "news",
+      "date": "2026-12-03",
+      "title": "Walmart obtains permit to open Massachusetts e-commerce fulfillment site",
+      "topic": "仓储与库存",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/walmart-obtains-permit-to-open-massachusetts-e-commerce-fulfillment-site/876170/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-03T20:29:00+08:00"
     },
     {
       "id": "copper",
@@ -55,6 +389,48 @@
       "priorPrice": 3182.9
     },
     {
+      "id": "dive-5c7046886992ffa5",
+      "category": "news",
+      "date": "2026-12-02",
+      "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-02T23:48:04+08:00"
+    },
+    {
+      "id": "dive-345f8d3a7470d759",
+      "category": "news",
+      "date": "2026-12-02",
+      "title": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-02T23:16:00+08:00"
+    },
+    {
+      "id": "dive-25b8829370225cd4",
+      "category": "news",
+      "date": "2026-12-02",
+      "title": "ATRI: Trucking congestion costs topped $128B in 2024 despite fewer truck miles",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/atri-trucking-congestion-costs-topped-128b-in-2024-despite-fewer-truck-mi/876133/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-02T22:48:00+08:00"
+    },
+    {
       "id": "pmi",
       "category": "operations",
       "date": "2026-11-30",
@@ -72,11 +448,28 @@
       "category": "news",
       "date": "2026-11-26",
       "title": "Review of Maritime Transport 2026: Complex challenges and new opportunities",
-      "summary": "阅读官方原文，留意事件涉及的航线、运输时间和成本。",
+      "topic": "海运与港口",
+      "summary": "",
       "source": [
-        "联合国贸发会议 TrainForTrade · 原文",
+        "联合国贸发会议",
         "https://tft.unctad.org/en/2026/11/26/review-of-maritime-transport-2026/"
-      ]
+      ],
+      "publisher": "unctad",
+      "publishedAt": "2026-11-26T17:50:26+08:00"
+    },
+    {
+      "id": "unctad-new-game-on-cybersecurity-awareness-in-ports",
+      "category": "news",
+      "date": "2026-11-06",
+      "title": "New game on cybersecurity awareness in ports",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "联合国贸发会议",
+        "https://tft.unctad.org/en/2026/11/05/new-game-on-cybersecurity-awareness-in-ports/"
+      ],
+      "publisher": "unctad",
+      "publishedAt": "2026-11-06T00:01:28+08:00"
     }
   ]
 }
