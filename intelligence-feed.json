@@ -1,20 +1,226 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-08T07:50:00+08:00",
-    "operations": "2026-12-08T07:50:00+08:00",
-    "news": "2026-12-08T07:50:00+08:00",
-    "futures": "2026-12-08T07:50:00+08:00"
+    "materials": "2026-12-09T05:56:52+08:00",
+    "operations": "2026-12-09T05:56:52+08:00",
+    "news": "2026-12-09T05:56:52+08:00",
+    "futures": "2026-12-09T05:56:52+08:00"
   },
   "newsChecks": {
-    "cflp": "2026-12-08T07:50:00+08:00",
-    "cnss": "2026-12-08T07:50:00+08:00",
-    "cns": "2026-12-08T07:50:00+08:00",
-    "dive": "2026-12-08T07:50:00+08:00",
-    "loadstar": "2026-12-08T07:50:00+08:00",
-    "unctad": "2026-12-08T07:50:00+08:00"
+    "cflp": "2026-12-09T05:56:52+08:00",
+    "cnss": "2026-12-09T05:56:52+08:00",
+    "cns": "2026-12-09T05:56:52+08:00",
+    "dive": "2026-12-09T05:56:52+08:00",
+    "loadstar": "2026-12-09T05:56:52+08:00",
+    "unctad": "2026-12-09T05:56:52+08:00"
   },
   "items": [
+    {
+      "id": "dive-22d7a30aee2ecc9b",
+      "category": "news",
+      "date": "2026-12-08",
+      "title": "NMFTA evaluates potential mixed-freight rule update",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-08T23:14:00+08:00"
+    },
+    {
+      "id": "dive-e91c11604d28a62f",
+      "category": "news",
+      "date": "2026-12-08",
+      "title": "5 trends shaping today’s restaurant supply chains",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-08T23:00:00+08:00"
+    },
+    {
+      "id": "dive-7b6ba366dbf1d155",
+      "category": "news",
+      "date": "2026-12-08",
+      "title": "Amazon Shipping to raise rates, surcharges in 2027",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-08T22:28:20+08:00"
+    },
+    {
+      "id": "loadstar-dc44b198385caba1",
+      "category": "news",
+      "date": "2026-12-08",
+      "title": "Container freight futures sales a threat to Asia-Europe rates",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/container-freight-futures-sales-a-threat-to-asia-europe-rates/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-08T21:20:29+08:00"
+    },
+    {
+      "id": "loadstar-e20a3535d6a50f07",
+      "category": "news",
+      "date": "2026-12-08",
+      "title": "Airport congestion forces air cargo detours – from Brazil to Asia",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/airport-congestion-forces-air-cargo-detours-from-brazil-to-asia/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-08T21:06:59+08:00"
+    },
+    {
+      "id": "dive-98fb95ac45a22d73",
+      "category": "news",
+      "date": "2026-12-08",
+      "title": "FedEx to scale freighter capacity amid MD-11 phase out",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-08T20:06:00+08:00"
+    },
+    {
+      "id": "loadstar-468fa6c54b9e0f24",
+      "category": "news",
+      "date": "2026-12-08",
+      "title": "Industry hits back at US CBP dash to tighten rules for importers",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/industry-hits-back-at-us-cbp-dash-to-tighten-rules-for-importers/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-08T19:30:33+08:00"
+    },
+    {
+      "id": "cns-2e0e4c60fa298391",
+      "category": "news",
+      "date": "2026-12-08",
+      "title": "全球最大级别甲醇双燃料集装箱船在辽宁大连命名",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-08/10745020.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-08T19:03:38+08:00"
+    },
+    {
+      "id": "loadstar-5965c41a254a4719",
+      "category": "news",
+      "date": "2026-12-08",
+      "title": "What Uber Freight’s cargo-theft win does not settle",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/what-uber-freights-cargo-theft-win-does-not-settle/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-08T15:48:42+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-08",
+      "title": "沪铜 CU2701",
+      "metric": "94,060 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 +0.72%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261208&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
+    {
+      "id": "cflp-e9a5a02990be8332",
+      "category": "news",
+      "date": "2026-12-08",
+      "title": "创新跨局协同模式 铁路物流金融赋能实体经济",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/zixun/202612/08/670203.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cflp-7691813eb31f2faf",
+      "category": "news",
+      "date": "2026-12-08",
+      "title": "前11个月进出口增长20.8%",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/zixun/202612/08/670183.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cflp-b78e8d3f215ded7c",
+      "category": "news",
+      "date": "2026-12-08",
+      "title": "海南自贸港封关促今年快递业务量历史性突破3亿件",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/zixun/202612/08/670181.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cflp-236d3fd38c987fdb",
+      "category": "news",
+      "date": "2026-12-08",
+      "title": "江苏“十五五”水运发展规划提出 到2030年基本建成长三角内河航运高质量发展先行区",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/zixun/202612/08/670178.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cnss-76d79e2fcefb5416",
+      "category": "news",
+      "date": "2026-12-08",
+      "title": "印度Adani Ports拟投入超200亿卢比扩建Karanja码头",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/51131c28f41e43a5a95f497ac7c15bae.html"
+      ],
+      "publisher": "cnss"
+    },
     {
       "id": "dive-7e911d61a4cd6029",
       "category": "news",
@@ -317,21 +523,6 @@
       "publisher": "cnss"
     },
     {
-      "id": "copper-futures",
-      "category": "materials",
-      "date": "2026-12-07",
-      "title": "沪铜 CU2701",
-      "metric": "93,390 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 +0.30%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
-      "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261207&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
-    },
-    {
       "id": "cflp-42c2b766e2a40bce",
       "category": "news",
       "date": "2026-12-07",
@@ -343,6 +534,32 @@
         "https://www.chinawuliu.com.cn/zixun/202612/07/670166.shtml"
       ],
       "publisher": "cflp"
+    },
+    {
+      "id": "cnss-65eb4c9f39020b96",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "历史性干旱倒逼巴拿马运河收紧通航数量 厄尔尼诺推高全球航运风险",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/d893b4102506419783ef819fd09ad4f3.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-9505d5ed9975d40b",
+      "category": "news",
+      "date": "2026-12-07",
+      "title": "亚洲区内运价连涨四周，春节旺季提前启动",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/93d8278490d745959f111adce7e419de.html"
+      ],
+      "publisher": "cnss"
     },
     {
       "id": "cflp-c45fedbdb7c17372",
