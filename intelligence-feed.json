@@ -1,20 +1,320 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-09T05:56:52+08:00",
-    "operations": "2026-12-09T05:56:52+08:00",
-    "news": "2026-12-09T05:56:52+08:00",
-    "futures": "2026-12-09T05:56:52+08:00"
+    "materials": "2026-12-10T08:55:19+08:00",
+    "operations": "2026-12-10T08:55:19+08:00",
+    "news": "2026-12-10T08:55:19+08:00",
+    "futures": "2026-12-10T08:55:19+08:00"
   },
   "newsChecks": {
-    "cflp": "2026-12-09T05:56:52+08:00",
-    "cnss": "2026-12-09T05:56:52+08:00",
-    "cns": "2026-12-09T05:56:52+08:00",
-    "dive": "2026-12-09T05:56:52+08:00",
-    "loadstar": "2026-12-09T05:56:52+08:00",
-    "unctad": "2026-12-09T05:56:52+08:00"
+    "cflp": "2026-12-10T08:55:19+08:00",
+    "cnss": "2026-12-10T08:55:19+08:00",
+    "cns": "2026-12-10T08:55:19+08:00",
+    "dive": "2026-12-10T08:55:19+08:00",
+    "loadstar": "2026-12-10T08:55:19+08:00",
+    "unctad": "2026-12-10T08:55:19+08:00"
   },
   "items": [
+    {
+      "id": "loadstar-cac6ebc6ea4917d3",
+      "category": "news",
+      "date": "2026-12-10",
+      "title": "Why smaller freight forwarders have a head start on AI, and how they could waste it",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/why-smaller-freight-forwarders-have-a-head-start-on-ai-and-how-they-could-waste-it/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-10T08:01:58+08:00"
+    },
+    {
+      "id": "loadstar-703a1cfc74cb118b",
+      "category": "news",
+      "date": "2026-12-10",
+      "title": "Guarulhos cargo curbs swamp Viracopos as Brazil air freight rates surge",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/guarulhos-cargo-curbs-swamp-viracopos-as-brazil-air-freight-rates-surge/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-10T01:22:31+08:00"
+    },
+    {
+      "id": "dive-760052b4ac0e9401",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "San Pedro Bay ports launch new truck voucher program",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-09T23:00:00+08:00"
+    },
+    {
+      "id": "dive-acb4168ca80b3900",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "Old Dominion Freight Line adds specialized time-sensitive freight service",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876697/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-09T22:50:00+08:00"
+    },
+    {
+      "id": "dive-ea4929a5e3b03864",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-09T22:38:51+08:00"
+    },
+    {
+      "id": "loadstar-ee33b7fd0ca85cbe",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "Carriers pour in capacity as Asia-Europe container trade increases",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/carriers-pour-in-capacity-as-asia-europe-container-trade-increases/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-09T21:41:52+08:00"
+    },
+    {
+      "id": "loadstar-ef3b6026279f1c7f",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "‘Factories standing still’ after cyber hit at Transnet brings cargo chaos to ports",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/factories-standing-still-after-cyber-hit-at-transnet-brings-cargo-chaos-to-ports/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-09T21:16:57+08:00"
+    },
+    {
+      "id": "loadstar-e7d5a936fa5e1126",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "Warning to importers: build exit clause into contracts as new tariffs loom",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/warning-to-importers-build-exit-clause-into-contracts-as-new-tariffs-loom/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-09T20:18:08+08:00"
+    },
+    {
+      "id": "dive-97eae6324fae39fa",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "American Outdoor Brands prices tariffs into new products",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-09T20:08:00+08:00"
+    },
+    {
+      "id": "loadstar-67902b04056a74c2",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "AI takes on freight forwarding’s ‘shadow TMS’ – the inbox",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/ai-takes-on-freight-forwardings-shadow-tms-the-inbox/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-09T20:07:30+08:00"
+    },
+    {
+      "id": "loadstar-a8119d68c40ce63f",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "Liners lose out as Indian logistics hub project goes to local group",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/liners-lose-out-as-indian-logistics-hub-project-goes-to-local-group/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-09T19:28:55+08:00"
+    },
+    {
+      "id": "cns-b9c598942d152f59",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "徐州经开区：让创新成果长在产业链上",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-09/10745663.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-09T18:27:55+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-09",
+      "title": "沪铜 CU2701",
+      "metric": "93,740 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 -0.34%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261209&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
+    {
+      "id": "cflp-d2e7d9e3dd0e2431",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "河北省物流产业集团董事长靳振兴一行来访中物联",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/lhhzq/202612/09/670212.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cnss-6674d719eb903735",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "1721万TEU！集装箱船手持订单量已达现有船队一半",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/493f884e70f34f6c8234eddc865f5e22.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-3d26b00184bba08c",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "前11个月我国进出口增长20.8%",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/b3720b3742e041c49bd5e2a8b080dc88.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-52ea61759b373977",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "越南HTK Shipping持续扩充小型散货船队",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/75832a56b4cf4a368b534868e028cc8e.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-e675608277235ad5",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "海事服务航运发展研究（2026年第11期）",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/jgzl/article/2026/24d0e807c30e42a5bb155a3485bd20c9.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-b8db80adf784d14e",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "海事服务航运发展研究（2026年第10期）",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/jgzl/article/2026/f79695644c684411af443f50d2cd50a0.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-fff18c2940787e83",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "海事服务航运发展研究（2026年第9期）",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/jgzl/article/2026/cd2e29ead9d04fcaa48abe0397dec27e.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-b52a64602a23e272",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "海事服务航运发展研究（2026年第8期）",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/jgzl/article/2026/7ac4e08c09584e15849a3b99b8932bff.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-5d086fd72437a0b7",
+      "category": "news",
+      "date": "2026-12-09",
+      "title": "海事服务航运发展研究（2026年第7期)",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/jgzl/article/2026/b64f9637cc704296a84c2218cca02896.html"
+      ],
+      "publisher": "cnss"
+    },
     {
       "id": "dive-22d7a30aee2ecc9b",
       "category": "news",
@@ -140,21 +440,6 @@
       ],
       "publisher": "loadstar",
       "publishedAt": "2026-12-08T15:48:42+08:00"
-    },
-    {
-      "id": "copper-futures",
-      "category": "materials",
-      "date": "2026-12-08",
-      "title": "沪铜 CU2701",
-      "metric": "94,060 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 +0.72%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
-      "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261208&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
     },
     {
       "id": "cflp-e9a5a02990be8332",
