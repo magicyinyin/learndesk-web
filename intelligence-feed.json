@@ -1,20 +1,158 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-10T08:55:19+08:00",
-    "operations": "2026-12-10T08:55:19+08:00",
-    "news": "2026-12-10T08:55:19+08:00",
-    "futures": "2026-12-10T08:55:19+08:00"
+    "materials": "2026-12-11T11:29:03+08:00",
+    "operations": "2026-12-11T11:29:03+08:00",
+    "news": "2026-12-11T11:29:03+08:00",
+    "futures": "2026-12-11T11:29:03+08:00"
   },
   "newsChecks": {
-    "cflp": "2026-12-10T08:55:19+08:00",
-    "cnss": "2026-12-10T08:55:19+08:00",
-    "cns": "2026-12-10T08:55:19+08:00",
-    "dive": "2026-12-10T08:55:19+08:00",
-    "loadstar": "2026-12-10T08:55:19+08:00",
-    "unctad": "2026-12-10T08:55:19+08:00"
+    "cflp": "2026-12-11T11:29:03+08:00",
+    "cnss": "2026-12-11T11:29:03+08:00",
+    "cns": "2026-12-11T11:29:03+08:00",
+    "dive": "2026-12-11T11:29:03+08:00",
+    "loadstar": "2026-12-11T11:29:03+08:00",
+    "unctad": "2026-12-11T11:29:03+08:00"
   },
   "items": [
+    {
+      "id": "cns-3e7c2f4e6ca25353",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "外贸“量稳质升”，以“进”的确定性为世界注入中国信心之源",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-11/10746762.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-11T11:22:19+08:00"
+    },
+    {
+      "id": "dive-ca98cb8eaa38167d",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "PepsiCo puts food, beverage supply chain combination on ice",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-11T05:30:00+08:00"
+    },
+    {
+      "id": "dive-26a2ad6bd3720dab",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-11T02:58:00+08:00"
+    },
+    {
+      "id": "cflp-d7ff56fe6000cb5a",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "红利直达企业！海南18条举措推进物流降本提质增效",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/zixun/202612/11/670256.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cnss-7cac21e455dc8d07",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "上汽安吉物流选定招商金陵船厂建造2艘超大型汽车运输船",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/36d327a6de064c98b15326a724b7c532.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "dive-db1c2af815f37d3e",
+      "category": "news",
+      "date": "2026-12-10",
+      "title": "Amazon tests robots in Texas that can assist delivery drivers",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/amazon-tests-robots-in-texas-that-can-assist-delivery-drivers/876815/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-10T23:17:01+08:00"
+    },
+    {
+      "id": "loadstar-3e5488dd2163ad2e",
+      "category": "news",
+      "date": "2026-12-10",
+      "title": "CMA CGM wins 25-year concession to operate Brazil’s Fortaleza port",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/cma-cgm-wins-25-year-concession-to-operate-brazils-fortaleza-port/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-10T23:01:53+08:00"
+    },
+    {
+      "id": "dive-67881929f549afe8",
+      "category": "news",
+      "date": "2026-12-10",
+      "title": "Victoria’s Secret freight costs rise as some logistics go in-house",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-10T20:16:00+08:00"
+    },
+    {
+      "id": "loadstar-7c7c50697ddae931",
+      "category": "news",
+      "date": "2026-12-10",
+      "title": "Kandla switch puts India-Africa shipping carrier partnership in doubt",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/kandla-switch-puts-india-africa-shipping-carrier-partnership-in-doubt/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-10T19:30:50+08:00"
+    },
+    {
+      "id": "loadstar-56868b715c6b259d",
+      "category": "news",
+      "date": "2026-12-10",
+      "title": "Transnet cyberattack – when ports invoke force majeure, who’s left holding the cargo?",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/transnet-cyberattack-when-ports-invoke-force-majeure-whos-left-holding-the-cargo/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-10T17:37:29+08:00"
+    },
     {
       "id": "loadstar-cac6ebc6ea4917d3",
       "category": "news",
@@ -33,7 +171,7 @@
       "id": "loadstar-703a1cfc74cb118b",
       "category": "news",
       "date": "2026-12-10",
-      "title": "Guarulhos cargo curbs swamp Viracopos as Brazil air freight rates surge",
+      "title": "Guarulhos cargo curbs swamp Viracopos as Brazil airfreight rates surge",
       "topic": "运输成本",
       "summary": "",
       "source": [
@@ -42,6 +180,112 @@
       ],
       "publisher": "loadstar",
       "publishedAt": "2026-12-10T01:22:31+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-10",
+      "title": "沪铜 CU2701",
+      "metric": "93,690 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 -0.05%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261210&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
+    {
+      "id": "cflp-4c72170e8e2e9ed9",
+      "category": "news",
+      "date": "2026-12-10",
+      "title": "2026服装业与快递快运融合发展研讨会在厦门召开",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/lhhzq/202612/10/670251.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cflp-b268abbcb692b737",
+      "category": "news",
+      "date": "2026-12-10",
+      "title": "11月电商物流指数环比小幅上升 服务下沉激发农村电商发展活力",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/lhhzq/202612/10/670250.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cflp-c6c64b34eb31104a",
+      "category": "news",
+      "date": "2026-12-10",
+      "title": "行业标准《新能源汽车废旧动力蓄电池 物流追溯信息数据元》（WB/T 1156—2026）解读",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/lhhzq/202612/10/670248.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cflp-c2782a3a0c2d13b4",
+      "category": "news",
+      "date": "2026-12-10",
+      "title": "行业标准《物流企业碳排放管理体系实施指南》（WB/T 1148—2026）解读",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/lhhzq/202612/10/670247.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cflp-bfa2d79f9133d908",
+      "category": "news",
+      "date": "2026-12-10",
+      "title": "2026年11月份电商物流指数显示：指数水平稳中略升，需求回调供给向好",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国物流与采购联合会",
+        "https://www.chinawuliu.com.cn/lhhzq/202612/10/670238.shtml"
+      ],
+      "publisher": "cflp"
+    },
+    {
+      "id": "cnss-5d41a92d57d278ee",
+      "category": "news",
+      "date": "2026-12-10",
+      "title": "希腊船东Evangelos Marinakis旗下集装箱船业务平台继续扩大船队规模",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/55d8524f27364df7b3fcb5c6a0542824.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-505a6f1725dc505f",
+      "category": "news",
+      "date": "2026-12-10",
+      "title": "旱季临近，巴拿马运河再度下调船闸吃水",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/e766c234319b42fca4ce311c43d29374.html"
+      ],
+      "publisher": "cnss"
     },
     {
       "id": "dive-760052b4ac0e9401",
@@ -182,21 +426,6 @@
       ],
       "publisher": "cns",
       "publishedAt": "2026-12-09T18:27:55+08:00"
-    },
-    {
-      "id": "copper-futures",
-      "category": "materials",
-      "date": "2026-12-09",
-      "title": "沪铜 CU2701",
-      "metric": "93,740 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 -0.34%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
-      "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261209&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
     },
     {
       "id": "cflp-d2e7d9e3dd0e2431",
