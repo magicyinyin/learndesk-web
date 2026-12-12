@@ -1,20 +1,174 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-11T11:29:03+08:00",
-    "operations": "2026-12-11T11:29:03+08:00",
-    "news": "2026-12-11T11:29:03+08:00",
-    "futures": "2026-12-11T11:29:03+08:00"
+    "materials": "2026-12-12T11:23:24+08:00",
+    "operations": "2026-12-12T11:23:24+08:00",
+    "news": "2026-12-12T11:23:24+08:00",
+    "futures": "2026-12-12T11:23:24+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-11T11:29:03+08:00",
-    "cns": "2026-12-11T11:29:03+08:00",
-    "dive": "2026-12-11T11:29:03+08:00",
-    "loadstar": "2026-12-11T11:29:03+08:00",
-    "unctad": "2026-12-11T11:29:03+08:00"
+    "cnss": "2026-12-12T11:23:24+08:00",
+    "cns": "2026-12-12T11:23:24+08:00",
+    "dive": "2026-12-12T11:23:24+08:00",
+    "loadstar": "2026-12-12T11:23:24+08:00",
+    "unctad": "2026-12-12T11:23:24+08:00"
   },
   "items": [
+    {
+      "id": "dive-c859bb1c3365eba0",
+      "category": "news",
+      "date": "2026-12-12",
+      "title": "BMW to pay almost $24M for tariff evasion allegations",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-12T01:30:00+08:00"
+    },
+    {
+      "id": "cns-a0daf443d5aa6e4b",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "雄安新区外贸进出口总值首次突破1000亿元",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-11/10747250.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-11T23:29:58+08:00"
+    },
+    {
+      "id": "cns-dd8e050a96f7e76f",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "前11月黄埔海关监管出口匹克球拍货值2.1亿元",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-11/10747220.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-11T23:06:55+08:00"
+    },
+    {
+      "id": "dive-396b5dd107e19c4b",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "Amazon expands coverage of same-day delivery with fresh groceries",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-11T23:00:00+08:00"
+    },
+    {
+      "id": "cns-1dd6a2a9ed26c1b1",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "财政部等三部门发布平潭综合实验区货物进出口税收政策",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-11/10747147.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-11T22:08:28+08:00"
+    },
+    {
+      "id": "loadstar-ecdb243801818e3a",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-11T20:49:54+08:00"
+    },
+    {
+      "id": "loadstar-9e77dd20495376ed",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "Carriers in line to develop new Panama Canal transhipment terminals",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/carriers-in-line-to-develop-new-panama-canal-transhipment-terminals/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-11T20:38:03+08:00"
+    },
+    {
+      "id": "dive-6a70e426ee173ea9",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
+      "topic": "仓储与库存",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-11T20:06:00+08:00"
+    },
+    {
+      "id": "loadstar-26e81a08c858d13f",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "Transnet eyes CapeTown port back online Monday, as trucker anger grows",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/transnet-eyes-capetown-port-back-online-monday-as-trucker-anger-grows/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-11T19:54:18+08:00"
+    },
+    {
+      "id": "unctad-port-management-series-volume-15-out-now",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "Port Management Series – Volume 15 in Spanish out now",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "联合国贸发会议",
+        "https://tft.unctad.org/en/2026/12/11/port-management-series-volume-15-out-now/"
+      ],
+      "publisher": "unctad",
+      "publishedAt": "2026-12-11T19:21:05+08:00"
+    },
+    {
+      "id": "loadstar-90bbc90951029f41",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "Alison Cusack: Clean-up in aisle cyber – what the Woolworths hack means for freight contracts",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/alison-cusack-clean-up-in-aisle-cyber-what-the-woolworths-hack-means-for-freight-contracts/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-11T16:04:02+08:00"
+    },
     {
       "id": "cns-3e7c2f4e6ca25353",
       "category": "news",
@@ -82,6 +236,21 @@
         "https://www.cnss.com.cn/html/cnss/finance/article/2026/36d327a6de064c98b15326a724b7c532.html"
       ],
       "publisher": "cnss"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-11",
+      "title": "沪铜 CU2701",
+      "metric": "92,820 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 -0.93%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261211&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
     },
     {
       "id": "dive-db1c2af815f37d3e",
@@ -180,21 +349,6 @@
       ],
       "publisher": "loadstar",
       "publishedAt": "2026-12-10T01:22:31+08:00"
-    },
-    {
-      "id": "copper-futures",
-      "category": "materials",
-      "date": "2026-12-10",
-      "title": "沪铜 CU2701",
-      "metric": "93,690 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 -0.05%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
-      "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261210&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
     },
     {
       "id": "cflp-4c72170e8e2e9ed9",
