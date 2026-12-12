@@ -287,3 +287,11 @@ details summary{cursor:pointer;color:var(--green);font-weight:700;font-size:14px
 .news-sources summary{cursor:pointer;color:var(--green);font-weight:650}
 .news-sources>div{flex-wrap:wrap;padding:9px 0;border-bottom:1px solid var(--line)}
 .more-news{display:flex;width:fit-content;margin:12px auto 0}
+
+.work-lab-link{display:flex;align-items:center;gap:14px;padding:12px 20px 12px 10px;margin:0 0 16px;border-radius:21px;border:1px solid #cee4ce;background:linear-gradient(112deg,#e7f4e4,#f5faed);color:var(--ink);text-decoration:none}
+.work-lab-link img{width:70px;height:64px;object-fit:contain}
+.work-lab-link span{display:grid;gap:5px;flex:1}
+.work-lab-link strong{font-size:18px}
+.work-lab-link small{color:var(--muted);font-size:13px;line-height:1.45}
+.work-lab-link svg{width:20px;color:var(--green)}
+.work-lab-link:active{background:#dcefdc}

@@ -267,6 +267,23 @@ function progress(p) {
   return `<div class="meter" role="progressbar" aria-label="已验证节点" aria-valuemin="0" aria-valuemax="${p.lessons.length}" aria-valuenow="${count}"><span style="width:${count / p.lessons.length * 100}%"></span></div>`;
 }
 
+// Lab evidence has its own storage key. Import achievements only, never overwrite course answers.
+function syncLabAwards() {
+  let awards;
+  try { awards=JSON.parse(localStorage.getItem('learndesk.worklab.v1'))?.awards } catch { return }
+  let changed=false;
+  for(const [token,date] of Object.entries(awards || {})){
+    if(!/^(?:lab-pass\/(?:buyer|english)|lab-drill\/(?:buyer|english)\/skill[012])$/.test(token)
+       || !/^\d{4}-\d{2}-\d{2}$/.test(date) || typeof date!=='string') continue;
+    if(Object.values(data.activity).some(items=>items.includes(token)))continue;
+    (data.activity[date] ??= []).push(token);
+    changed=true;
+  }
+  if(changed)save();
+}
+window.addEventListener('pageshow',event=>{if(event.persisted){syncLabAwards();render()}});
+syncLabAwards();
+
 function today() {
   const p = active();
   const diagnosed = plan(p).diagnosed;
@@ -277,6 +294,7 @@ function today() {
   const {current}=learningStreak();
   const focus = diagnosed ? (pendingMilestone(p)?'开始阶段小测':next(p)?'继续下一单元':'查看学习成果') : '开始能力诊断';
   return `${heading('学习工作台','今天','每天前进一步，完成一个真实的工作目标。')}
+  <a class="work-lab-link" href="packs/lab/"><img alt="" src="packs/lab/buyer.svg"><span><strong>职场模拟器</strong><small>采购决策 · 商务英语 · 3 题诊断</small></span>${icon('arrow')}</a>
   <section class="card panel daily-progress">
   <div class="daily-heading"><h2>今天完成 ${count} 个单元</h2>
     ${href('streak',(current?`连续学习 ${current} 天`:'查看徽章')+' '+icon('arrow'),'text-link')}</div>
@@ -311,7 +329,7 @@ const skillNames = {
 };
 
 function pointsFor(token) {
-  if (token.startsWith('checkpoint/')) return 20;
+  if (token.startsWith('checkpoint/') || token.startsWith('lab-pass/')) return 20;
   if (token.startsWith('challenge/')) return 10;
   return token.endsWith('/2') && !token.includes('/review/') ? 10 : 5;
 }
