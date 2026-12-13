@@ -1,20 +1,76 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-12T11:23:24+08:00",
-    "operations": "2026-12-12T11:23:24+08:00",
-    "news": "2026-12-12T11:23:24+08:00",
-    "futures": "2026-12-12T11:23:24+08:00"
+    "materials": "2026-12-13T10:00:19+08:00",
+    "operations": "2026-12-13T10:00:19+08:00",
+    "news": "2026-12-13T10:00:19+08:00",
+    "futures": "2026-12-13T10:00:19+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-12T11:23:24+08:00",
-    "cns": "2026-12-12T11:23:24+08:00",
-    "dive": "2026-12-12T11:23:24+08:00",
-    "loadstar": "2026-12-12T11:23:24+08:00",
-    "unctad": "2026-12-12T11:23:24+08:00"
+    "cnss": "2026-12-13T10:00:19+08:00",
+    "cns": "2026-12-13T10:00:19+08:00",
+    "dive": "2026-12-13T10:00:19+08:00",
+    "loadstar": "2026-12-13T10:00:19+08:00",
+    "unctad": "2026-12-13T10:00:19+08:00"
   },
   "items": [
+    {
+      "id": "cns-9cabe7d99e378c8e",
+      "category": "news",
+      "date": "2026-12-12",
+      "title": "千万辆出口背后 看动力电池如何把整条产业链带向全球",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-12/10747631.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-12T23:07:31+08:00"
+    },
+    {
+      "id": "cns-72cb639fac6c7f36",
+      "category": "news",
+      "date": "2026-12-12",
+      "title": "挪威输华水产品首次通过检验检疫证书联网核查通关",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-12/10747590.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-12T21:31:52+08:00"
+    },
+    {
+      "id": "cns-a6f51179a9994575",
+      "category": "news",
+      "date": "2026-12-12",
+      "title": "湾区速评丨三艘船里的外贸新答案",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-12/10747549.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-12T19:56:27+08:00"
+    },
+    {
+      "id": "cns-56863ddca325f155",
+      "category": "news",
+      "date": "2026-12-12",
+      "title": "上下游配套技术集中亮相中国航展 国产航空产业链呈现哪些新特点？",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-12/10747529.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-12T19:21:23+08:00"
+    },
     {
       "id": "dive-c859bb1c3365eba0",
       "category": "news",
