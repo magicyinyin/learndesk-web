@@ -1,20 +1,80 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-13T10:00:19+08:00",
-    "operations": "2026-12-13T10:00:19+08:00",
-    "news": "2026-12-13T10:00:19+08:00",
-    "futures": "2026-12-13T10:00:19+08:00"
+    "materials": "2026-12-14T09:55:34+08:00",
+    "operations": "2026-12-14T09:55:34+08:00",
+    "news": "2026-12-14T09:55:34+08:00",
+    "futures": "2026-12-14T09:55:34+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-13T10:00:19+08:00",
-    "cns": "2026-12-13T10:00:19+08:00",
-    "dive": "2026-12-13T10:00:19+08:00",
-    "loadstar": "2026-12-13T10:00:19+08:00",
-    "unctad": "2026-12-13T10:00:19+08:00"
+    "cnss": "2026-12-14T09:55:34+08:00",
+    "cns": "2026-12-14T09:55:34+08:00",
+    "dive": "2026-12-14T09:55:34+08:00",
+    "loadstar": "2026-12-14T09:55:34+08:00",
+    "unctad": "2026-12-14T09:55:34+08:00"
   },
   "items": [
+    {
+      "id": "copper",
+      "category": "materials",
+      "date": "2026-12-14",
+      "title": "国内 1# 电解铜",
+      "metric": "99,512.5 元/吨",
+      "period": "2026年12月上旬 · 流通市场监测价",
+      "change": "较上期 +3.0%",
+      "summary": "监测规格为电解铜（1#）。采购比价时可核对规格、计价周期、加工费和运费。",
+      "source": [
+        "国家统计局 · 流通领域市场价格",
+        "https://www.stats.gov.cn/sj/zxfb/202612/t20261214_1966062.html"
+      ],
+      "price": 99512.5,
+      "priorPrice": 96643.3
+    },
+    {
+      "id": "steel",
+      "category": "materials",
+      "date": "2026-12-14",
+      "title": "热轧普通板卷",
+      "metric": "3,179.1 元/吨",
+      "period": "2026年12月上旬 · 流通市场监测价",
+      "change": "较上期 +0.2%",
+      "summary": "监测规格为热轧普通板卷（4.75—11.5mm，Q235）。采购比价时可核对规格、计价周期、加工费和运费。",
+      "source": [
+        "国家统计局 · 流通领域市场价格",
+        "https://www.stats.gov.cn/sj/zxfb/202612/t20261214_1966062.html"
+      ],
+      "price": 3179.1,
+      "priorPrice": 3173.1
+    },
+    {
+      "id": "cns-02e401ea45f60c1b",
+      "category": "news",
+      "date": "2026-12-13",
+      "title": "“国际纺都”浙江柯桥：20余万双手撑起一条产业链",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-13/10747886.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-13T17:40:46+08:00"
+    },
+    {
+      "id": "cns-b616ebc382c9dadf",
+      "category": "news",
+      "date": "2026-12-13",
+      "title": "从宁波到迈阿密：一个集装箱的跨洋之旅，藏着中美的“大生意”",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-13/10747871.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-13T16:31:38+08:00"
+    },
     {
       "id": "cns-9cabe7d99e378c8e",
       "category": "news",
@@ -307,6 +367,32 @@
         "上期所 · 当日铜合约行情",
         "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261211&query_options=1&query_params=kx&query_product_code=cu_f"
       ]
+    },
+    {
+      "id": "cnss-8d01b585ba2cd259",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "新加坡看中美国乙醇，下一款船用燃料浮出水面",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/394fe845c3d843898c611991f959668a.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-73ac525961abb880",
+      "category": "news",
+      "date": "2026-12-11",
+      "title": "提前4个月！太平船务9000TEU双燃料集装箱船“达城”号交付",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/ce4c0b198f7443c6ad835dd5e5d9d746.html"
+      ],
+      "publisher": "cnss"
     },
     {
       "id": "dive-db1c2af815f37d3e",
@@ -1476,38 +1562,6 @@
       ],
       "publisher": "dive",
       "publishedAt": "2026-12-03T20:29:00+08:00"
-    },
-    {
-      "id": "copper",
-      "category": "materials",
-      "date": "2026-12-03",
-      "title": "国内 1# 电解铜",
-      "metric": "96,643.3 元/吨",
-      "period": "2026年11月下旬 · 流通市场监测价",
-      "change": "较上期 -10.3%",
-      "summary": "监测规格为电解铜（1#）。采购比价时可核对规格、计价周期、加工费和运费。",
-      "source": [
-        "国家统计局 · 流通领域市场价格",
-        "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html"
-      ],
-      "price": 96643.3,
-      "priorPrice": 107780.7
-    },
-    {
-      "id": "steel",
-      "category": "materials",
-      "date": "2026-12-03",
-      "title": "热轧普通板卷",
-      "metric": "3,173.1 元/吨",
-      "period": "2026年11月下旬 · 流通市场监测价",
-      "change": "较上期 -0.3%",
-      "summary": "监测规格为热轧普通板卷（4.75—11.5mm，Q235）。采购比价时可核对规格、计价周期、加工费和运费。",
-      "source": [
-        "国家统计局 · 流通领域市场价格",
-        "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html"
-      ],
-      "price": 3173.1,
-      "priorPrice": 3182.9
     },
     {
       "id": "dive-5c7046886992ffa5",
