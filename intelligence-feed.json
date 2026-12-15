@@ -1,20 +1,119 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-14T09:55:34+08:00",
-    "operations": "2026-12-14T09:55:34+08:00",
-    "news": "2026-12-14T09:55:34+08:00",
-    "futures": "2026-12-14T09:55:34+08:00"
+    "materials": "2026-12-15T15:40:58+08:00",
+    "operations": "2026-12-15T15:40:58+08:00",
+    "news": "2026-12-15T15:40:58+08:00",
+    "futures": "2026-12-15T15:40:58+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-14T09:55:34+08:00",
-    "cns": "2026-12-14T09:55:34+08:00",
-    "dive": "2026-12-14T09:55:34+08:00",
-    "loadstar": "2026-12-14T09:55:34+08:00",
-    "unctad": "2026-12-14T09:55:34+08:00"
+    "cnss": "2026-12-15T15:40:58+08:00",
+    "cns": "2026-12-15T15:40:58+08:00",
+    "dive": "2026-12-15T15:40:58+08:00",
+    "loadstar": "2026-12-15T15:40:58+08:00",
+    "unctad": "2026-12-15T15:40:58+08:00"
   },
   "items": [
+    {
+      "id": "cns-8f84c1154648101e",
+      "category": "news",
+      "date": "2026-12-15",
+      "title": "海南自贸港中欧班列首发",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-15/10748888.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-15T12:39:01+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-15",
+      "title": "沪铜 CU2701",
+      "metric": "89,690 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 -2.13%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261215&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
+    {
+      "id": "dive-e484c3d9e430a99a",
+      "category": "news",
+      "date": "2026-12-14",
+      "title": "Manufacturers’ Q4 outlook improves, but cost pressures remain",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/manufacturers-q4-outlook-improves-but-cost-pressures-remain/876803/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-14T23:03:00+08:00"
+    },
+    {
+      "id": "loadstar-4a66e127e0ec29d5",
+      "category": "news",
+      "date": "2026-12-14",
+      "title": "OceanX: Watch PIF’s Global Ports & Logistics; Florida truce; SaaS is cooked",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/oceanx-watch-pifs-global-ports-florida-truce-saas-is-cooked/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-14T20:00:00+08:00"
+    },
+    {
+      "id": "loadstar-a88ae81a758409bf",
+      "category": "news",
+      "date": "2026-12-14",
+      "title": "AI-driven air freight: from boom to bust? So what…",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/ai-driven-air-freight-from-boom-to-bust-so-what/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-14T19:28:11+08:00"
+    },
+    {
+      "id": "loadstar-3b223ee5676fc47b",
+      "category": "news",
+      "date": "2026-12-14",
+      "title": "Freighters do the heavy lifting, but narrowbodies gain on transatlantic",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/freighters-do-the-heavy-lifting-but-narrowbodies-gain-on-transatlantic/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-14T19:20:20+08:00"
+    },
+    {
+      "id": "dive-0887c1554d0bd60c",
+      "category": "news",
+      "date": "2026-12-14",
+      "title": "High visibility. Minimal disruption. New pilot shows promise for supply chains.",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/spons/high-visibility-minimal-disruption-new-pilot-shows-promise-for-supply-cha/876522/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-14T18:00:00+08:00"
+    },
     {
       "id": "copper",
       "category": "materials",
@@ -46,6 +145,71 @@
       ],
       "price": 3179.1,
       "priorPrice": 3173.1
+    },
+    {
+      "id": "cnss-68e7b5f1ac95f929",
+      "category": "news",
+      "date": "2026-12-14",
+      "title": "HMM瞄准30亿美元全球港口扩张",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/61b98538fb1a45258e4c3e5266db5c92.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-4a10128595b54062",
+      "category": "news",
+      "date": "2026-12-14",
+      "title": "4艘21万吨散货船！中国航运与北海造船签约",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/dca2fd35cfc940e298218243292393ba.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-736c669e655117ab",
+      "category": "news",
+      "date": "2026-12-14",
+      "title": "伊朗：停靠以色列港口的船只不得通行霍尔木兹海峡",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/ccd3658dc50f4a3a9a770a346b4131af.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-bf4e865bca6ca5cc",
+      "category": "news",
+      "date": "2026-12-14",
+      "title": "天津港，拟全资收购两码头",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/548838cd94184d90a102e2a0d14d423c.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-f44a3212db4d155e",
+      "category": "news",
+      "date": "2026-12-14",
+      "title": "一天布局27艘集装箱船，涉及金额293亿元！中远海控加速扩张船队",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/7f8993a6a47e44009dddd90a02185094.html"
+      ],
+      "publisher": "cnss"
     },
     {
       "id": "cns-02e401ea45f60c1b",
@@ -352,21 +516,6 @@
         "https://www.cnss.com.cn/html/cnss/finance/article/2026/36d327a6de064c98b15326a724b7c532.html"
       ],
       "publisher": "cnss"
-    },
-    {
-      "id": "copper-futures",
-      "category": "materials",
-      "date": "2026-12-11",
-      "title": "沪铜 CU2701",
-      "metric": "92,820 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 -0.93%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
-      "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261211&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
     },
     {
       "id": "cnss-8d01b585ba2cd259",
