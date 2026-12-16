@@ -1,20 +1,146 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-16T12:45:27+08:00",
-    "operations": "2026-12-16T12:45:27+08:00",
-    "news": "2026-12-16T12:45:27+08:00",
-    "futures": "2026-12-16T12:45:27+08:00"
+    "materials": "2026-12-17T03:55:46+08:00",
+    "operations": "2026-12-17T03:55:46+08:00",
+    "news": "2026-12-17T03:55:46+08:00",
+    "futures": "2026-12-17T03:55:46+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-16T12:45:27+08:00",
-    "cns": "2026-12-16T12:45:27+08:00",
-    "dive": "2026-12-16T12:45:27+08:00",
-    "loadstar": "2026-12-16T12:45:27+08:00",
-    "unctad": "2026-12-16T12:45:27+08:00"
+    "cnss": "2026-12-17T03:55:46+08:00",
+    "cns": "2026-12-17T03:55:46+08:00",
+    "dive": "2026-12-17T03:55:46+08:00",
+    "loadstar": "2026-12-17T03:55:46+08:00",
+    "unctad": "2026-12-17T03:55:46+08:00"
   },
   "items": [
+    {
+      "id": "dive-6eccf7aec2a00e56",
+      "category": "news",
+      "date": "2026-12-16",
+      "title": "How a mindset shift helped Walgreens refine its micro-fulfillment strategy",
+      "topic": "仓储与库存",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/how-a-mindset-shift-helped-walgreens-refine-its-micro-fulfillment-strategy/882439/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-16T23:26:52+08:00"
+    },
+    {
+      "id": "loadstar-af1659b8eb1c4462",
+      "category": "news",
+      "date": "2026-12-16",
+      "title": "Gemini 2027 strategy cuts port calls to hit reliability target",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/gemini-2027-strategy-cuts-port-calls-to-hit-reliability-target/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-16T21:34:25+08:00"
+    },
+    {
+      "id": "cns-0eec64db1e2720fb",
+      "category": "news",
+      "date": "2026-12-16",
+      "title": "海南洋浦国际集装箱枢纽港扩建工程一阶段交工",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-16/10750017.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-16T21:29:12+08:00"
+    },
+    {
+      "id": "loadstar-b248f41ba96649dc",
+      "category": "news",
+      "date": "2026-12-16",
+      "title": "Return to ocean services, post Suez, a threat to air cargo",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/return-to-ocean-services-post-suez-a-threat-to-air-cargo/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-16T20:20:05+08:00"
+    },
+    {
+      "id": "loadstar-1589cd3f571ebd3d",
+      "category": "news",
+      "date": "2026-12-16",
+      "title": "Hidden billions of pure value: DHL Supply Chain & DSV Contract Logistics",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/hidden-billions-of-pure-value-dhl-supply-chain-dsv-contract-logistics/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-16T20:17:58+08:00"
+    },
+    {
+      "id": "dive-f446dd682ef43156",
+      "category": "news",
+      "date": "2026-12-16",
+      "title": "Hormel renegotiates freight rates, taps productivity to curb costs",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-16T20:10:00+08:00"
+    },
+    {
+      "id": "loadstar-ac3249a057ca7489",
+      "category": "news",
+      "date": "2026-12-16",
+      "title": "Small parcel tax the death warrant for French cargo airport",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/small-parcel-tax-the-death-warrant-for-french-cargo-airport/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-16T20:07:40+08:00"
+    },
+    {
+      "id": "cns-64e1d5df397d11c8",
+      "category": "news",
+      "date": "2026-12-16",
+      "title": "平陆运河“桥头堡”西津水利枢纽二线船闸通航四年过货量超亿吨",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-16/10749884.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-16T19:40:42+08:00"
+    },
+    {
+      "id": "loadstar-98ab113496e8c630",
+      "category": "news",
+      "date": "2026-12-16",
+      "title": "Freight Company: Bill Driegert’s $20m bet that a broker isn’t a broker",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/freight-company-bill-driegerts-20m-bet-that-a-broker-isnt-a-broker/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-16T15:36:29+08:00"
+    },
     {
       "id": "cns-c278dfd62d5dc7af",
       "category": "news",
@@ -56,6 +182,21 @@
       ],
       "publisher": "dive",
       "publishedAt": "2026-12-16T01:09:00+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-16",
+      "title": "沪铜 CU2701",
+      "metric": "90,700 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 +1.13%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261216&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
     },
     {
       "id": "dive-70722b009d1c3a79",
@@ -182,21 +323,6 @@
       ],
       "publisher": "loadstar",
       "publishedAt": "2026-12-15T08:08:40+08:00"
-    },
-    {
-      "id": "copper-futures",
-      "category": "materials",
-      "date": "2026-12-15",
-      "title": "沪铜 CU2701",
-      "metric": "89,690 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 -2.13%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
-      "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261215&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
     },
     {
       "id": "cnss-e13d09e687e13fba",
