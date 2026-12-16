@@ -1,20 +1,160 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-15T15:40:58+08:00",
-    "operations": "2026-12-15T15:40:58+08:00",
-    "news": "2026-12-15T15:40:58+08:00",
-    "futures": "2026-12-15T15:40:58+08:00"
+    "materials": "2026-12-16T12:45:27+08:00",
+    "operations": "2026-12-16T12:45:27+08:00",
+    "news": "2026-12-16T12:45:27+08:00",
+    "futures": "2026-12-16T12:45:27+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-15T15:40:58+08:00",
-    "cns": "2026-12-15T15:40:58+08:00",
-    "dive": "2026-12-15T15:40:58+08:00",
-    "loadstar": "2026-12-15T15:40:58+08:00",
-    "unctad": "2026-12-15T15:40:58+08:00"
+    "cnss": "2026-12-16T12:45:27+08:00",
+    "cns": "2026-12-16T12:45:27+08:00",
+    "dive": "2026-12-16T12:45:27+08:00",
+    "loadstar": "2026-12-16T12:45:27+08:00",
+    "unctad": "2026-12-16T12:45:27+08:00"
   },
   "items": [
+    {
+      "id": "cns-c278dfd62d5dc7af",
+      "category": "news",
+      "date": "2026-12-16",
+      "title": "天津成立制造业中试服务联盟 促进平台间资源互通共享",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-16/10749547.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-16T11:38:32+08:00"
+    },
+    {
+      "id": "cns-0a3db9f80df72ed3",
+      "category": "news",
+      "date": "2026-12-16",
+      "title": "谷雨紧急采购保暖物资驰援甘肃会宁震区",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-16/10749454.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-16T09:59:37+08:00"
+    },
+    {
+      "id": "dive-1f93ef8c1307e83c",
+      "category": "news",
+      "date": "2026-12-16",
+      "title": "Toyota taps chief supply chain officer for North America",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/toyota-taps-chief-supply-chain-officer-for-north-america/877267/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-16T01:09:00+08:00"
+    },
+    {
+      "id": "dive-70722b009d1c3a79",
+      "category": "news",
+      "date": "2026-12-15",
+      "title": "Amazon brings rapid delivery to hundreds of more markets",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/amazon-brings-rapid-delivery-to-hundreds-of-more-markets/877360/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-15T23:00:00+08:00"
+    },
+    {
+      "id": "dive-b553f18154b4de13",
+      "category": "news",
+      "date": "2026-12-15",
+      "title": "Helly Hansen to close Washington distribution center",
+      "topic": "仓储与库存",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/helly-hansen-to-close-washington-distribution-center/877159/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-15T22:56:51+08:00"
+    },
+    {
+      "id": "dive-00117ad1952d98bb",
+      "category": "news",
+      "date": "2026-12-15",
+      "title": "US concludes tariff agreement talks with Vietnam, India",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-15T20:31:00+08:00"
+    },
+    {
+      "id": "loadstar-eba8d6b8038cbe8d",
+      "category": "news",
+      "date": "2026-12-15",
+      "title": "Bottlenecks fuel surge in freight rates across ex-Asia lanes",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-15T20:25:14+08:00"
+    },
+    {
+      "id": "loadstar-dc2053f74f4e7169",
+      "category": "news",
+      "date": "2026-12-15",
+      "title": "EXCLUSIVE: The Ceva Logistics reorg – here’s the latest update",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/exclusive-the-ceva-logistics-reorg-heres-the-latest-update/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-15T20:05:12+08:00"
+    },
+    {
+      "id": "loadstar-b6c7bb3d463372cc",
+      "category": "news",
+      "date": "2026-12-15",
+      "title": "Contracts 2027: shippers need to weigh the price of unreliable shipping",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/contracts-2027-shippers-need-to-weigh-the-price-of-unreliable-shipping/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-15T19:53:53+08:00"
+    },
+    {
+      "id": "loadstar-1e8e44fdee356292",
+      "category": "news",
+      "date": "2026-12-15",
+      "title": "Röhlig Logistics brings together ‘digital and technology teams under cargonerds’",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/rohlig-logistics-brings-together-digital-and-technology-teams-under-cargonerds/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-15T15:53:56+08:00"
+    },
     {
       "id": "cns-8f84c1154648101e",
       "category": "news",
@@ -28,6 +168,20 @@
       ],
       "publisher": "cns",
       "publishedAt": "2026-12-15T12:39:01+08:00"
+    },
+    {
+      "id": "loadstar-ffc888a0c5b1dd56",
+      "category": "news",
+      "date": "2026-12-15",
+      "title": "Bill Driegert’s Freight Company, a direct shipper-to-carrier platform, launches from stealth with $20m",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/bill-driegerts-freight-company-a-direct-shipper-to-carrier-platform-launches-from-stealth-with-20m/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-15T08:08:40+08:00"
     },
     {
       "id": "copper-futures",
@@ -45,6 +199,32 @@
       ]
     },
     {
+      "id": "cnss-e13d09e687e13fba",
+      "category": "news",
+      "date": "2026-12-15",
+      "title": "上海港罗泾二期投产，合计设计产能达400万标箱",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/6031b6d50602457b8d598b516fb1c42f.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-e7c1773d46761bab",
+      "category": "news",
+      "date": "2026-12-15",
+      "title": "中远海运30万吨级浮船坞落户上海",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/2906ab9400434e708b984805e121ddab.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
       "id": "dive-e484c3d9e430a99a",
       "category": "news",
       "date": "2026-12-14",
@@ -57,6 +237,20 @@
       ],
       "publisher": "dive",
       "publishedAt": "2026-12-14T23:03:00+08:00"
+    },
+    {
+      "id": "dive-e5729e0ed26bf77f",
+      "category": "news",
+      "date": "2026-12-14",
+      "title": "House passes bill to map critical supply chain risks",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-14T20:18:00+08:00"
     },
     {
       "id": "loadstar-4a66e127e0ec29d5",
