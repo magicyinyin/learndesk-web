@@ -1,20 +1,188 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-17T03:55:46+08:00",
-    "operations": "2026-12-17T03:55:46+08:00",
-    "news": "2026-12-17T03:55:46+08:00",
-    "futures": "2026-12-17T03:55:46+08:00"
+    "materials": "2026-12-18T00:35:31+08:00",
+    "operations": "2026-12-18T00:35:31+08:00",
+    "news": "2026-12-18T00:35:31+08:00",
+    "futures": "2026-12-18T00:35:31+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-17T03:55:46+08:00",
-    "cns": "2026-12-17T03:55:46+08:00",
-    "dive": "2026-12-17T03:55:46+08:00",
-    "loadstar": "2026-12-17T03:55:46+08:00",
-    "unctad": "2026-12-17T03:55:46+08:00"
+    "cnss": "2026-12-18T00:35:31+08:00",
+    "cns": "2026-12-18T00:35:31+08:00",
+    "dive": "2026-12-18T00:35:31+08:00",
+    "loadstar": "2026-12-18T00:35:31+08:00",
+    "unctad": "2026-12-18T00:35:31+08:00"
   },
   "items": [
+    {
+      "id": "loadstar-57f7a6b083ac6b87",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "How AI could level the playing field for smaller freight forwarders",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/how-ai-could-level-the-playing-field-for-smaller-freight-forwarders/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-17T23:00:59+08:00"
+    },
+    {
+      "id": "dive-0d4c546d24bc833b",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "Tariffs aren’t going away anytime soon: KPMG trade chief",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/tariffs-arent-going-away-anytime-soon-kpmg-trade-chief/877357/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-17T22:41:41+08:00"
+    },
+    {
+      "id": "cns-ba4475239507d9b3",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "冬日里，藏着条“馋人”产业链",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-17/10750675.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-17T21:31:35+08:00"
+    },
+    {
+      "id": "cns-b3c930e144dbbb19",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "中吉通关量最大陆路口岸今年出入境人次、车辆次均已超40万",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-17/10750656.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-17T21:05:33+08:00"
+    },
+    {
+      "id": "cns-47f370497acac7e5",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "广东制造业优化升级：当机器学会 “感知”和“决策”",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-17/10750644.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-17T20:58:53+08:00"
+    },
+    {
+      "id": "cns-02ffb5670c10ecf0",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "青海前11个月外贸进出口64亿元 11月创今年单月最大进出口值",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-17/10750594.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-17T20:52:09+08:00"
+    },
+    {
+      "id": "loadstar-107b8dbf1d12ecc5",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "MSC port switch ends its direct UK-US box shipping connection",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-17T20:25:39+08:00"
+    },
+    {
+      "id": "loadstar-aa04e254cc5809f5",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "US sanctions can catch freight forwarders – even after screening",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/us-sanctions-can-catch-freight-forwarders-even-after-screening/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-17T19:19:19+08:00"
+    },
+    {
+      "id": "dive-803b03715cc6cea5",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "Air cargo spot rates spike 32% YoY in November",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/air-cargo-spot-rates-spike-32-yoy-in-november/885939/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-17T04:49:00+08:00"
+    },
+    {
+      "id": "loadstar-58da0079bb48fcb1",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "Trending Topics: Once worth $2.1bn, Berlin logistics unicorn Forto files for insolvency",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/trending-topics-once-worth-2-1bn-berlin-logistics-unicorn-forto-files-for-insolvency/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-17T04:18:28+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-17",
+      "title": "沪铜 CU2701",
+      "metric": "92,120 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 +1.57%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261217&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
+    {
+      "id": "cnss-9a3ce50b59a472d5",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "2026第12届广州国际海事展开幕！500多个品牌集中亮相，总装、配套与绿色智能技术共塑产业链新图景",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/hd/article/2026/552b16259f6e4215a1e35349212d9275.html"
+      ],
+      "publisher": "cnss"
+    },
     {
       "id": "dive-6eccf7aec2a00e56",
       "category": "news",
@@ -182,21 +350,6 @@
       ],
       "publisher": "dive",
       "publishedAt": "2026-12-16T01:09:00+08:00"
-    },
-    {
-      "id": "copper-futures",
-      "category": "materials",
-      "date": "2026-12-16",
-      "title": "沪铜 CU2701",
-      "metric": "90,700 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 +1.13%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
-      "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261216&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
     },
     {
       "id": "dive-70722b009d1c3a79",
