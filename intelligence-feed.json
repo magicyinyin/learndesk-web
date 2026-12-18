@@ -1,20 +1,201 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-18T00:35:31+08:00",
-    "operations": "2026-12-18T00:35:31+08:00",
-    "news": "2026-12-18T00:35:31+08:00",
-    "futures": "2026-12-18T00:35:31+08:00"
+    "materials": "2026-12-19T00:15:13+08:00",
+    "operations": "2026-12-19T00:15:13+08:00",
+    "news": "2026-12-19T00:15:13+08:00",
+    "futures": "2026-12-19T00:15:13+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-18T00:35:31+08:00",
-    "cns": "2026-12-18T00:35:31+08:00",
-    "dive": "2026-12-18T00:35:31+08:00",
-    "loadstar": "2026-12-18T00:35:31+08:00",
-    "unctad": "2026-12-18T00:35:31+08:00"
+    "cnss": "2026-12-19T00:15:13+08:00",
+    "cns": "2026-12-19T00:15:13+08:00",
+    "dive": "2026-12-19T00:15:13+08:00",
+    "loadstar": "2026-12-19T00:15:13+08:00",
+    "unctad": "2026-12-19T00:15:13+08:00"
   },
   "items": [
+    {
+      "id": "dive-e5f337e3926cdea1",
+      "category": "news",
+      "date": "2026-12-18",
+      "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-18T23:41:33+08:00"
+    },
+    {
+      "id": "loadstar-6d864f074aaa16b5",
+      "category": "news",
+      "date": "2026-12-18",
+      "title": "Ocean freight rates ex-India set to rise as export volumes grow",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-18T23:00:13+08:00"
+    },
+    {
+      "id": "cns-4d5212ea332db3da",
+      "category": "news",
+      "date": "2026-12-18",
+      "title": "晋东南门户长治推进现代物流业发展 打造中部崛起重要通道中心城市",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-18/10751414.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-18T22:00:20+08:00"
+    },
+    {
+      "id": "loadstar-c6cc9b3edd376485",
+      "category": "news",
+      "date": "2026-12-18",
+      "title": "Ocean carriers pile on rate hikes and surcharges as bookings accelerate",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-18T21:24:09+08:00"
+    },
+    {
+      "id": "loadstar-b0bcf23b4547baa8",
+      "category": "news",
+      "date": "2026-12-18",
+      "title": "Fears a pre-CNY shipping rush could increase port congestion",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-18T21:12:17+08:00"
+    },
+    {
+      "id": "loadstar-2f960a9cd170a7f2",
+      "category": "news",
+      "date": "2026-12-18",
+      "title": "After Forto: how a $2.1bn freight unicorn ran out of money",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/after-forto-how-a-2-1bn-freight-unicorn-ran-out-of-money/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-18T21:03:03+08:00"
+    },
+    {
+      "id": "loadstar-a76c9c4a7244d151",
+      "category": "news",
+      "date": "2026-12-18",
+      "title": "EU hits Russia with more trade sanctions, but hauliers have concerns",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/eu-hits-russia-with-more-trade-sanctions-but-hauliers-have-concerns/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-18T20:47:05+08:00"
+    },
+    {
+      "id": "dive-7722c2d67460bb33",
+      "category": "news",
+      "date": "2026-12-18",
+      "title": "Campbell’s freight costs pushed higher by truck driver shortage",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-18T20:35:00+08:00"
+    },
+    {
+      "id": "loadstar-1ac30ce0db35c4e6",
+      "category": "news",
+      "date": "2026-12-18",
+      "title": "New York wants Amazon to control the parcel, not the driver",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/new-york-wants-amazon-to-control-the-parcel-not-the-driver/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-18T14:49:44+08:00"
+    },
+    {
+      "id": "dive-9fa2816b65d4bf95",
+      "category": "news",
+      "date": "2026-12-18",
+      "title": "New York City passes bill tightening oversight on Amazon delivery model",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-18T05:29:00+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-18",
+      "title": "沪铜 CU2702",
+      "metric": "91,160 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 +1.58%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261218&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
+    {
+      "id": "cnss-54b1167cf5e308d9",
+      "category": "news",
+      "date": "2026-12-18",
+      "title": "安哥拉与日本财团达成5亿美元港口建设协议",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/1c863533ce0d4fcb891da952c2ba2212.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-b793736eb178e292",
+      "category": "news",
+      "date": "2026-12-18",
+      "title": "航运业女性薪酬差距有所收窄，但董事会高管席位占比出现倒退",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/99adb2f602eb426ebc10400f29625df9.html"
+      ],
+      "publisher": "cnss"
+    },
     {
       "id": "loadstar-57f7a6b083ac6b87",
       "category": "news",
@@ -100,6 +281,20 @@
       "publishedAt": "2026-12-17T20:52:09+08:00"
     },
     {
+      "id": "dive-1317ec9193f2ac54",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "2026’s top supply chain executive hires",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/2026s-top-supply-chain-executive-hires/886091/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-17T20:48:00+08:00"
+    },
+    {
       "id": "loadstar-107b8dbf1d12ecc5",
       "category": "news",
       "date": "2026-12-17",
@@ -156,21 +351,6 @@
       "publishedAt": "2026-12-17T04:18:28+08:00"
     },
     {
-      "id": "copper-futures",
-      "category": "materials",
-      "date": "2026-12-17",
-      "title": "沪铜 CU2701",
-      "metric": "92,120 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 +1.57%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
-      "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261217&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
-    },
-    {
       "id": "cnss-9a3ce50b59a472d5",
       "category": "news",
       "date": "2026-12-17",
@@ -180,6 +360,45 @@
       "source": [
         "海事服务网",
         "https://www.cnss.com.cn/html/cnss/hd/article/2026/552b16259f6e4215a1e35349212d9275.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-8506a500f93bea81",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "停摆9年后，这座老码头即将复运",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/edde7479488149348030abaac7d73f32.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-459f51f43a74ddfd",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "巴拿马运河长期船位售罄至4月初，干旱风险持续上升",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/eb2f9ae25e164fa2bd7577d0bb160820.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-b3263742eeb511a0",
+      "category": "news",
+      "date": "2026-12-17",
+      "title": "全球集装箱运量今年有望突破2亿TEU",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/05833d5d204e4356aa2a906d9ddb633b.html"
       ],
       "publisher": "cnss"
     },
