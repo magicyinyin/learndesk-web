@@ -1,20 +1,62 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-19T00:15:13+08:00",
-    "operations": "2026-12-19T00:15:13+08:00",
-    "news": "2026-12-19T00:15:13+08:00",
-    "futures": "2026-12-19T00:15:13+08:00"
+    "materials": "2026-12-19T23:28:35+08:00",
+    "operations": "2026-12-19T23:28:35+08:00",
+    "news": "2026-12-19T23:28:35+08:00",
+    "futures": "2026-12-19T23:28:35+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-19T00:15:13+08:00",
-    "cns": "2026-12-19T00:15:13+08:00",
-    "dive": "2026-12-19T00:15:13+08:00",
-    "loadstar": "2026-12-19T00:15:13+08:00",
-    "unctad": "2026-12-19T00:15:13+08:00"
+    "cnss": "2026-12-19T23:28:35+08:00",
+    "cns": "2026-12-19T23:28:35+08:00",
+    "dive": "2026-12-19T23:28:35+08:00",
+    "loadstar": "2026-12-19T23:28:35+08:00",
+    "unctad": "2026-12-19T23:28:35+08:00"
   },
   "items": [
+    {
+      "id": "cns-2b972ad26cac57e6",
+      "category": "news",
+      "date": "2026-12-19",
+      "title": "解读中央经济工作会议：进出口增长如何延续？",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-19T22:33:47+08:00"
+    },
+    {
+      "id": "cns-7404c40ade1a15d6",
+      "category": "news",
+      "date": "2026-12-19",
+      "title": "广东制造业优化升级：“老树”如何迸发新芽？",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-19/10751722.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-19T19:40:08+08:00"
+    },
+    {
+      "id": "dive-9001146ed5d90347",
+      "category": "news",
+      "date": "2026-12-19",
+      "title": "Mary Kay taps R&D vet to serve as chief supply chain officer",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-19T00:35:25+08:00"
+    },
     {
       "id": "dive-e5f337e3926cdea1",
       "category": "news",
