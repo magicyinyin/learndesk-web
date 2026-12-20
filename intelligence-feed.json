@@ -1,20 +1,76 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-19T23:28:35+08:00",
-    "operations": "2026-12-19T23:28:35+08:00",
-    "news": "2026-12-19T23:28:35+08:00",
-    "futures": "2026-12-19T23:28:35+08:00"
+    "materials": "2026-12-20T23:41:42+08:00",
+    "operations": "2026-12-20T23:41:42+08:00",
+    "news": "2026-12-20T23:41:42+08:00",
+    "futures": "2026-12-20T23:41:42+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-19T23:28:35+08:00",
-    "cns": "2026-12-19T23:28:35+08:00",
-    "dive": "2026-12-19T23:28:35+08:00",
-    "loadstar": "2026-12-19T23:28:35+08:00",
-    "unctad": "2026-12-19T23:28:35+08:00"
+    "cnss": "2026-12-20T23:41:42+08:00",
+    "cns": "2026-12-20T23:41:42+08:00",
+    "dive": "2026-12-20T23:41:42+08:00",
+    "loadstar": "2026-12-20T23:41:42+08:00",
+    "unctad": "2026-12-20T23:41:42+08:00"
   },
   "items": [
+    {
+      "id": "cns-8e28416a9a8af520",
+      "category": "news",
+      "date": "2026-12-20",
+      "title": "新疆铁路年内货运发送量超2.5亿吨",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-20/10752078.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-20T19:44:49+08:00"
+    },
+    {
+      "id": "cns-5cea9ed07d0b2bb5",
+      "category": "news",
+      "date": "2026-12-20",
+      "title": "从折叠屏到AI服务器 湖南新材料融入全球产业链",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-20/10752039.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-20T18:29:44+08:00"
+    },
+    {
+      "id": "cns-96e0c97cdc038f56",
+      "category": "news",
+      "date": "2026-12-20",
+      "title": "中国首列锂电池通用集装箱专列开行",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-20/10752008.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-20T16:54:00+08:00"
+    },
+    {
+      "id": "cns-b04dff0aa03799c1",
+      "category": "news",
+      "date": "2026-12-20",
+      "title": "“它经济”串起河南城乡产业链",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-20/10751950.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-20T15:14:14+08:00"
+    },
     {
       "id": "cns-2b972ad26cac57e6",
       "category": "news",
@@ -2475,20 +2531,6 @@
       "publishedAt": "2026-12-02T23:16:00+08:00"
     },
     {
-      "id": "dive-25b8829370225cd4",
-      "category": "news",
-      "date": "2026-12-02",
-      "title": "ATRI: Trucking congestion costs topped $128B in 2024 despite fewer truck miles",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/atri-trucking-congestion-costs-topped-128b-in-2024-despite-fewer-truck-mi/876133/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-02T22:48:00+08:00"
-    },
-    {
       "id": "pmi",
       "category": "operations",
       "date": "2026-11-30",
@@ -2500,34 +2542,6 @@
         "国家统计局 · 中国采购经理指数",
         "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
       ]
-    },
-    {
-      "id": "unctad-review-of-maritime-transport-2026",
-      "category": "news",
-      "date": "2026-11-26",
-      "title": "Review of Maritime Transport 2026: Complex challenges and new opportunities",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "联合国贸发会议",
-        "https://tft.unctad.org/en/2026/11/26/review-of-maritime-transport-2026/"
-      ],
-      "publisher": "unctad",
-      "publishedAt": "2026-11-26T17:50:26+08:00"
-    },
-    {
-      "id": "unctad-new-game-on-cybersecurity-awareness-in-ports",
-      "category": "news",
-      "date": "2026-11-06",
-      "title": "New game on cybersecurity awareness in ports",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "联合国贸发会议",
-        "https://tft.unctad.org/en/2026/11/05/new-game-on-cybersecurity-awareness-in-ports/"
-      ],
-      "publisher": "unctad",
-      "publishedAt": "2026-11-06T00:01:28+08:00"
     }
   ]
 }
