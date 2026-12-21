@@ -1,20 +1,147 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-20T23:41:42+08:00",
-    "operations": "2026-12-20T23:41:42+08:00",
-    "news": "2026-12-20T23:41:42+08:00",
-    "futures": "2026-12-20T23:41:42+08:00"
+    "materials": "2026-12-22T03:49:52+08:00",
+    "operations": "2026-12-22T03:49:52+08:00",
+    "news": "2026-12-22T03:49:52+08:00",
+    "futures": "2026-12-22T03:49:52+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-20T23:41:42+08:00",
-    "cns": "2026-12-20T23:41:42+08:00",
-    "dive": "2026-12-20T23:41:42+08:00",
-    "loadstar": "2026-12-20T23:41:42+08:00",
-    "unctad": "2026-12-20T23:41:42+08:00"
+    "cnss": "2026-12-22T03:49:52+08:00",
+    "cns": "2026-12-22T03:49:52+08:00",
+    "dive": "2026-12-22T03:49:52+08:00",
+    "loadstar": "2026-12-22T03:49:52+08:00",
+    "unctad": "2026-12-22T03:49:52+08:00"
   },
   "items": [
+    {
+      "id": "cns-8a4f833a93f3cd66",
+      "category": "news",
+      "date": "2026-12-21",
+      "title": "前11月浙江余姚民企进出口破千亿元 电动汽车出口大增",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-21/10752585.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-21T22:15:13+08:00"
+    },
+    {
+      "id": "cns-1c23d4b512510568",
+      "category": "news",
+      "date": "2026-12-21",
+      "title": "大连地区首单保税转口柴油业务落地",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-21/10752535.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-21T22:05:30+08:00"
+    },
+    {
+      "id": "cns-1a62f5a29fb0fa1f",
+      "category": "news",
+      "date": "2026-12-21",
+      "title": "江苏江阴至印度外贸直航航线开通",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-21/10752529.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-21T21:51:24+08:00"
+    },
+    {
+      "id": "dive-496ea1ab1ec35897",
+      "category": "news",
+      "date": "2026-12-21",
+      "title": "UPS targets healthcare, tech air freight volumes with 20 new freighters",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/ups-targets-healthcare-tech-air-freight-volumes-with-20-new-freighters/886332/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-21T20:51:00+08:00"
+    },
+    {
+      "id": "dive-89913460da3a40eb",
+      "category": "news",
+      "date": "2026-12-21",
+      "title": "FedEx, UPS and USPS improved on-time delivery rates during Cyber Week",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/fedex-ups-and-usps-improved-on-time-delivery-rates-during-cyber-week/886330/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-21T20:32:00+08:00"
+    },
+    {
+      "id": "loadstar-4e4e249e222d21f7",
+      "category": "news",
+      "date": "2026-12-21",
+      "title": "After Forto: did venture capital get freight forwarding wrong?",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/after-forto-did-venture-capital-get-freight-forwarding-wrong/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-21T20:17:53+08:00"
+    },
+    {
+      "id": "loadstar-dfa98d2ecc47ed33",
+      "category": "news",
+      "date": "2026-12-21",
+      "title": "Cargo theft alert to shippers over double-whammy holiday weekends",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/cargo-theft-alert-to-shippers-over-double-whammy-holiday-weekends/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-21T19:47:32+08:00"
+    },
+    {
+      "id": "loadstar-4d2f65b600a7fc00",
+      "category": "news",
+      "date": "2026-12-21",
+      "title": "Canada’s UniUni: the trouble with yesterday’s parcels",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/canadas-uniuni-the-trouble-with-yesterdays-parcels/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-21T19:25:29+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-21",
+      "title": "沪铜 CU2702",
+      "metric": "91,760 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 +0.66%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261221&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
     {
       "id": "cns-8e28416a9a8af520",
       "category": "news",
@@ -254,21 +381,6 @@
       "publishedAt": "2026-12-18T05:29:00+08:00"
     },
     {
-      "id": "copper-futures",
-      "category": "materials",
-      "date": "2026-12-18",
-      "title": "沪铜 CU2702",
-      "metric": "91,160 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 +1.58%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
-      "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261218&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
-    },
-    {
       "id": "cnss-54b1167cf5e308d9",
       "category": "news",
       "date": "2026-12-18",
@@ -291,6 +403,19 @@
       "source": [
         "海事服务网",
         "https://www.cnss.com.cn/html/cnss/finance/article/2026/99adb2f602eb426ebc10400f29625df9.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-fd15ff507202a5b6",
+      "category": "news",
+      "date": "2026-12-18",
+      "title": "年吞吐能力将升至500万标箱！洋浦国际集装箱枢纽港扩建工程一阶段交工",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/b75a3036cc6f4473b3541061d0dec403.html"
       ],
       "publisher": "cnss"
     },
@@ -2406,129 +2531,6 @@
       ],
       "publisher": "loadstar",
       "publishedAt": "2026-12-04T20:03:43+08:00"
-    },
-    {
-      "id": "dive-59ca6bb77ea07aca",
-      "category": "news",
-      "date": "2026-12-04",
-      "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
-      "topic": "贸易与合规",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-04T05:02:00+08:00"
-    },
-    {
-      "id": "cnss-3345c4a9d5561d74",
-      "category": "news",
-      "date": "2026-12-04",
-      "title": "启东中远海运海工承建FPSO命名",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/af5aaf6825eb4089a895bdf5c7f7ad27.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "cnss-11193cc28732d96a",
-      "category": "news",
-      "date": "2026-12-04",
-      "title": "投资30亿元，高雄港又一自动化码头启用",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/188e583af2744097974df213d05945e6.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "cnss-62e2375c5edf65cd",
-      "category": "news",
-      "date": "2026-12-04",
-      "title": "马士基预警2027年五大航运风险",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/003aa28831aa4060900ed3f5041dfd32.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "dive-dbc61752e63d7eae",
-      "category": "news",
-      "date": "2026-12-03",
-      "title": "Paper, plastic groups respond to new tariff proposal",
-      "topic": "贸易与合规",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-03T22:53:38+08:00"
-    },
-    {
-      "id": "dive-229479994320cccd",
-      "category": "news",
-      "date": "2026-12-03",
-      "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
-      "topic": "运输成本",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-03T20:34:00+08:00"
-    },
-    {
-      "id": "dive-e2e44315ea443100",
-      "category": "news",
-      "date": "2026-12-03",
-      "title": "Walmart obtains permit to open Massachusetts e-commerce fulfillment site",
-      "topic": "仓储与库存",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/walmart-obtains-permit-to-open-massachusetts-e-commerce-fulfillment-site/876170/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-03T20:29:00+08:00"
-    },
-    {
-      "id": "dive-5c7046886992ffa5",
-      "category": "news",
-      "date": "2026-12-02",
-      "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
-      "topic": "运输成本",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-02T23:48:04+08:00"
-    },
-    {
-      "id": "dive-345f8d3a7470d759",
-      "category": "news",
-      "date": "2026-12-02",
-      "title": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-02T23:16:00+08:00"
     },
     {
       "id": "pmi",
