@@ -1,20 +1,189 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-22T03:49:52+08:00",
-    "operations": "2026-12-22T03:49:52+08:00",
-    "news": "2026-12-22T03:49:52+08:00",
-    "futures": "2026-12-22T03:49:52+08:00"
+    "materials": "2026-12-23T01:33:42+08:00",
+    "operations": "2026-12-23T01:33:42+08:00",
+    "news": "2026-12-23T01:33:42+08:00",
+    "futures": "2026-12-23T01:33:42+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-22T03:49:52+08:00",
-    "cns": "2026-12-22T03:49:52+08:00",
-    "dive": "2026-12-22T03:49:52+08:00",
-    "loadstar": "2026-12-22T03:49:52+08:00",
-    "unctad": "2026-12-22T03:49:52+08:00"
+    "cnss": "2026-12-23T01:33:42+08:00",
+    "cns": "2026-12-23T01:33:42+08:00",
+    "dive": "2026-12-23T01:33:42+08:00",
+    "loadstar": "2026-12-23T01:33:42+08:00",
+    "unctad": "2026-12-23T01:33:42+08:00"
   },
   "items": [
+    {
+      "id": "dive-b3bc67c0dbd234ee",
+      "category": "news",
+      "date": "2026-12-22",
+      "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-22T23:49:37+08:00"
+    },
+    {
+      "id": "cns-6295dfd44b96c820",
+      "category": "news",
+      "date": "2026-12-22",
+      "title": "我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-22/10753214.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-22T23:36:33+08:00"
+    },
+    {
+      "id": "dive-e769eb28a5fd39b0",
+      "category": "news",
+      "date": "2026-12-22",
+      "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-22T23:20:00+08:00"
+    },
+    {
+      "id": "dive-f579d9ab7a6eea36",
+      "category": "news",
+      "date": "2026-12-22",
+      "title": "Port of Los Angeles: Cargo momentum expected through February",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/port-of-los-angeles-cargo-momentum-expected-through-february/886475/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-22T23:12:00+08:00"
+    },
+    {
+      "id": "cns-353c139d10203b93",
+      "category": "news",
+      "date": "2026-12-22",
+      "title": "浙江“Z世代”新农人：用草莓IP重塑农业产业链",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-22/10753138.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-22T22:18:34+08:00"
+    },
+    {
+      "id": "cns-1b0587841251d1cc",
+      "category": "news",
+      "date": "2026-12-22",
+      "title": "广东茂名前11个月外贸同比增长56.3% 领跑全省",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-22/10753179.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-22T22:08:29+08:00"
+    },
+    {
+      "id": "cns-e60bdfc3d3eaa131",
+      "category": "news",
+      "date": "2026-12-22",
+      "title": "海南自贸港封关以来外贸进口连续12个月同比正增长",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-22/10753123.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-22T22:04:03+08:00"
+    },
+    {
+      "id": "dive-b613e567f4055947",
+      "category": "news",
+      "date": "2026-12-22",
+      "title": "DHL Supply Chain ramps up robot use during peak season",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-22T22:00:00+08:00"
+    },
+    {
+      "id": "cns-9d2a99185d80553c",
+      "category": "news",
+      "date": "2026-12-22",
+      "title": "信用培育精准发力 成都海关助力新茶饮出海",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-22/10753093.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-22T21:21:18+08:00"
+    },
+    {
+      "id": "loadstar-42b1e0645f00ba4a",
+      "category": "news",
+      "date": "2026-12-22",
+      "title": "Freighter spending spree could squeeze out smaller forwarders",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/freighter-spending-spree-could-squeeze-out-smaller-forwarders/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-22T20:20:43+08:00"
+    },
+    {
+      "id": "loadstar-3d87a486c05167be",
+      "category": "news",
+      "date": "2026-12-22",
+      "title": "China exporting cheaper goods to the US as more tariffs loom",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/china-exporting-cheaper-goods-to-the-us-as-more-tariffs-loom/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-22T20:08:41+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-22",
+      "title": "沪铜 CU2702",
+      "metric": "91,750 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 -0.01%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261222&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
     {
       "id": "cns-8a4f833a93f3cd66",
       "category": "news",
@@ -128,19 +297,30 @@
       "publishedAt": "2026-12-21T19:25:29+08:00"
     },
     {
-      "id": "copper-futures",
-      "category": "materials",
+      "id": "cnss-fb18fc3e941d1b6b",
+      "category": "news",
       "date": "2026-12-21",
-      "title": "沪铜 CU2702",
-      "metric": "91,760 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 +0.66%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "title": "中远海运散运8万吨级多用途粮食运输船“国华海”轮命名",
+      "topic": "海运与港口",
+      "summary": "",
       "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261221&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/503333395deb4b689adc0b5f5702b7c6.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-49a776b3610a84f0",
+      "category": "news",
+      "date": "2026-12-21",
+      "title": "频遭袭击！航运为何成地缘博弈筹码？",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/45dc41ae336a4294ad0da934d62ea431.html"
+      ],
+      "publisher": "cnss"
     },
     {
       "id": "cns-8e28416a9a8af520",
@@ -2356,181 +2536,6 @@
         "https://www.chinawuliu.com.cn/lhhzq/202612/07/670151.shtml"
       ],
       "publisher": "cflp"
-    },
-    {
-      "id": "cflp-6ef7c590ac408583",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "2026年11月公路运价指数显示：供需延续偏弱平衡，指数稳中趋缓",
-      "topic": "运输成本",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/lhhzq/202612/07/670148.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cnss-9480844c95ca5b52",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "太平船务首艘9000TEU LNG双燃料集装箱船正式命名",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/4b77e90625874b87999bbdfbacda30c0.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "cnss-1cfd80d57b17d88d",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "中国首部船用甲醇加注强制性国标发布，明年11月起实施",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/7199682edddc402c94cbf28bf8a0a003.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "cflp-42c2b766e2a40bce",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "平陆运河经济带建设“十五五”实施方案出炉",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/zixun/202612/07/670166.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cnss-65eb4c9f39020b96",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "历史性干旱倒逼巴拿马运河收紧通航数量 厄尔尼诺推高全球航运风险",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/d893b4102506419783ef819fd09ad4f3.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "cnss-9505d5ed9975d40b",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "亚洲区内运价连涨四周，春节旺季提前启动",
-      "topic": "运输成本",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/93d8278490d745959f111adce7e419de.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "cflp-c45fedbdb7c17372",
-      "category": "news",
-      "date": "2026-12-05",
-      "title": "图解2026年11月中国仓储指数——指数重回扩张区间 需求回升行业向好",
-      "topic": "仓储与库存",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/lhhzq/202612/05/670133.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "dive-c746216f78e2791a",
-      "category": "news",
-      "date": "2026-12-04",
-      "title": "Shippers aim to scale transport provider networks in 2027",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/shippers-aim-to-scale-transport-provider-networks-in-2027/876180/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-04T23:51:00+08:00"
-    },
-    {
-      "id": "loadstar-16d7d7e6e0ad6734",
-      "category": "news",
-      "date": "2026-12-04",
-      "title": "Shippers should brace for spot rate hikes and tighter space pre-Xmas",
-      "topic": "运输成本",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-04T21:26:25+08:00"
-    },
-    {
-      "id": "loadstar-316723573be01cbe",
-      "category": "news",
-      "date": "2026-12-04",
-      "title": "Congestion bites, but early lunar new year boosts intra-Asia box rates",
-      "topic": "运输成本",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-04T20:50:50+08:00"
-    },
-    {
-      "id": "loadstar-a28595946efce8ac",
-      "category": "news",
-      "date": "2026-12-04",
-      "title": "Ocean freight reliability on major east-west trades worsens",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/ocean-freight-reliability-on-major-east-west-trades-worsens/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-04T20:30:31+08:00"
-    },
-    {
-      "id": "loadstar-df4d02910550f9bc",
-      "category": "news",
-      "date": "2026-12-04",
-      "title": "Scan Global Logistics: unsaleable at coveted PE return",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/scan-global-logistics-unsaleable-at-coveted-pe-return/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-04T20:19:34+08:00"
-    },
-    {
-      "id": "loadstar-8fc9a7e07171a301",
-      "category": "news",
-      "date": "2026-12-04",
-      "title": "Air freight’s new growth engine has a Washington problem",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/air-freights-new-engine-has-a-washington-problem/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-04T20:03:43+08:00"
     },
     {
       "id": "pmi",
