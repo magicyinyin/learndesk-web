@@ -1,20 +1,133 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-23T01:33:42+08:00",
-    "operations": "2026-12-23T01:33:42+08:00",
-    "news": "2026-12-23T01:33:42+08:00",
-    "futures": "2026-12-23T01:33:42+08:00"
+    "materials": "2026-12-24T01:17:18+08:00",
+    "operations": "2026-12-24T01:17:18+08:00",
+    "news": "2026-12-24T01:17:18+08:00",
+    "futures": "2026-12-24T01:17:18+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-23T01:33:42+08:00",
-    "cns": "2026-12-23T01:33:42+08:00",
-    "dive": "2026-12-23T01:33:42+08:00",
-    "loadstar": "2026-12-23T01:33:42+08:00",
-    "unctad": "2026-12-23T01:33:42+08:00"
+    "cnss": "2026-12-24T01:17:18+08:00",
+    "cns": "2026-12-24T01:17:18+08:00",
+    "dive": "2026-12-24T01:17:18+08:00",
+    "loadstar": "2026-12-24T01:17:18+08:00",
+    "unctad": "2026-12-24T01:17:18+08:00"
   },
   "items": [
+    {
+      "id": "dive-66dc0b4659573b0d",
+      "category": "news",
+      "date": "2026-12-23",
+      "title": "Court paves path for $30B of additional tariff refunds",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-23T23:29:00+08:00"
+    },
+    {
+      "id": "dive-cfc96a1f44cea7c8",
+      "category": "news",
+      "date": "2026-12-23",
+      "title": "Walmart touts last-minute holiday delivery options",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/walmart-touts-last-minute-holiday-delivery-options/886548/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-23T23:05:41+08:00"
+    },
+    {
+      "id": "cns-70a5cdcd2be9fda9",
+      "category": "news",
+      "date": "2026-12-23",
+      "title": "三亚加速布局黄金产业链 打造国际化高端化珠宝产业高地",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-23/10753807.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-23T22:14:21+08:00"
+    },
+    {
+      "id": "loadstar-be4dc53dc5242a25",
+      "category": "news",
+      "date": "2026-12-23",
+      "title": "Asian port congestion restricts capacity released by Suez transit returns",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-23T21:18:44+08:00"
+    },
+    {
+      "id": "loadstar-f7499479d10aa5a0",
+      "category": "news",
+      "date": "2026-12-23",
+      "title": "Logistics SMEs facing an information gap in freight intelligence",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/logistics-smes-facing-an-information-gap-in-freight-intelligence/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-23T19:30:19+08:00"
+    },
+    {
+      "id": "loadstar-55ae568c3acafdea",
+      "category": "news",
+      "date": "2026-12-23",
+      "title": "After Forto: has AI changed the economics of freight technology?",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/after-forto-has-ai-changed-the-economics-of-freight-technology/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-23T19:12:25+08:00"
+    },
+    {
+      "id": "dive-556534d1e8aafc4e",
+      "category": "news",
+      "date": "2026-12-23",
+      "title": "Perry Ellis revamps sourcing compliance, risk management through AI",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-23T04:52:00+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-23",
+      "title": "沪铜 CU2702",
+      "metric": "90,990 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 -0.83%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261223&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
     {
       "id": "dive-b3bc67c0dbd234ee",
       "category": "news",
@@ -170,19 +283,30 @@
       "publishedAt": "2026-12-22T20:08:41+08:00"
     },
     {
-      "id": "copper-futures",
-      "category": "materials",
+      "id": "cnss-9495f785c5fe0529",
+      "category": "news",
       "date": "2026-12-22",
-      "title": "沪铜 CU2702",
-      "metric": "91,750 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 -0.01%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "title": "美企无缘巴拿马运河新码头竞标，遭FMC前主席质疑",
+      "topic": "海运与港口",
+      "summary": "",
       "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261222&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/a9bd3aa911ad4c61b4ade26ff63b065f.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-f3641cb5734af90f",
+      "category": "news",
+      "date": "2026-12-22",
+      "title": "万海订造6艘2500TEU集装箱船",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/ae92ba56d0a44c11ac2a8b814b57744d.html"
+      ],
+      "publisher": "cnss"
     },
     {
       "id": "cns-8a4f833a93f3cd66",
@@ -2414,128 +2538,6 @@
       ],
       "publisher": "loadstar",
       "publishedAt": "2026-12-07T19:03:21+08:00"
-    },
-    {
-      "id": "cns-963de4fc6233d1a4",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "“小产品”对接大市场 湖南县域特色产业融入全球供应链",
-      "topic": "供应与采购",
-      "summary": "",
-      "source": [
-        "中国新闻网",
-        "https://www.chinanews.com.cn/cj/2026/12-07/10744387.shtml"
-      ],
-      "publisher": "cns",
-      "publishedAt": "2026-12-07T17:59:25+08:00"
-    },
-    {
-      "id": "cns-1c838adfa73b1b4d",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "航运脱碳：一艘“绿”船的远航",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "中国新闻网",
-        "https://www.chinanews.com.cn/cj/2026/12-07/10744013.shtml"
-      ],
-      "publisher": "cns",
-      "publishedAt": "2026-12-07T10:37:11+08:00"
-    },
-    {
-      "id": "cns-6ce2e5222c245f28",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "可持续航空燃料，如何破局？",
-      "topic": "原材料",
-      "summary": "",
-      "source": [
-        "中国新闻网",
-        "https://www.chinanews.com.cn/cj/2026/12-07/10744005.shtml"
-      ],
-      "publisher": "cns",
-      "publishedAt": "2026-12-07T10:26:14+08:00"
-    },
-    {
-      "id": "loadstar-b63539f81ff7494d",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "How importers are using stablecoins to pay suppliers on time",
-      "topic": "供应与采购",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/how-importers-are-using-stablecoins-to-pay-suppliers-on-time/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-07T08:01:55+08:00"
-    },
-    {
-      "id": "loadstar-9c94bac716a74a6e",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "News in Brief Podcast | Week 48 | MEPC 85, rising BAFs and airfreight predictions",
-      "topic": "运输成本",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/news-in-brief-podcast-week-48-mepc-85-rising-bafs-and-airfreight-predictions/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-07T01:00:51+08:00"
-    },
-    {
-      "id": "cflp-199483e1d3094e93",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "蔡进：对我国物流发展形势、发展定位与发展趋势的几点认识",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/lhhzq/202612/07/670159.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cflp-027b59711a6f00dd",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "中国公路物流运价周指数报告（2026.12.4)",
-      "topic": "运输成本",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/lhhzq/202612/07/670163.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cflp-e2b813521308531d",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "2026年11月中国仓储指数显示：指数重回扩张区间 需求回升行业向好",
-      "topic": "仓储与库存",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/lhhzq/202612/07/670154.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cflp-2a43045aac6370f6",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "2026年11月中国仓储指数为51.4%",
-      "topic": "仓储与库存",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/lhhzq/202612/07/670151.shtml"
-      ],
-      "publisher": "cflp"
     },
     {
       "id": "pmi",
