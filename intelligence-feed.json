@@ -1,20 +1,161 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-24T01:17:18+08:00",
+    "materials": "2026-12-25T01:16:12+08:00",
     "operations": "2026-12-24T01:17:18+08:00",
-    "news": "2026-12-24T01:17:18+08:00",
-    "futures": "2026-12-24T01:17:18+08:00"
+    "news": "2026-12-25T01:16:12+08:00",
+    "futures": "2026-12-25T01:16:12+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-24T01:17:18+08:00",
-    "cns": "2026-12-24T01:17:18+08:00",
-    "dive": "2026-12-24T01:17:18+08:00",
-    "loadstar": "2026-12-24T01:17:18+08:00",
-    "unctad": "2026-12-24T01:17:18+08:00"
+    "cnss": "2026-12-25T01:16:12+08:00",
+    "cns": "2026-12-25T01:16:12+08:00",
+    "dive": "2026-12-25T01:16:12+08:00",
+    "loadstar": "2026-12-25T01:16:12+08:00",
+    "unctad": "2026-12-25T01:16:12+08:00"
   },
   "items": [
+    {
+      "id": "cns-1152883c6bd732c1",
+      "category": "news",
+      "date": "2026-12-24",
+      "title": "湾区速评丨从“开门等客”到“按需生产” 一匹花布里的制造业破立之道",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-24/10754462.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-24T23:15:49+08:00"
+    },
+    {
+      "id": "cns-04dba5b73958f1d0",
+      "category": "news",
+      "date": "2026-12-24",
+      "title": "广东争取到2028年底能效基准水平以下产能基本清零",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-24/10754390.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-24T22:22:14+08:00"
+    },
+    {
+      "id": "cns-d775cb98d22611f6",
+      "category": "news",
+      "date": "2026-12-24",
+      "title": "中欧班列牵手保税仓储 沈阳国际陆港保税物流中心（B 型）通过验收",
+      "topic": "仓储与库存",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-24/10754393.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-24T22:20:00+08:00"
+    },
+    {
+      "id": "cns-5f2d54497a75cf44",
+      "category": "news",
+      "date": "2026-12-24",
+      "title": "从“小散乱”到领跑全省 绥芬河跨境电商实现跨越发展",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-24/10754419.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-24T22:14:35+08:00"
+    },
+    {
+      "id": "cns-4b729b5a679b1105",
+      "category": "news",
+      "date": "2026-12-24",
+      "title": "东北亚绿色船燃供应链联盟成员稳步扩容 持续深化绿色船燃全链条协同",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-24/10754384.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-24T22:13:29+08:00"
+    },
+    {
+      "id": "cns-eccafaddfde8db10",
+      "category": "news",
+      "date": "2026-12-24",
+      "title": "成都天府国际空港综合保税区“区港一体化”通关投运",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-24/10754426.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-24T22:02:59+08:00"
+    },
+    {
+      "id": "loadstar-60def1821d75d223",
+      "category": "news",
+      "date": "2026-12-24",
+      "title": "How to keep freight moving in an outage: lessons from Expeditors",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-24T17:30:18+08:00"
+    },
+    {
+      "id": "loadstar-70acc401a96727ad",
+      "category": "news",
+      "date": "2026-12-24",
+      "title": "The price-setters and the price-breakers: how shipping lines played the market in 2026",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-24T17:00:50+08:00"
+    },
+    {
+      "id": "dive-da15b51e1468318e",
+      "category": "news",
+      "date": "2026-12-24",
+      "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2026-12-24T02:56:00+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-24",
+      "title": "沪铜 CU2702",
+      "metric": "91,340 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 +0.38%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261224&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
     {
       "id": "dive-66dc0b4659573b0d",
       "category": "news",
@@ -114,19 +255,62 @@
       "publishedAt": "2026-12-23T04:52:00+08:00"
     },
     {
-      "id": "copper-futures",
+      "id": "copper",
       "category": "materials",
       "date": "2026-12-23",
-      "title": "沪铜 CU2702",
-      "metric": "90,990 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 -0.83%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "title": "国内 1# 电解铜",
+      "metric": "94,941.7 元/吨",
+      "period": "2026年12月中旬 · 流通市场监测价",
+      "change": "较上期 -4.6%",
+      "summary": "监测规格为电解铜（1#）。采购比价时可核对规格、计价周期、加工费和运费。",
       "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261223&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
+        "国家统计局 · 流通领域市场价格",
+        "https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html"
+      ],
+      "price": 94941.7,
+      "priorPrice": 99512.5
+    },
+    {
+      "id": "steel",
+      "category": "materials",
+      "date": "2026-12-23",
+      "title": "热轧普通板卷",
+      "metric": "3,134.9 元/吨",
+      "period": "2026年12月中旬 · 流通市场监测价",
+      "change": "较上期 -1.4%",
+      "summary": "监测规格为热轧普通板卷（4.75—11.5mm，Q235）。采购比价时可核对规格、计价周期、加工费和运费。",
+      "source": [
+        "国家统计局 · 流通领域市场价格",
+        "https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html"
+      ],
+      "price": 3134.9,
+      "priorPrice": 3179.1
+    },
+    {
+      "id": "cnss-e6ca403cc95f3a0c",
+      "category": "news",
+      "date": "2026-12-23",
+      "title": "又一港口集团进军造船业",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/caeff9eacc7c4e2798d19472d44c61eb.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-316d93c9481adebb",
+      "category": "news",
+      "date": "2026-12-23",
+      "title": "全国首个港口集装箱智慧场站在青岛投产",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/d47cc91dd4f646029402569c16602dfe.html"
+      ],
+      "publisher": "cnss"
     },
     {
       "id": "dive-b3bc67c0dbd234ee",
@@ -1334,38 +1518,6 @@
       "publishedAt": "2026-12-14T18:00:00+08:00"
     },
     {
-      "id": "copper",
-      "category": "materials",
-      "date": "2026-12-14",
-      "title": "国内 1# 电解铜",
-      "metric": "99,512.5 元/吨",
-      "period": "2026年12月上旬 · 流通市场监测价",
-      "change": "较上期 +3.0%",
-      "summary": "监测规格为电解铜（1#）。采购比价时可核对规格、计价周期、加工费和运费。",
-      "source": [
-        "国家统计局 · 流通领域市场价格",
-        "https://www.stats.gov.cn/sj/zxfb/202612/t20261214_1966062.html"
-      ],
-      "price": 99512.5,
-      "priorPrice": 96643.3
-    },
-    {
-      "id": "steel",
-      "category": "materials",
-      "date": "2026-12-14",
-      "title": "热轧普通板卷",
-      "metric": "3,179.1 元/吨",
-      "period": "2026年12月上旬 · 流通市场监测价",
-      "change": "较上期 +0.2%",
-      "summary": "监测规格为热轧普通板卷（4.75—11.5mm，Q235）。采购比价时可核对规格、计价周期、加工费和运费。",
-      "source": [
-        "国家统计局 · 流通领域市场价格",
-        "https://www.stats.gov.cn/sj/zxfb/202612/t20261214_1966062.html"
-      ],
-      "price": 3179.1,
-      "priorPrice": 3173.1
-    },
-    {
       "id": "cnss-68e7b5f1ac95f929",
       "category": "news",
       "date": "2026-12-14",
@@ -2385,159 +2537,6 @@
         "https://www.chinawuliu.com.cn/zixun/202612/08/670178.shtml"
       ],
       "publisher": "cflp"
-    },
-    {
-      "id": "cnss-76d79e2fcefb5416",
-      "category": "news",
-      "date": "2026-12-08",
-      "title": "印度Adani Ports拟投入超200亿卢比扩建Karanja码头",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/51131c28f41e43a5a95f497ac7c15bae.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "dive-7e911d61a4cd6029",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "Mars inks California solar deal to cut supply chain emissions",
-      "topic": "供应与采购",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876482/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-07T22:57:00+08:00"
-    },
-    {
-      "id": "dive-e9ba5e69cfa8f16f",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "Earlier Lunar New Year could squeeze supply chains in Q1",
-      "topic": "供应与采购",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-07T22:29:00+08:00"
-    },
-    {
-      "id": "dive-f2abfc4aa113b1d8",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "USPS projects more package shipping revenue in FY27, but a bigger net loss",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/usps-projects-more-package-shipping-revenue-in-fy27-but-a-bigger-net-loss/876276/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-07T22:23:01+08:00"
-    },
-    {
-      "id": "loadstar-5b1ee240d6d2f322",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "Global container volumes hit another new high in October",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/global-container-volumes-hit-another-new-high-in-october/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-07T21:26:02+08:00"
-    },
-    {
-      "id": "cns-9349791c445b4c9d",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "珠海高新区展团亮相中国航展 集中展示低空经济全产业链",
-      "topic": "供应与采购",
-      "summary": "",
-      "source": [
-        "中国新闻网",
-        "https://www.chinanews.com.cn/cj/2026/12-07/10744524.shtml"
-      ],
-      "publisher": "cns",
-      "publishedAt": "2026-12-07T21:24:30+08:00"
-    },
-    {
-      "id": "cns-e4525a0d97040361",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "预测年报：未来20年中国航空运输市场将接收9891架客货机",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "中国新闻网",
-        "https://www.chinanews.com.cn/cj/2026/12-07/10744490.shtml"
-      ],
-      "publisher": "cns",
-      "publishedAt": "2026-12-07T21:03:32+08:00"
-    },
-    {
-      "id": "loadstar-d2b2e5b921febe69",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "Hi-tech still soaking up airfreight capacity ahead of supply-demand imbalance",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/hi-tech-still-soaking-up-airfreight-capacity-ahead-of-supply-demand-imbalance/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-07T20:52:46+08:00"
-    },
-    {
-      "id": "dive-b15eb7b58d139916",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "The Children’s Place closing Alabama distribution center amid bankruptcy",
-      "topic": "仓储与库存",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/the-childrens-place-closing-alabama-distribution-center-amid-bankruptcy/876447/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-07T19:57:00+08:00"
-    },
-    {
-      "id": "loadstar-a1559a770fa4a37a",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "Hydrogen pipeline fire shuts down port activity at Maasvlakte",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/hydrogen-pipeline-fire-shuts-down-port-activity-at-maasvlakte/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-07T19:11:50+08:00"
-    },
-    {
-      "id": "loadstar-f9db5f8795938565",
-      "category": "news",
-      "date": "2026-12-07",
-      "title": "Five legal earthquakes that reshaped logistics in 2026",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/five-legal-earthquakes-that-reshaped-logistics-in-2026/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-07T19:03:21+08:00"
     },
     {
       "id": "pmi",
