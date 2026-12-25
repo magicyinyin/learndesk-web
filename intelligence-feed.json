@@ -1,20 +1,131 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-25T01:16:12+08:00",
+    "materials": "2026-12-26T01:14:35+08:00",
     "operations": "2026-12-24T01:17:18+08:00",
-    "news": "2026-12-25T01:16:12+08:00",
-    "futures": "2026-12-25T01:16:12+08:00"
+    "news": "2026-12-26T01:14:35+08:00",
+    "futures": "2026-12-26T01:14:35+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-25T01:16:12+08:00",
-    "cns": "2026-12-25T01:16:12+08:00",
-    "dive": "2026-12-25T01:16:12+08:00",
-    "loadstar": "2026-12-25T01:16:12+08:00",
-    "unctad": "2026-12-25T01:16:12+08:00"
+    "cnss": "2026-12-26T01:14:35+08:00",
+    "cns": "2026-12-26T01:14:35+08:00",
+    "dive": "2026-12-26T01:14:35+08:00",
+    "loadstar": "2026-12-26T01:14:35+08:00",
+    "unctad": "2026-12-26T01:14:35+08:00"
   },
   "items": [
+    {
+      "id": "cns-5820341104200871",
+      "category": "news",
+      "date": "2026-12-25",
+      "title": "平潭进出口税收政策优化 推动产业提质升级",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-25/10755071.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-25T22:17:51+08:00"
+    },
+    {
+      "id": "cns-827d7fd0ea7d77b8",
+      "category": "news",
+      "date": "2026-12-25",
+      "title": "美拟签署《2026年出口管制现代化法案》 中方将坚决反制",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-25/10755009.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-25T22:14:40+08:00"
+    },
+    {
+      "id": "cns-37014994302947b1",
+      "category": "news",
+      "date": "2026-12-25",
+      "title": "广州今年以来外贸进出口额突破1.3万亿元创新高",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-25/10754971.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-25T22:11:28+08:00"
+    },
+    {
+      "id": "cns-e717d2b0695c69c0",
+      "category": "news",
+      "date": "2026-12-25",
+      "title": "中远海运集团：拟对海南中远海运及海南港航进行逐级增资",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-25/10755075.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-25T22:00:45+08:00"
+    },
+    {
+      "id": "loadstar-ffdc2413b299274d",
+      "category": "news",
+      "date": "2026-12-25",
+      "title": "Scan Global: The freight market paradox heading into 2027",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-25T16:20:37+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-25",
+      "title": "沪铜 CU2702",
+      "metric": "92,040 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 +0.77%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261225&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
+    {
+      "id": "cnss-d3e12e54cbfe9488",
+      "category": "news",
+      "date": "2026-12-25",
+      "title": "2026年长江干线港口货物吞吐量超41亿吨",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/28892fe4d9f74773a09dd8d7bf48b76b.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-e27ccc63b1216c1a",
+      "category": "news",
+      "date": "2026-12-25",
+      "title": "加码船队扩张！印度Great Eastern Shipping 订造两艘MR型成品油轮",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/cb6faa0227514aa3bdd44d90b31e7acd.html"
+      ],
+      "publisher": "cnss"
+    },
     {
       "id": "cns-1152883c6bd732c1",
       "category": "news",
@@ -142,19 +253,17 @@
       "publishedAt": "2026-12-24T02:56:00+08:00"
     },
     {
-      "id": "copper-futures",
-      "category": "materials",
+      "id": "cnss-abc94307e9ef8598",
+      "category": "news",
       "date": "2026-12-24",
-      "title": "沪铜 CU2702",
-      "metric": "91,340 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 +0.38%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "title": "干散货船东押注：2027年运价继续涨",
+      "topic": "运输成本",
+      "summary": "",
       "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261224&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/707635578111430aadae48f9d0aeab0a.html"
+      ],
+      "publisher": "cnss"
     },
     {
       "id": "dive-66dc0b4659573b0d",
@@ -2429,114 +2538,6 @@
       ],
       "publisher": "loadstar",
       "publishedAt": "2026-12-08T21:06:59+08:00"
-    },
-    {
-      "id": "dive-98fb95ac45a22d73",
-      "category": "news",
-      "date": "2026-12-08",
-      "title": "FedEx to scale freighter capacity amid MD-11 phase out",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-08T20:06:00+08:00"
-    },
-    {
-      "id": "loadstar-468fa6c54b9e0f24",
-      "category": "news",
-      "date": "2026-12-08",
-      "title": "Industry hits back at US CBP dash to tighten rules for importers",
-      "topic": "供应与采购",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/industry-hits-back-at-us-cbp-dash-to-tighten-rules-for-importers/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-08T19:30:33+08:00"
-    },
-    {
-      "id": "cns-2e0e4c60fa298391",
-      "category": "news",
-      "date": "2026-12-08",
-      "title": "全球最大级别甲醇双燃料集装箱船在辽宁大连命名",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "中国新闻网",
-        "https://www.chinanews.com.cn/cj/2026/12-08/10745020.shtml"
-      ],
-      "publisher": "cns",
-      "publishedAt": "2026-12-08T19:03:38+08:00"
-    },
-    {
-      "id": "loadstar-5965c41a254a4719",
-      "category": "news",
-      "date": "2026-12-08",
-      "title": "What Uber Freight’s cargo-theft win does not settle",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/what-uber-freights-cargo-theft-win-does-not-settle/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-08T15:48:42+08:00"
-    },
-    {
-      "id": "cflp-e9a5a02990be8332",
-      "category": "news",
-      "date": "2026-12-08",
-      "title": "创新跨局协同模式 铁路物流金融赋能实体经济",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/zixun/202612/08/670203.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cflp-7691813eb31f2faf",
-      "category": "news",
-      "date": "2026-12-08",
-      "title": "前11个月进出口增长20.8%",
-      "topic": "贸易与合规",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/zixun/202612/08/670183.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cflp-b78e8d3f215ded7c",
-      "category": "news",
-      "date": "2026-12-08",
-      "title": "海南自贸港封关促今年快递业务量历史性突破3亿件",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/zixun/202612/08/670181.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cflp-236d3fd38c987fdb",
-      "category": "news",
-      "date": "2026-12-08",
-      "title": "江苏“十五五”水运发展规划提出 到2030年基本建成长三角内河航运高质量发展先行区",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/zixun/202612/08/670178.shtml"
-      ],
-      "publisher": "cflp"
     },
     {
       "id": "pmi",
