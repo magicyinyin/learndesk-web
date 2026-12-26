@@ -1,20 +1,48 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-26T01:14:35+08:00",
+    "materials": "2026-12-27T00:25:15+08:00",
     "operations": "2026-12-24T01:17:18+08:00",
-    "news": "2026-12-26T01:14:35+08:00",
-    "futures": "2026-12-26T01:14:35+08:00"
+    "news": "2026-12-27T00:25:15+08:00",
+    "futures": "2026-12-27T00:25:15+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-26T01:14:35+08:00",
-    "cns": "2026-12-26T01:14:35+08:00",
-    "dive": "2026-12-26T01:14:35+08:00",
-    "loadstar": "2026-12-26T01:14:35+08:00",
-    "unctad": "2026-12-26T01:14:35+08:00"
+    "cnss": "2026-12-27T00:25:15+08:00",
+    "cns": "2026-12-27T00:25:15+08:00",
+    "dive": "2026-12-27T00:25:15+08:00",
+    "loadstar": "2026-12-27T00:25:15+08:00",
+    "unctad": "2026-12-27T00:25:15+08:00"
   },
   "items": [
+    {
+      "id": "cns-c4d13073974378d6",
+      "category": "news",
+      "date": "2026-12-26",
+      "title": "赛场设在产业链上 黑龙江机器人赛场上演“真刀真枪”",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-26/10755345.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-26T19:32:01+08:00"
+    },
+    {
+      "id": "cns-5020c2544c5ad0aa",
+      "category": "news",
+      "date": "2026-12-26",
+      "title": "广西横钦高速通车 打造零碳货运廊道",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-26/10755234.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-26T15:52:15+08:00"
+    },
     {
       "id": "cns-5820341104200871",
       "category": "news",
@@ -2510,34 +2538,6 @@
       ],
       "publisher": "dive",
       "publishedAt": "2026-12-08T22:28:20+08:00"
-    },
-    {
-      "id": "loadstar-dc44b198385caba1",
-      "category": "news",
-      "date": "2026-12-08",
-      "title": "Container freight futures sales a threat to Asia-Europe rates",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/container-freight-futures-sales-a-threat-to-asia-europe-rates/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-08T21:20:29+08:00"
-    },
-    {
-      "id": "loadstar-e20a3535d6a50f07",
-      "category": "news",
-      "date": "2026-12-08",
-      "title": "Airport congestion forces air cargo detours – from Brazil to Asia",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/airport-congestion-forces-air-cargo-detours-from-brazil-to-asia/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-08T21:06:59+08:00"
     },
     {
       "id": "pmi",
