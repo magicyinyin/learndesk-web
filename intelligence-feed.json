@@ -1,20 +1,118 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-27T00:25:15+08:00",
+    "materials": "2026-12-28T00:58:12+08:00",
     "operations": "2026-12-24T01:17:18+08:00",
-    "news": "2026-12-27T00:25:15+08:00",
-    "futures": "2026-12-27T00:25:15+08:00"
+    "news": "2026-12-28T00:58:12+08:00",
+    "futures": "2026-12-28T00:58:12+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-27T00:25:15+08:00",
-    "cns": "2026-12-27T00:25:15+08:00",
-    "dive": "2026-12-27T00:25:15+08:00",
-    "loadstar": "2026-12-27T00:25:15+08:00",
-    "unctad": "2026-12-27T00:25:15+08:00"
+    "cnss": "2026-12-28T00:58:12+08:00",
+    "cns": "2026-12-28T00:58:12+08:00",
+    "dive": "2026-12-28T00:58:12+08:00",
+    "loadstar": "2026-12-28T00:58:12+08:00",
+    "unctad": "2026-12-28T00:58:12+08:00"
   },
   "items": [
+    {
+      "id": "cns-65c71c36709439f5",
+      "category": "news",
+      "date": "2026-12-27",
+      "title": "海阔扬帆——外贸蓄能突围的增长答卷",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-27/10755690.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-27T20:58:05+08:00"
+    },
+    {
+      "id": "cns-92dd0d3aef529923",
+      "category": "news",
+      "date": "2026-12-27",
+      "title": "金观平：快递业站上价值驱动新起点",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-27/10755681.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-27T20:47:48+08:00"
+    },
+    {
+      "id": "cns-4cb28a685c6851ef",
+      "category": "news",
+      "date": "2026-12-27",
+      "title": "中国商务部：将适时公布对美两起贸易壁垒调查结论",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-27/10755667.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-27T20:23:41+08:00"
+    },
+    {
+      "id": "cns-73c111ad0f8ab746",
+      "category": "news",
+      "date": "2026-12-27",
+      "title": "商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-27/10755608.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-27T17:08:34+08:00"
+    },
+    {
+      "id": "cns-967b6f17abf8fc48",
+      "category": "news",
+      "date": "2026-12-27",
+      "title": "超范围经营 安全风险突出 起底一家“不怕查”的物流园",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-27/10755598.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-27T16:43:47+08:00"
+    },
+    {
+      "id": "cns-1626829ee7887aa7",
+      "category": "news",
+      "date": "2026-12-27",
+      "title": "从汽车钢到“关节钢” 高端钢材上新 产业结构持续优化",
+      "topic": "原材料",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-27/10755590.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-27T16:27:00+08:00"
+    },
+    {
+      "id": "cns-fc1ffa04775911f7",
+      "category": "news",
+      "date": "2026-12-27",
+      "title": "“欧洲制造”治不好欧洲制造业病根",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-27/10755571.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-27T16:07:35+08:00"
+    },
     {
       "id": "cns-c4d13073974378d6",
       "category": "news",
@@ -2444,100 +2542,6 @@
         "https://www.cnss.com.cn/html/cnss/jgzl/article/2026/24d0e807c30e42a5bb155a3485bd20c9.html"
       ],
       "publisher": "cnss"
-    },
-    {
-      "id": "cnss-b8db80adf784d14e",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "海事服务航运发展研究（2026年第10期）",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/jgzl/article/2026/f79695644c684411af443f50d2cd50a0.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "cnss-fff18c2940787e83",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "海事服务航运发展研究（2026年第9期）",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/jgzl/article/2026/cd2e29ead9d04fcaa48abe0397dec27e.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "cnss-b52a64602a23e272",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "海事服务航运发展研究（2026年第8期）",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/jgzl/article/2026/7ac4e08c09584e15849a3b99b8932bff.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "cnss-5d086fd72437a0b7",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "海事服务航运发展研究（2026年第7期)",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/jgzl/article/2026/b64f9637cc704296a84c2218cca02896.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "dive-22d7a30aee2ecc9b",
-      "category": "news",
-      "date": "2026-12-08",
-      "title": "NMFTA evaluates potential mixed-freight rule update",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-08T23:14:00+08:00"
-    },
-    {
-      "id": "dive-e91c11604d28a62f",
-      "category": "news",
-      "date": "2026-12-08",
-      "title": "5 trends shaping today’s restaurant supply chains",
-      "topic": "供应与采购",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-08T23:00:00+08:00"
-    },
-    {
-      "id": "dive-7b6ba366dbf1d155",
-      "category": "news",
-      "date": "2026-12-08",
-      "title": "Amazon Shipping to raise rates, surcharges in 2027",
-      "topic": "运输成本",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-08T22:28:20+08:00"
     },
     {
       "id": "pmi",
