@@ -1,20 +1,145 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-28T00:58:12+08:00",
+    "materials": "2026-12-29T04:49:39+08:00",
     "operations": "2026-12-24T01:17:18+08:00",
-    "news": "2026-12-28T00:58:12+08:00",
-    "futures": "2026-12-28T00:58:12+08:00"
+    "news": "2026-12-29T04:49:39+08:00",
+    "futures": "2026-12-29T04:49:39+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-28T00:58:12+08:00",
-    "cns": "2026-12-28T00:58:12+08:00",
-    "dive": "2026-12-28T00:58:12+08:00",
-    "loadstar": "2026-12-28T00:58:12+08:00",
-    "unctad": "2026-12-28T00:58:12+08:00"
+    "cnss": "2026-12-29T04:49:39+08:00",
+    "cns": "2026-12-29T04:49:39+08:00",
+    "dive": "2026-12-29T04:49:39+08:00",
+    "loadstar": "2026-12-29T04:49:39+08:00",
+    "unctad": "2026-12-29T04:49:39+08:00"
   },
   "items": [
+    {
+      "id": "cns-c561ab31df43a948",
+      "category": "news",
+      "date": "2026-12-28",
+      "title": "今年珠江水系四省（自治区）完成水路货运量15.8亿吨",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-28/10756287.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-28T22:10:22+08:00"
+    },
+    {
+      "id": "cns-1d1a88dfcd5eda84",
+      "category": "news",
+      "date": "2026-12-28",
+      "title": "中国即将调整部分商品关税税率税目",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-28/10756228.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-28T21:27:54+08:00"
+    },
+    {
+      "id": "cns-0a0654e40fa242bd",
+      "category": "news",
+      "date": "2026-12-28",
+      "title": "长洲枢纽船闸年货运量连续三年突破2亿吨",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-28/10756270.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-28T21:24:52+08:00"
+    },
+    {
+      "id": "cns-b168a766c17f287d",
+      "category": "news",
+      "date": "2026-12-28",
+      "title": "前11月广州外贸进出口超1.2万亿元 创历史同期新高",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-28/10756198.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-28T21:00:12+08:00"
+    },
+    {
+      "id": "cns-1d8c2f0649d655c0",
+      "category": "news",
+      "date": "2026-12-28",
+      "title": "青海油田2026年原油产量同比增长3.8% 创新高",
+      "topic": "原材料",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-28/10756179.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-28T19:54:38+08:00"
+    },
+    {
+      "id": "cns-a87bc47dd306c52f",
+      "category": "news",
+      "date": "2026-12-28",
+      "title": "国产化实现突破 中国石化POE年产能达25万吨",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-28/10756158.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-28T18:41:41+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-28",
+      "title": "沪铜 CU2702",
+      "metric": "93,280 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 +1.35%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261228&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
+    {
+      "id": "cnss-9fa3f740162e513e",
+      "category": "news",
+      "date": "2026-12-28",
+      "title": "首次布局海外码头！宁波舟山港迈出关键一步",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/ed04da6450df4880b290f32f5c71ad02.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-c79300a641597c90",
+      "category": "news",
+      "date": "2026-12-28",
+      "title": "马士基一集装箱船遭不明碎片击中，船体受损",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/0dc38347f527432ab69e6c85943d8cdc.html"
+      ],
+      "publisher": "cnss"
+    },
     {
       "id": "cns-65c71c36709439f5",
       "category": "news",
@@ -212,21 +337,6 @@
       "publishedAt": "2026-12-25T16:20:37+08:00"
     },
     {
-      "id": "copper-futures",
-      "category": "materials",
-      "date": "2026-12-25",
-      "title": "沪铜 CU2702",
-      "metric": "92,040 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 +0.77%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
-      "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261225&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
-    },
-    {
       "id": "cnss-d3e12e54cbfe9488",
       "category": "news",
       "date": "2026-12-25",
@@ -249,6 +359,32 @@
       "source": [
         "海事服务网",
         "https://www.cnss.com.cn/html/cnss/finance/article/2026/cb6faa0227514aa3bdd44d90b31e7acd.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-60fd7013381df3de",
+      "category": "news",
+      "date": "2026-12-25",
+      "title": "山东港口集装箱量突破5000万标箱！",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/b8471bf9dc5448a09aa430db34022567.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-7b63bc42f8193d8a",
+      "category": "news",
+      "date": "2026-12-25",
+      "title": "平陆运河货运量突破500万吨！中远海控、海峡股份、北部湾港等上市公司获益",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/f51d9465a0c545a4a4fe370d8cb4d00e.html"
       ],
       "publisher": "cnss"
     },
@@ -2407,141 +2543,6 @@
       ],
       "publisher": "loadstar",
       "publishedAt": "2026-12-09T21:16:57+08:00"
-    },
-    {
-      "id": "loadstar-e7d5a936fa5e1126",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "Warning to importers: build exit clause into contracts as new tariffs loom",
-      "topic": "贸易与合规",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/warning-to-importers-build-exit-clause-into-contracts-as-new-tariffs-loom/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-09T20:18:08+08:00"
-    },
-    {
-      "id": "dive-97eae6324fae39fa",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "American Outdoor Brands prices tariffs into new products",
-      "topic": "贸易与合规",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-09T20:08:00+08:00"
-    },
-    {
-      "id": "loadstar-67902b04056a74c2",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "AI takes on freight forwarding’s ‘shadow TMS’ – the inbox",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/ai-takes-on-freight-forwardings-shadow-tms-the-inbox/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-09T20:07:30+08:00"
-    },
-    {
-      "id": "loadstar-a8119d68c40ce63f",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "Liners lose out as Indian logistics hub project goes to local group",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/liners-lose-out-as-indian-logistics-hub-project-goes-to-local-group/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-09T19:28:55+08:00"
-    },
-    {
-      "id": "cns-b9c598942d152f59",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "徐州经开区：让创新成果长在产业链上",
-      "topic": "供应与采购",
-      "summary": "",
-      "source": [
-        "中国新闻网",
-        "https://www.chinanews.com.cn/cj/2026/12-09/10745663.shtml"
-      ],
-      "publisher": "cns",
-      "publishedAt": "2026-12-09T18:27:55+08:00"
-    },
-    {
-      "id": "cflp-d2e7d9e3dd0e2431",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "河北省物流产业集团董事长靳振兴一行来访中物联",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/lhhzq/202612/09/670212.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cnss-6674d719eb903735",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "1721万TEU！集装箱船手持订单量已达现有船队一半",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/493f884e70f34f6c8234eddc865f5e22.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "cnss-3d26b00184bba08c",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "前11个月我国进出口增长20.8%",
-      "topic": "贸易与合规",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/b3720b3742e041c49bd5e2a8b080dc88.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "cnss-52ea61759b373977",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "越南HTK Shipping持续扩充小型散货船队",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/75832a56b4cf4a368b534868e028cc8e.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "cnss-e675608277235ad5",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "海事服务航运发展研究（2026年第11期）",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/jgzl/article/2026/24d0e807c30e42a5bb155a3485bd20c9.html"
-      ],
-      "publisher": "cnss"
     },
     {
       "id": "pmi",
