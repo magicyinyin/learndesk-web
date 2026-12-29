@@ -1,20 +1,105 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-29T04:49:39+08:00",
+    "materials": "2026-12-30T02:01:27+08:00",
     "operations": "2026-12-24T01:17:18+08:00",
-    "news": "2026-12-29T04:49:39+08:00",
-    "futures": "2026-12-29T04:49:39+08:00"
+    "news": "2026-12-30T02:01:27+08:00",
+    "futures": "2026-12-30T02:01:27+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-29T04:49:39+08:00",
-    "cns": "2026-12-29T04:49:39+08:00",
-    "dive": "2026-12-29T04:49:39+08:00",
-    "loadstar": "2026-12-29T04:49:39+08:00",
-    "unctad": "2026-12-29T04:49:39+08:00"
+    "cnss": "2026-12-30T02:01:27+08:00",
+    "cns": "2026-12-30T02:01:27+08:00",
+    "dive": "2026-12-30T02:01:27+08:00",
+    "loadstar": "2026-12-30T02:01:27+08:00",
+    "unctad": "2026-12-30T02:01:27+08:00"
   },
   "items": [
+    {
+      "id": "cns-2b52b87952d58c94",
+      "category": "news",
+      "date": "2026-12-29",
+      "title": "（经济观察）“运单”变“信用”，郑州外贸企业“有单不敢接”能否破局？",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-29/10756940.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-29T23:31:35+08:00"
+    },
+    {
+      "id": "cns-bab065a8b8a23d9a",
+      "category": "news",
+      "date": "2026-12-29",
+      "title": "2026中国跨境电商行业蓝皮书在深首发",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-29/10756939.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-29T23:30:12+08:00"
+    },
+    {
+      "id": "cns-9c97141ae72aed2b",
+      "category": "news",
+      "date": "2026-12-29",
+      "title": "一“卖”一“买”，读懂中国外贸的两个超级角色",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-29/10756903.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-29T21:49:56+08:00"
+    },
+    {
+      "id": "loadstar-80ff91bffafb68a8",
+      "category": "news",
+      "date": "2026-12-29",
+      "title": "Rising costs drive opposing trends in the US parcel market",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/rising-costs-drive-opposing-trends-in-the-us-parcel-market/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-29T18:00:31+08:00"
+    },
+    {
+      "id": "loadstar-79be06454f67aa03",
+      "category": "news",
+      "date": "2026-12-29",
+      "title": "How shipping lines turned global disruption into pricing power",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-29T17:00:38+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-29",
+      "title": "沪铜 CU2702",
+      "metric": "92,110 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 -1.25%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261229&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
     {
       "id": "cns-c561ab31df43a948",
       "category": "news",
@@ -100,21 +185,6 @@
       "publishedAt": "2026-12-28T18:41:41+08:00"
     },
     {
-      "id": "copper-futures",
-      "category": "materials",
-      "date": "2026-12-28",
-      "title": "沪铜 CU2702",
-      "metric": "93,280 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 +1.35%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
-      "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261228&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
-    },
-    {
       "id": "cnss-9fa3f740162e513e",
       "category": "news",
       "date": "2026-12-28",
@@ -137,6 +207,19 @@
       "source": [
         "海事服务网",
         "https://www.cnss.com.cn/html/cnss/finance/article/2026/0dc38347f527432ab69e6c85943d8cdc.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-35339f9a9826c4cf",
+      "category": "news",
+      "date": "2026-12-28",
+      "title": "收购以星航运再遇阻！赫伯罗特与FIMI质疑以色列审查程序",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/d07fdcd3922b452fb9e8d4634be668d3.html"
       ],
       "publisher": "cnss"
     },
@@ -2460,89 +2543,6 @@
         "https://www.cnss.com.cn/html/cnss/finance/article/2026/55d8524f27364df7b3fcb5c6a0542824.html"
       ],
       "publisher": "cnss"
-    },
-    {
-      "id": "cnss-505a6f1725dc505f",
-      "category": "news",
-      "date": "2026-12-10",
-      "title": "旱季临近，巴拿马运河再度下调船闸吃水",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/e766c234319b42fca4ce311c43d29374.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "dive-760052b4ac0e9401",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "San Pedro Bay ports launch new truck voucher program",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-09T23:00:00+08:00"
-    },
-    {
-      "id": "dive-acb4168ca80b3900",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "Old Dominion Freight Line adds specialized time-sensitive freight service",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876697/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-09T22:50:00+08:00"
-    },
-    {
-      "id": "dive-ea4929a5e3b03864",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
-      "topic": "供应与采购",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-09T22:38:51+08:00"
-    },
-    {
-      "id": "loadstar-ee33b7fd0ca85cbe",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "Carriers pour in capacity as Asia-Europe container trade increases",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/carriers-pour-in-capacity-as-asia-europe-container-trade-increases/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-09T21:41:52+08:00"
-    },
-    {
-      "id": "loadstar-ef3b6026279f1c7f",
-      "category": "news",
-      "date": "2026-12-09",
-      "title": "‘Factories standing still’ after cyber hit at Transnet brings cargo chaos to ports",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/factories-standing-still-after-cyber-hit-at-transnet-brings-cargo-chaos-to-ports/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-09T21:16:57+08:00"
     },
     {
       "id": "pmi",
