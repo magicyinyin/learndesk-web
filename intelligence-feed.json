@@ -1,20 +1,131 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-30T02:01:27+08:00",
+    "materials": "2026-12-31T06:09:59+08:00",
     "operations": "2026-12-24T01:17:18+08:00",
-    "news": "2026-12-30T02:01:27+08:00",
-    "futures": "2026-12-30T02:01:27+08:00"
+    "news": "2026-12-31T06:09:59+08:00",
+    "futures": "2026-12-31T06:09:59+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-30T02:01:27+08:00",
-    "cns": "2026-12-30T02:01:27+08:00",
-    "dive": "2026-12-30T02:01:27+08:00",
-    "loadstar": "2026-12-30T02:01:27+08:00",
-    "unctad": "2026-12-30T02:01:27+08:00"
+    "cnss": "2026-12-31T06:09:59+08:00",
+    "cns": "2026-12-31T06:09:59+08:00",
+    "dive": "2026-12-31T06:09:59+08:00",
+    "loadstar": "2026-12-31T06:09:59+08:00",
+    "unctad": "2026-12-31T06:09:59+08:00"
   },
   "items": [
+    {
+      "id": "cns-54d2b9d1c3423757",
+      "category": "news",
+      "date": "2026-12-30",
+      "title": "2026年北京国际陆港中欧班列开行量达到100列",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-30/10757568.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-30T21:59:25+08:00"
+    },
+    {
+      "id": "cns-2c45d8aabfebab76",
+      "category": "news",
+      "date": "2026-12-30",
+      "title": "（年终特稿）一件快递里的中国经济动能之变",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-30/10757513.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-30T20:28:51+08:00"
+    },
+    {
+      "id": "cns-c3e18ecc06c580aa",
+      "category": "news",
+      "date": "2026-12-30",
+      "title": "琼港缔结伙伴港口 港航合作促红利释放",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-30/10757495.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-30T20:03:58+08:00"
+    },
+    {
+      "id": "cns-27d1675aa19a9668",
+      "category": "news",
+      "date": "2026-12-30",
+      "title": "海南自贸港航运制度型开放再提速",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-30/10757494.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-30T20:03:54+08:00"
+    },
+    {
+      "id": "loadstar-eeff0949971325bf",
+      "category": "news",
+      "date": "2026-12-30",
+      "title": "New US importer rules heap more liability on customs brokers",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/new-us-importer-rules-heap-more-liability-on-customs-brokers/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-30T17:00:36+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-30",
+      "title": "沪铜 CU2702",
+      "metric": "91,470 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 -0.69%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261230&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
+    {
+      "id": "cnss-2770c5bd24a863f9",
+      "category": "news",
+      "date": "2026-12-30",
+      "title": "VLCC运价或将维持高位",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/75df2bf5ddbc47f4a43e03f229c80611.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-e53cfa826e6c8731",
+      "category": "news",
+      "date": "2026-12-30",
+      "title": "海事服务航运发展研究（2026年第12期）",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/jgzl/article/2026/d59b31bd41ca4c9281a0fe86bba918b4.html"
+      ],
+      "publisher": "cnss"
+    },
     {
       "id": "cns-2b52b87952d58c94",
       "category": "news",
@@ -86,19 +197,43 @@
       "publishedAt": "2026-12-29T17:00:38+08:00"
     },
     {
-      "id": "copper-futures",
-      "category": "materials",
+      "id": "cnss-11198b7249cc323b",
+      "category": "news",
       "date": "2026-12-29",
-      "title": "沪铜 CU2702",
-      "metric": "92,110 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 -1.25%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "title": "总投资33.2亿！平陆运河又一码头开建",
+      "topic": "海运与港口",
+      "summary": "",
       "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261229&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/209b5ba5e287471a991f697b2e604310.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-3ea12448de51b00a",
+      "category": "news",
+      "date": "2026-12-29",
+      "title": "又一内河港口开港",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/0dc7ac54a7e546138f912f6401046e06.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-765947fa3ce3ed07",
+      "category": "news",
+      "date": "2026-12-29",
+      "title": "吉大港告急！堆场占用率达80%，拥堵恐推高船公司附加费",
+      "topic": "运输成本",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/8ba868a42a02476abcee82f1b7096c5d.html"
+      ],
+      "publisher": "cnss"
     },
     {
       "id": "cns-c561ab31df43a948",
@@ -2409,140 +2544,6 @@
       ],
       "publisher": "dive",
       "publishedAt": "2026-12-10T20:16:00+08:00"
-    },
-    {
-      "id": "loadstar-7c7c50697ddae931",
-      "category": "news",
-      "date": "2026-12-10",
-      "title": "Kandla switch puts India-Africa shipping carrier partnership in doubt",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/kandla-switch-puts-india-africa-shipping-carrier-partnership-in-doubt/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-10T19:30:50+08:00"
-    },
-    {
-      "id": "loadstar-56868b715c6b259d",
-      "category": "news",
-      "date": "2026-12-10",
-      "title": "Transnet cyberattack – when ports invoke force majeure, who’s left holding the cargo?",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/transnet-cyberattack-when-ports-invoke-force-majeure-whos-left-holding-the-cargo/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-10T17:37:29+08:00"
-    },
-    {
-      "id": "loadstar-cac6ebc6ea4917d3",
-      "category": "news",
-      "date": "2026-12-10",
-      "title": "Why smaller freight forwarders have a head start on AI, and how they could waste it",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/why-smaller-freight-forwarders-have-a-head-start-on-ai-and-how-they-could-waste-it/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-10T08:01:58+08:00"
-    },
-    {
-      "id": "loadstar-703a1cfc74cb118b",
-      "category": "news",
-      "date": "2026-12-10",
-      "title": "Guarulhos cargo curbs swamp Viracopos as Brazil airfreight rates surge",
-      "topic": "运输成本",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/guarulhos-cargo-curbs-swamp-viracopos-as-brazil-air-freight-rates-surge/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-10T01:22:31+08:00"
-    },
-    {
-      "id": "cflp-4c72170e8e2e9ed9",
-      "category": "news",
-      "date": "2026-12-10",
-      "title": "2026服装业与快递快运融合发展研讨会在厦门召开",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/lhhzq/202612/10/670251.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cflp-b268abbcb692b737",
-      "category": "news",
-      "date": "2026-12-10",
-      "title": "11月电商物流指数环比小幅上升 服务下沉激发农村电商发展活力",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/lhhzq/202612/10/670250.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cflp-c6c64b34eb31104a",
-      "category": "news",
-      "date": "2026-12-10",
-      "title": "行业标准《新能源汽车废旧动力蓄电池 物流追溯信息数据元》（WB/T 1156—2026）解读",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/lhhzq/202612/10/670248.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cflp-c2782a3a0c2d13b4",
-      "category": "news",
-      "date": "2026-12-10",
-      "title": "行业标准《物流企业碳排放管理体系实施指南》（WB/T 1148—2026）解读",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/lhhzq/202612/10/670247.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cflp-bfa2d79f9133d908",
-      "category": "news",
-      "date": "2026-12-10",
-      "title": "2026年11月份电商物流指数显示：指数水平稳中略升，需求回调供给向好",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/lhhzq/202612/10/670238.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cnss-5d41a92d57d278ee",
-      "category": "news",
-      "date": "2026-12-10",
-      "title": "希腊船东Evangelos Marinakis旗下集装箱船业务平台继续扩大船队规模",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/55d8524f27364df7b3fcb5c6a0542824.html"
-      ],
-      "publisher": "cnss"
     },
     {
       "id": "pmi",
