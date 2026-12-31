@@ -1,20 +1,160 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2026-12-31T06:09:59+08:00",
-    "operations": "2026-12-24T01:17:18+08:00",
-    "news": "2026-12-31T06:09:59+08:00",
-    "futures": "2026-12-31T06:09:59+08:00"
+    "materials": "2027-01-01T01:54:20+08:00",
+    "operations": "2027-01-01T01:54:20+08:00",
+    "news": "2027-01-01T01:54:20+08:00",
+    "futures": "2027-01-01T01:54:20+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2026-12-31T06:09:59+08:00",
-    "cns": "2026-12-31T06:09:59+08:00",
-    "dive": "2026-12-31T06:09:59+08:00",
-    "loadstar": "2026-12-31T06:09:59+08:00",
-    "unctad": "2026-12-31T06:09:59+08:00"
+    "cnss": "2027-01-01T01:54:20+08:00",
+    "cns": "2027-01-01T01:54:20+08:00",
+    "dive": "2027-01-01T01:54:20+08:00",
+    "loadstar": "2027-01-01T01:54:20+08:00",
+    "unctad": "2027-01-01T01:54:20+08:00"
   },
   "items": [
+    {
+      "id": "cns-e9491b67743eeb96",
+      "category": "news",
+      "date": "2026-12-31",
+      "title": "中国首个海洋油气装备制造“智能工厂”码头获批口岸对外开放",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-31/10758231.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-31T21:46:51+08:00"
+    },
+    {
+      "id": "cns-7554fed1c2257a6a",
+      "category": "news",
+      "date": "2026-12-31",
+      "title": "锂电池储能柜乘火车抵厦 码头前沿装船发往中东",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-31/10758150.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-31T20:45:29+08:00"
+    },
+    {
+      "id": "cns-0f517c0b2c06f49f",
+      "category": "news",
+      "date": "2026-12-31",
+      "title": "能源大县山西临县：到2030年煤炭年产能达3000万吨左右",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-31/10758166.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-31T20:16:41+08:00"
+    },
+    {
+      "id": "cns-3bc68946e65e29a3",
+      "category": "news",
+      "date": "2026-12-31",
+      "title": "2026年青藏集团公司货运量同比增长4.3%",
+      "topic": "物流与交付",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-31/10758119.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-31T19:05:35+08:00"
+    },
+    {
+      "id": "cns-9b91b76500c2ce80",
+      "category": "news",
+      "date": "2026-12-31",
+      "title": "2026年前11个月上海口岸进出口货值突破13万亿元",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-31/10758101.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-31T18:36:35+08:00"
+    },
+    {
+      "id": "cns-6371d421e61e3486",
+      "category": "news",
+      "date": "2026-12-31",
+      "title": "海南自贸港药械“零关税”政策落地两年 免税超9000万元",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-31/10758094.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-31T18:23:12+08:00"
+    },
+    {
+      "id": "cns-7daa7f217291babb",
+      "category": "news",
+      "date": "2026-12-31",
+      "title": "吉林省出新规布局能源产供储销全产业链",
+      "topic": "供应与采购",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2026/12-31/10758093.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2026-12-31T18:19:56+08:00"
+    },
+    {
+      "id": "loadstar-0c6e8a6181f5e1d7",
+      "category": "news",
+      "date": "2026-12-31",
+      "title": "Forwarders warned over customs liability as US enforcement bites",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "The Loadstar",
+        "https://theloadstar.com/forwarders-warned-over-customs-liability-as-us-enforcement-bites/"
+      ],
+      "publisher": "loadstar",
+      "publishedAt": "2026-12-31T17:00:37+08:00"
+    },
+    {
+      "id": "copper-futures",
+      "category": "materials",
+      "date": "2026-12-31",
+      "title": "沪铜 CU2702",
+      "metric": "96,380 元/吨",
+      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
+      "change": "较同合约前结算 +5.37%",
+      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
+      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
+      "source": [
+        "上期所 · 当日铜合约行情",
+        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261231&query_options=1&query_params=kx&query_product_code=cu_f"
+      ]
+    },
+    {
+      "id": "pmi",
+      "category": "operations",
+      "date": "2026-12-31",
+      "title": "中国制造业 PMI",
+      "metric": "49.5%",
+      "period": "2026年12月 · 制造业 PMI",
+      "summary": "可结合新订单、购进价格及自家库存数据观察需求和成本变化。",
+      "source": [
+        "国家统计局 · 中国采购经理指数",
+        "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html"
+      ]
+    },
     {
       "id": "cns-54d2b9d1c3423757",
       "category": "news",
@@ -86,21 +226,6 @@
       "publishedAt": "2026-12-30T17:00:36+08:00"
     },
     {
-      "id": "copper-futures",
-      "category": "materials",
-      "date": "2026-12-30",
-      "title": "沪铜 CU2702",
-      "metric": "91,470 元/吨",
-      "period": "上期所 · 日结算价 · 当日持仓量最高的铜合约",
-      "change": "较同合约前结算 -0.69%",
-      "summary": "展示最近一个已发布结算价的交易日。盘中或结算尚未公布时沿用上一期。",
-      "impact": "可用于跟踪交易所价格变化。核对供应商报价时，先确认合同指定的基准和点价方式；期货结算价和旬度流通市场监测价属于不同口径。",
-      "source": [
-        "上期所 · 当日铜合约行情",
-        "https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/?query_date=20261230&query_options=1&query_params=kx&query_product_code=cu_f"
-      ]
-    },
-    {
       "id": "cnss-2770c5bd24a863f9",
       "category": "news",
       "date": "2026-12-30",
@@ -123,6 +248,45 @@
       "source": [
         "海事服务网",
         "https://www.cnss.com.cn/html/cnss/jgzl/article/2026/d59b31bd41ca4c9281a0fe86bba918b4.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-9944a4a566236920",
+      "category": "news",
+      "date": "2026-12-30",
+      "title": "2026年珠江水系港口预计完成货物吞吐量21.4亿吨、集装箱吞吐量8239万TEU",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/57042f2b7f0d48cf8f6bb6affab4edad.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-60cb4bd7f0c7412b",
+      "category": "news",
+      "date": "2026-12-30",
+      "title": "我国最大煤炭下水港五期码头主体建成",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/785eb7e78557485792de80af4f6d2db7.html"
+      ],
+      "publisher": "cnss"
+    },
+    {
+      "id": "cnss-db01243154486059",
+      "category": "news",
+      "date": "2026-12-30",
+      "title": "招商局港口与中外运集装箱港口签订综合服务框架协议",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "海事服务网",
+        "https://www.cnss.com.cn/html/cnss/finance/article/2026/73dee38df8e7438b8699c2835062335d.html"
       ],
       "publisher": "cnss"
     },
@@ -2394,169 +2558,6 @@
       ],
       "publisher": "unctad",
       "publishedAt": "2026-12-11T19:21:05+08:00"
-    },
-    {
-      "id": "loadstar-90bbc90951029f41",
-      "category": "news",
-      "date": "2026-12-11",
-      "title": "Alison Cusack: Clean-up in aisle cyber – what the Woolworths hack means for freight contracts",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/alison-cusack-clean-up-in-aisle-cyber-what-the-woolworths-hack-means-for-freight-contracts/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-11T16:04:02+08:00"
-    },
-    {
-      "id": "cns-3e7c2f4e6ca25353",
-      "category": "news",
-      "date": "2026-12-11",
-      "title": "外贸“量稳质升”，以“进”的确定性为世界注入中国信心之源",
-      "topic": "供应与采购",
-      "summary": "",
-      "source": [
-        "中国新闻网",
-        "https://www.chinanews.com.cn/cj/2026/12-11/10746762.shtml"
-      ],
-      "publisher": "cns",
-      "publishedAt": "2026-12-11T11:22:19+08:00"
-    },
-    {
-      "id": "dive-ca98cb8eaa38167d",
-      "category": "news",
-      "date": "2026-12-11",
-      "title": "PepsiCo puts food, beverage supply chain combination on ice",
-      "topic": "供应与采购",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-11T05:30:00+08:00"
-    },
-    {
-      "id": "dive-26a2ad6bd3720dab",
-      "category": "news",
-      "date": "2026-12-11",
-      "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
-      "topic": "供应与采购",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-11T02:58:00+08:00"
-    },
-    {
-      "id": "cflp-d7ff56fe6000cb5a",
-      "category": "news",
-      "date": "2026-12-11",
-      "title": "红利直达企业！海南18条举措推进物流降本提质增效",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "中国物流与采购联合会",
-        "https://www.chinawuliu.com.cn/zixun/202612/11/670256.shtml"
-      ],
-      "publisher": "cflp"
-    },
-    {
-      "id": "cnss-7cac21e455dc8d07",
-      "category": "news",
-      "date": "2026-12-11",
-      "title": "上汽安吉物流选定招商金陵船厂建造2艘超大型汽车运输船",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/36d327a6de064c98b15326a724b7c532.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "cnss-8d01b585ba2cd259",
-      "category": "news",
-      "date": "2026-12-11",
-      "title": "新加坡看中美国乙醇，下一款船用燃料浮出水面",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/394fe845c3d843898c611991f959668a.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "cnss-73ac525961abb880",
-      "category": "news",
-      "date": "2026-12-11",
-      "title": "提前4个月！太平船务9000TEU双燃料集装箱船“达城”号交付",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "海事服务网",
-        "https://www.cnss.com.cn/html/cnss/finance/article/2026/ce4c0b198f7443c6ad835dd5e5d9d746.html"
-      ],
-      "publisher": "cnss"
-    },
-    {
-      "id": "dive-db1c2af815f37d3e",
-      "category": "news",
-      "date": "2026-12-10",
-      "title": "Amazon tests robots in Texas that can assist delivery drivers",
-      "topic": "物流与交付",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/amazon-tests-robots-in-texas-that-can-assist-delivery-drivers/876815/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-10T23:17:01+08:00"
-    },
-    {
-      "id": "loadstar-3e5488dd2163ad2e",
-      "category": "news",
-      "date": "2026-12-10",
-      "title": "CMA CGM wins 25-year concession to operate Brazil’s Fortaleza port",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/cma-cgm-wins-25-year-concession-to-operate-brazils-fortaleza-port/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-10T23:01:53+08:00"
-    },
-    {
-      "id": "dive-67881929f549afe8",
-      "category": "news",
-      "date": "2026-12-10",
-      "title": "Victoria’s Secret freight costs rise as some logistics go in-house",
-      "topic": "运输成本",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-10T20:16:00+08:00"
-    },
-    {
-      "id": "pmi",
-      "category": "operations",
-      "date": "2026-11-30",
-      "title": "中国制造业 PMI",
-      "metric": "49.4%",
-      "period": "2026年11月 · 制造业 PMI",
-      "summary": "可结合新订单、购进价格及自家库存数据观察需求和成本变化。",
-      "source": [
-        "国家统计局 · 中国采购经理指数",
-        "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
-      ]
     }
   ]
 }
