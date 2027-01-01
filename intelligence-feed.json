@@ -1,20 +1,76 @@
 {
   "schema": 1,
   "checked": {
-    "materials": "2027-01-01T01:54:20+08:00",
-    "operations": "2027-01-01T01:54:20+08:00",
-    "news": "2027-01-01T01:54:20+08:00",
-    "futures": "2027-01-01T01:54:20+08:00"
+    "materials": "2027-01-02T02:13:09+08:00",
+    "operations": "2027-01-02T02:13:09+08:00",
+    "news": "2027-01-02T02:13:09+08:00",
+    "futures": "2027-01-02T02:13:09+08:00"
   },
   "newsChecks": {
     "cflp": "2026-12-11T11:29:03+08:00",
-    "cnss": "2027-01-01T01:54:20+08:00",
-    "cns": "2027-01-01T01:54:20+08:00",
-    "dive": "2027-01-01T01:54:20+08:00",
-    "loadstar": "2027-01-01T01:54:20+08:00",
-    "unctad": "2027-01-01T01:54:20+08:00"
+    "cnss": "2027-01-02T02:13:09+08:00",
+    "cns": "2027-01-02T02:13:09+08:00",
+    "dive": "2027-01-02T02:13:09+08:00",
+    "loadstar": "2027-01-02T02:13:09+08:00",
+    "unctad": "2027-01-02T02:13:09+08:00"
   },
   "items": [
+    {
+      "id": "cns-5e73901f305c73ec",
+      "category": "news",
+      "date": "2027-01-01",
+      "title": "福建平潭税收新政实施 首票入区退税货物、保税进口货物通关",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2027-01-01T21:31:38+08:00"
+    },
+    {
+      "id": "cns-61ea0652ee0ce7ac",
+      "category": "news",
+      "date": "2027-01-01",
+      "title": "宁波空港口岸去年进出境人员超92万人次",
+      "topic": "海运与港口",
+      "summary": "",
+      "source": [
+        "中国新闻网",
+        "https://www.chinanews.com.cn/cj/2027/01-01/10758601.shtml"
+      ],
+      "publisher": "cns",
+      "publishedAt": "2027-01-01T18:38:46+08:00"
+    },
+    {
+      "id": "dive-12d408a6579b3f1f",
+      "category": "news",
+      "date": "2027-01-01",
+      "title": "US to install 15% tariff on refined copper starting Jan. 1",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2027-01-01T08:43:00+08:00"
+    },
+    {
+      "id": "dive-e266975d189e2f1b",
+      "category": "news",
+      "date": "2027-01-01",
+      "title": "Trump hikes tariffs on cars, auto parts from Canada",
+      "topic": "贸易与合规",
+      "summary": "",
+      "source": [
+        "Supply Chain Dive",
+        "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/"
+      ],
+      "publisher": "dive",
+      "publishedAt": "2027-01-01T07:24:49+08:00"
+    },
     {
       "id": "cns-e9491b67743eeb96",
       "category": "news",
@@ -2502,62 +2558,6 @@
       ],
       "publisher": "loadstar",
       "publishedAt": "2026-12-11T20:49:54+08:00"
-    },
-    {
-      "id": "loadstar-9e77dd20495376ed",
-      "category": "news",
-      "date": "2026-12-11",
-      "title": "Carriers in line to develop new Panama Canal transhipment terminals",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/carriers-in-line-to-develop-new-panama-canal-transhipment-terminals/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-11T20:38:03+08:00"
-    },
-    {
-      "id": "dive-6a70e426ee173ea9",
-      "category": "news",
-      "date": "2026-12-11",
-      "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
-      "topic": "仓储与库存",
-      "summary": "",
-      "source": [
-        "Supply Chain Dive",
-        "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/"
-      ],
-      "publisher": "dive",
-      "publishedAt": "2026-12-11T20:06:00+08:00"
-    },
-    {
-      "id": "loadstar-26e81a08c858d13f",
-      "category": "news",
-      "date": "2026-12-11",
-      "title": "Transnet eyes CapeTown port back online Monday, as trucker anger grows",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "The Loadstar",
-        "https://theloadstar.com/transnet-eyes-capetown-port-back-online-monday-as-trucker-anger-grows/"
-      ],
-      "publisher": "loadstar",
-      "publishedAt": "2026-12-11T19:54:18+08:00"
-    },
-    {
-      "id": "unctad-port-management-series-volume-15-out-now",
-      "category": "news",
-      "date": "2026-12-11",
-      "title": "Port Management Series – Volume 15 in Spanish out now",
-      "topic": "海运与港口",
-      "summary": "",
-      "source": [
-        "联合国贸发会议",
-        "https://tft.unctad.org/en/2026/12/11/port-management-series-volume-15-out-now/"
-      ],
-      "publisher": "unctad",
-      "publishedAt": "2026-12-11T19:21:05+08:00"
     }
   ]
 }
